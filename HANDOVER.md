@@ -8,8 +8,8 @@
 
 - **線上正式版 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 - **GitHub 原始碼倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book.git
-- **當前版本**：`v5.45`
-- **當前題庫總數**：**684 題**（覆蓋自然/生物、理化、數學、國文、社會公民/歷史/地理）
+- **當前版本**：`v5.57`
+- **當前題庫總數**：**701 題**（覆蓋自然/生物、理化、數學、國文、社會公民/歷史/地理）
 - **核心技術棧**：原生純淨 HTML5 + Vanilla JavaScript (ES6+ 模組化) + Tailwind CSS + PWA (Service Worker 網路優先/自動更新快取) + KaTeX (數學公式即時淨化渲染)
 
 ---

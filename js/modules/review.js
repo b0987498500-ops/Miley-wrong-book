@@ -1252,9 +1252,9 @@ window.ReviewModule = {
     if (!stem || typeof stem !== 'string') return { hasOptions: false, stemMain: stem, options: null };
 
     // Strict Option Delimiter:
-    // Matches option markers like '○ (A)', '(A)', '○ A.', 'A.' preceded by start of string, newline, or '○'
+    // Matches option markers like '○ (A)', '(A)', '○ A.', 'A.' preceded by start of string, newline, or bullets (○, ◉, ●, etc.)
     // It MUST NOT match capital letters inside formulas, words or LaTeX commands (e.g. \overline{AB})
-    const optDelimRegex = /(?:^|\n|\r)\s*(?:(?:[○●]\s*\(?([A-D])\)?)|(?:\(([A-D])\))|(?:([A-D])[\.、]))\s*/g;
+    const optDelimRegex = /(?:^|\n|\r)\s*(?:(?:[○●◉◎◈◆◇■□※★☆▲△▼▽✔✓✘✗✕☑]\s*\(?([A-E])\)?)|(?:\(([A-E])\))|(?:([A-E])[\.、]))\s*/g;
     const matches = [...stem.matchAll(optDelimRegex)];
 
     if (matches && matches.length >= 2) {
