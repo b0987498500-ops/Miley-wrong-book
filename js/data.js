@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v567';
+const STORAGE_KEY = 'miley_wrong_questions_v568';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_eng_indirect_question_be_interested_in_mary_599",
+    "examPeriod": "一段",
+    "subject": "英文",
+    "errorReason": "觀念不懂",
+    "concept": "英文／名詞子句／間接問句（疑問代名詞受詞與介系詞保留）與情緒形容詞片語（be interested in）／桃園大有",
+    "uploadDate": "2026-11-29",
+    "mondayDate": "2026-11-23",
+    "mondayDates": [
+      "2026-11-23"
+    ],
+    "weekLabel": "2026-11-23 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【介系詞防漏陷阱】：\n1.「某人對某事感興趣」固定片語為「人 + be interested in + 事物」，介系詞 in 絕不能漏掉！\n2. 間接問句中，what 是作為介系詞 in 的受詞移至句首（原句：Mary is interested in what），因此句尾必須保留 in，選 (C) Mary is interested in！常誤選 (B) 漏掉 in。",
+    "stem": "Lucy: Do you know what _______?\nKate: Comic books. She always reads them in her free time. 【桃園大有】\n\n○ (A) Mary interests\n○ (B) Mary is interested\n○ (C) Mary is interested in\n○ (D) Mary interests in",
+    "answer": "(C) Mary is interested in",
+    "explanation": "「某人對某事感興趣」固定片語為 be interested in。本句 what 為介系詞 in 的受詞並移至句首，句尾必須保留介系詞 in。(B)漏掉in；(A)(D)動詞用法錯誤。故選 (C)。",
+    "solution": "「某人對某事感興趣」固定片語為 be interested in。本句 what 為介系詞 in 的受詞並移至句首，句尾必須保留介系詞 in。(B)漏掉in；(A)(D)動詞用法錯誤。故選 (C)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_eng_indirect_question_present_perfect_miss_liang_598",
     "examPeriod": "一段",

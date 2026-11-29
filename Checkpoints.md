@@ -4,6 +4,20 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v5.59] - 2026-11-29
+- **新增收錄英文科名詞子句（間接問句介系詞保留）與情緒形容詞片語核心考題 (Q599，總題數達到 703 題)**：
+  - **Q599（桃園大有）**：`Lucy: Do you know what _______? / Kate: Comic books. She always reads them in her free time.`（「某人對某事感興趣」片語為 `be interested in`；間接問句中 `what` 為介系詞 `in` 的受詞移至句首，句尾介系詞 `in` 必須完整保留，故選 (C) `Mary is interested in`）。
+  - **詳盡選項剖析準則全面落實**：
+    - (A) `Mary interests`：動詞 `interest` 為使役動詞，主詞為人時語意錯誤。
+    - (B) `Mary is interested`：遺漏關鍵介系詞 `in`，導致疑問代名詞 `what` 失去受詞位置。
+    - (C) `Mary is interested in`：人作主詞搭配 `be interested in` 且介系詞 `in` 完整保留，完全正確。
+    - (D) `Mary interests in`：動詞 `interest` 不可直接加介系詞 `in`，文法錯誤。
+    - 易錯筆記詳細闡述介系詞防漏口訣與「人 + be interested in」三大句型互換。
+  - **圖文處理規範**：純文字題目不放截圖（`diagramUrl: ""`），呈現 100% 純淨繁體中文排版，選項全數採用標準 `○` 符號前綴無劇透設計。
+- **快取與版本更新**：
+  - 快取版本升級至 `miley-pwa-cache-v5.29`，Service Worker 註冊版次升至 `v=340`。
+  - 資料庫 `STORAGE_KEY` 與腳本快取參數位移至 `v568`，確保跨裝置即時無痛更新。
+
 ## [v5.58] - 2026-11-29
 - **新增收錄英文科名詞子句（間接問句語序）與現在完成式核心段考考題 (Q598，總題數達到 702 題)**：
   - **Q598（臺北實踐）**：`Do you know how long _______ English here?`（主要子句 `Do you know` 接間接問句作受詞，結構固定為「疑問詞＋主詞＋動詞」，不可倒裝，剔除 (B)(D)；搭配 `how long` 表達持續一段時間，時態必須使用現在完成式 `has taught`，故選 (C)）。
