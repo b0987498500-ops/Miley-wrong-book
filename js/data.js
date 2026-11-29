@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v566';
+const STORAGE_KEY = 'miley_wrong_questions_v567';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_eng_indirect_question_present_perfect_miss_liang_598",
+    "examPeriod": "一段",
+    "subject": "英文",
+    "errorReason": "觀念不懂",
+    "concept": "英文／名詞子句／間接問句語序（疑問詞＋主詞＋動詞）與現在完成式（how long）／臺北實踐",
+    "uploadDate": "2026-11-29",
+    "mondayDate": "2026-11-23",
+    "mondayDates": [
+      "2026-11-23"
+    ],
+    "weekLabel": "2026-11-23 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【間接問句黃金口訣】：\n1. 語序口訣：「疑問詞＋主詞＋動詞」，看到名詞子句絕不能倒裝（助動詞不能放主詞前面）！看到 (B) has Miss Liang... 與 (D) did Miss Liang... 秒殺剔除。\n2. 時態考點：詢問持續多久用「how long」，搭配從過去持續到現在的「現在完成式」（have/has + p.p.），所以選 (C) Miss Liang has taught！",
+    "stem": "Do you know how long _______ English here? 【臺北實踐】\n\n○ (A) Miss Liang taught\n○ (B) has Miss Liang taught\n○ (C) Miss Liang has taught\n○ (D) did Miss Liang teach",
+    "answer": "(C) Miss Liang has taught",
+    "explanation": "間接問句作受詞須用直述語序（疑問詞＋主詞＋動詞），排除倒裝的(B)(D)；搭配how long表示持續一段時間，時態須用現在完成式（has taught）。(A)過去式無法表達持續至今。故選 (C)。",
+    "solution": "間接問句作受詞須用直述語序（疑問詞＋主詞＋動詞），排除倒裝的(B)(D)；搭配how long表示持續一段時間，時態須用現在完成式（has taught）。(A)過去式無法表達持續至今。故選 (C)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_his_islamic_civilization_achievements_597",
     "examPeriod": "一段",
