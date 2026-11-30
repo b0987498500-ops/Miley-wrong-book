@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v571';
+const STORAGE_KEY = 'miley_wrong_questions_v572';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_his_renaissance_boccaccio_decameron_black_death_603",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／文藝復興／文學三雄／薄伽丘（十日談、黑死病時代背景、揭露教會虛偽）",
+    "uploadDate": "2026-12-01",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【文藝復興義大利文學三雄】：\n1. 但丁：《神曲》（方言寫作先驅）。\n2. 佩脫拉克：《歌集》（人文主義之父）。\n3. 薄伽丘：《十日談》（黑死病背景、揭露教會腐敗）。",
+    "stem": "【會動的文藝復興】沉浸式藝術展將在 2022 年於臺北和高雄雙城聯展，由臺灣×義大利×美國跨國團隊攜手策辦，觀眾可以一次飽覽全球藝術鉅作，以 AR 介紹原寸仿真、穹頂圓幅投影搭配立體環繞音效等方式多元呈現，帶領人們重返文藝復興。其中，佛羅倫斯的聖母百花大教堂穹頂巨幅壁畫「末日審判」以及西斯汀教堂「亞當的誕生」將「搬」到臺灣來，主辦單位表示，這是全球第一個與世界著名教堂合作的創舉，觀眾可以透過數位多媒體的方式近距離欣賞百花大教堂紅磚大圓拱頂的壯麗宏偉以及構圖繁瑣精細，感受前所未有的視覺體驗。\n\n另外，同時期的文學發展，以人文主義為主，採用題材寫實、生動，多能反映生活。例如《十日談》，以黑死病流行為時代背景，描述出現世生活，揭露教會的罪惡及教士的虛偽等。請問：上述內容是介紹哪一位文學家的著作？\n\n○ (A) 莎士比亞\n○ (B) 佩脫拉克\n○ (C) 但丁\n○ (D) 薄伽丘",
+    "answer": "(D) 薄伽丘",
+    "explanation": "《十日談》以黑死病為背景、揭露教會腐敗，為薄伽丘代表作。但丁著《神曲》；佩脫拉克為人文主義之父。故選 (D)。",
+    "solution": "《十日談》以黑死病為背景、揭露教會腐敗，為薄伽丘代表作。但丁著《神曲》；佩脫拉克為人文主義之父。故選 (D)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_his_renaissance_michelangelo_creation_of_adam_602",
     "examPeriod": "一段",
