@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v568';
+const STORAGE_KEY = 'miley_wrong_questions_v569';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_math_quadrilateral_interior_angles_cap113_20_600",
+    "examPeriod": "一段",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "幾何／多邊形內角和／四邊形內角和360度與平角互補角／113會考",
+    "uploadDate": "2026-11-30",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記：切勿單看三角形猜測大小！善用四邊形內角和 360° 與平角互補關係（∠BEG＝180°－∠1、∠CFG＝180°－∠2），列出兩式即可秒推：∠1－∠3＝5°、∠4－∠2＝5°，兩式相加即得 ∠1＋∠4 ＞ ∠2＋∠3！",
+    "stem": "四邊形 ABCD 中，E、F 兩點在 BC 上，G 點在 AD 上，各點位置如圖所示。連接 GE、GF 後，根據圖中標示的角與角度，判斷下列關係何者正確？〔113.會考〕\n\n○ (A) ∠1＋∠2 ＜ ∠3＋∠4\n○ (B) ∠1＋∠2 ＞ ∠3＋∠4\n○ (C) ∠1＋∠4 ＜ ∠2＋∠3\n○ (D) ∠1＋∠4 ＞ ∠2＋∠3",
+    "answer": "(D) ∠1＋∠4 ＞ ∠2＋∠3",
+    "explanation": "1. 四邊形 ABEG 內角和 360°：100°＋85°＋∠3＋(180°－∠1)＝360° ⇒ ∠1－∠3＝5°。\n2. 四邊形 CDGF 內角和 360°：105°＋70°＋∠4＋(180°－∠2)＝360° ⇒ ∠4－∠2＝5°。\n3. 兩式相加得 (∠1＋∠4)－(∠2＋∠3)＝10° ＞ 0，故 ∠1＋∠4 ＞ ∠2＋∠3。選 (D)。",
+    "solution": "1. 四邊形 ABEG 內角和 360°：100°＋85°＋∠3＋(180°－∠1)＝360° ⇒ ∠1－∠3＝5°。\n2. 四邊形 CDGF 內角和 360°：105°＋70°＋∠4＋(180°－∠2)＝360° ⇒ ∠4－∠2＝5°。\n3. 兩式相加得 (∠1＋∠4)－(∠2＋∠3)＝10° ＞ 0，故 ∠1＋∠4 ＞ ∠2＋∠3。選 (D)。",
+    "diagramUrl": "assets/questions/math_q600_quadrilateral_interior_angles_cap113_20.png"
+  },
   {
     "id": "q_eng_indirect_question_be_interested_in_mary_599",
     "examPeriod": "一段",
