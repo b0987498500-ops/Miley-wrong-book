@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v570';
+const STORAGE_KEY = 'miley_wrong_questions_v571';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_his_renaissance_michelangelo_creation_of_adam_602",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／文藝復興／文藝復興三傑／米開朗基羅（西斯汀禮拜堂壁畫：創世紀、亞當的誕生）",
+    "uploadDate": "2026-12-01",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【文藝復興藝術三傑代表作】：\n1. 達文西：《最後的晚餐》、《蒙娜麗莎》。\n2. 米開朗基羅：西斯汀教堂天頂畫《創世紀》（含〈亞當的誕生〉）、《最後的審判》、雕刻《大衛像》。\n3. 拉斐爾：聖母像、《雅典學院》。\n4. 薄伽丘：文學家，《十日談》（非三傑）。",
+    "stem": "承上題旨所示，請問西斯汀教堂「亞當的誕生」，應為何人的作品？\n\n○ (A) 達文西\n○ (B) 米開朗基羅\n○ (C) 拉斐爾\n○ (D) 薄伽丘",
+    "answer": "(B) 米開朗基羅",
+    "explanation": "米開朗基羅為當時著名的藝術家，〈亞當的誕生〉為其知名作品。故選 (B)。",
+    "solution": "米開朗基羅為當時著名的藝術家，〈亞當的誕生〉為其知名作品。故選 (B)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_his_maya_civilization_map_location_601",
     "examPeriod": "一段",
