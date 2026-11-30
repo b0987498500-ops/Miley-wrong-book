@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v569';
+const STORAGE_KEY = 'miley_wrong_questions_v570';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_his_maya_civilization_map_location_601",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／美洲古文明／馬雅文明地理分佈（猶加敦半島）與象形文字球賽計分板",
+    "uploadDate": "2026-12-01",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【美洲三大古文明地理分佈】：\n1. 甲（墨西哥高原）：阿茲提克文明。\n2. 乙（猶加敦半島）：馬雅文明（象形文字、天文曆法、球賽石板）。\n3. 丁（安地斯山脈）：印加帝國（結繩記事）。",
+    "stem": "2023 年 4 月，考古學家在一處馬雅文明遺址發現一約 40 公斤重的圓形石塊，中央部分刻著兩個相對峙的人，兩人之間有顆球狀物，而其外圍則刻滿象形文字。據推測，此石塊應為一種球類比賽的計分板，至少已有 1,200 年的歷史。文中提到的遺址，應位於圖中何處？\n\n○ (A) 甲\n○ (B) 乙\n○ (C) 丙\n○ (D) 丁",
+    "answer": "(B) 乙",
+    "explanation": "馬雅文明位於中美洲猶加敦半島（乙）；甲為墨西哥高原阿茲提克文明；丁為南美安地斯山脈印加帝國。故選 (B)。",
+    "solution": "馬雅文明位於中美洲猶加敦半島（乙）；甲為墨西哥高原阿茲提克文明；丁為南美安地斯山脈印加帝國。故選 (B)。",
+    "diagramUrl": "assets/questions/soc_his_q601_maya_civilization_map_location.png"
+  },
   {
     "id": "q_math_quadrilateral_interior_angles_cap113_20_600",
     "examPeriod": "一段",
