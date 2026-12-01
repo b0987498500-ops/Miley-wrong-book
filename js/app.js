@@ -469,6 +469,9 @@ class App {
         window.ReviewModule.closeScratchpad();
       }
     }
+    if (tabId !== 'review' && window.ReviewModule?.hideFloatingDiagramPip) {
+      window.ReviewModule.hideFloatingDiagramPip();
+    }
 
     // Update Nav Buttons Active State
     document.querySelectorAll('.nav-item').forEach(item => {

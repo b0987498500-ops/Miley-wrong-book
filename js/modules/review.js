@@ -98,6 +98,7 @@ window.ReviewModule = {
     this.bindWelcomeEvents();
     this.initScratchpad();
     this.bindBookmarkEvents();
+    this.initFloatingDiagramPip();
     this.loadReviewQueue(null, null);
   },
 
@@ -1553,6 +1554,7 @@ window.ReviewModule = {
       this.selectedChoice = null;
       this.hasInteractiveOptions = false;
       this.isAnswerRevealed = false;
+      this.hideFloatingDiagramPip();
       this.updateBookmarkHubUI();
 
       return;
@@ -1775,6 +1777,9 @@ window.ReviewModule = {
     document.getElementById('fc-std-answer').innerText = q.answer || '';
     const solutionText = (q.explanation || q.solution || '').trim();
     window.katexUtils.renderText('fc-solution-steps', solutionText || '本題暫無解析');
+
+    // Sync Floating Diagram PiP state for current question
+    this.syncFloatingDiagramCard(q);
   },
 
   revealAnswer: function(isCorrect) {
@@ -1868,6 +1873,8 @@ window.ReviewModule = {
         }
       }
     }
+
+    setTimeout(() => this.updateFloatingDiagramVisibility(), 60);
   },
 
   handleFeedback: function(isMastered) {
@@ -3109,5 +3116,439 @@ window.ReviewModule = {
 
     // 溫馨提示：筆記已在背景成功傳送，無需跳出網頁，直接專注做下一題！
     this.showToast('✨ 筆記已成功傳送至手帳！繼續下一題 🚀');
+  },
+
+  /* ==================== SMART FLOATING DIAGRAM PiP (智慧懸浮子母附圖窗 + 捲簾收折橫列) ==================== */
+  PIP_POS_STORAGE_KEY: 'miley_pip_pos_v1',
+  PIP_SIZE_STORAGE_KEY: 'miley_pip_size_idx_v1',
+  _pipCurrentQuestionId: null,
+  _pipIsCollapsed: false,
+  _pipIsVisible: false,
+  _pipSizeIndex: 1,
+  _pipCustomPos: null,
+  _pipExpandedAnchor: null,
+  _suppressNextPipClick: false,
+  _pipScrollRaf: null,
+
+  initFloatingDiagramPip: function() {
+    const self = this;
+    const pipEl = document.getElementById('floating-diagram-pip');
+    if (!pipEl) return;
+
+    // 載入儲存的尺寸偏好與懸浮位置偏好
+    try {
+      const savedSize = parseInt(localStorage.getItem(this.PIP_SIZE_STORAGE_KEY), 10);
+      if (!isNaN(savedSize) && savedSize >= 0 && savedSize <= 3) {
+        this._pipSizeIndex = savedSize;
+      }
+      const rawPos = localStorage.getItem(this.PIP_POS_STORAGE_KEY);
+      if (rawPos) {
+        const parsed = JSON.parse(rawPos);
+        if (parsed && typeof parsed.xRatio === 'number' && typeof parsed.yRatio === 'number') {
+          this._pipCustomPos = {
+            xRatio: Math.max(0, Math.min(1, parsed.xRatio)),
+            yRatio: Math.max(0, Math.min(1, parsed.yRatio))
+          };
+        }
+      }
+    } catch (e) {}
+
+    // 綁定頂部尺寸縮放與全螢幕燈箱按鈕
+    const btnDown = document.getElementById('pip-size-down-btn');
+    const btnUp = document.getElementById('pip-size-up-btn');
+    const btnLightbox = document.getElementById('pip-open-lightbox-btn');
+    const btnCollapseUp = document.getElementById('pip-collapse-up-btn');
+    const collapsedBar = document.getElementById('pip-collapsed-bar');
+    const pipBody = document.getElementById('pip-diagram-body');
+    const pipImg = document.getElementById('pip-diagram-img');
+    const origDiagImg = document.getElementById('fc-diagram-img');
+
+    if (btnDown) {
+      btnDown.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (self._pipSizeIndex > 0) {
+          const metrics = self.getPipViewportMetrics(pipEl);
+          const isRightHalf = (pipEl.offsetLeft + pipEl.offsetWidth / 2) > (metrics.vw / 2);
+          const rightEdge = pipEl.offsetLeft + pipEl.offsetWidth;
+          self._pipSizeIndex--;
+          try { localStorage.setItem(self.PIP_SIZE_STORAGE_KEY, String(self._pipSizeIndex)); } catch (err) {}
+          self.applyPipSize();
+          if (isRightHalf) {
+            pipEl.style.left = Math.round(rightEdge - pipEl.offsetWidth) + 'px';
+          }
+          self.clampPipToViewport();
+        }
+      });
+    }
+
+    if (btnUp) {
+      btnUp.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (self._pipSizeIndex < 3) {
+          const metrics = self.getPipViewportMetrics(pipEl);
+          const isRightHalf = (pipEl.offsetLeft + pipEl.offsetWidth / 2) > (metrics.vw / 2);
+          const rightEdge = pipEl.offsetLeft + pipEl.offsetWidth;
+          self._pipSizeIndex++;
+          try { localStorage.setItem(self.PIP_SIZE_STORAGE_KEY, String(self._pipSizeIndex)); } catch (err) {}
+          self.applyPipSize();
+          if (isRightHalf) {
+            pipEl.style.left = Math.round(rightEdge - pipEl.offsetWidth) + 'px';
+          }
+          self.clampPipToViewport();
+        }
+      });
+    }
+
+    if (btnLightbox) {
+      btnLightbox.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (pipImg && pipImg.getAttribute('src')) {
+          window.UploadModule?.openLightbox('題目附圖高清全螢幕放大檢視', pipImg.src);
+        }
+      });
+    }
+
+    if (btnCollapseUp) {
+      btnCollapseUp.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (self._suppressNextPipClick) return;
+        self.setPipCollapsed(true);
+      });
+    }
+
+    if (collapsedBar) {
+      collapsedBar.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (self._suppressNextPipClick) return;
+        self.setPipCollapsed(false);
+      });
+    }
+
+    if (pipBody) {
+      pipBody.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (self._suppressNextPipClick) return;
+        if (pipImg && pipImg.getAttribute('src')) {
+          window.UploadModule?.openLightbox('題目附圖高清全螢幕放大檢視', pipImg.src);
+        }
+      });
+    }
+
+    // 自由拖曳邏輯（支援滑鼠、觸控與觸控筆，展開與收折橫列皆可隨意拖拉）
+    let isPointerDown = false;
+    let hasDragged = false;
+    let startClientX = 0;
+    let startClientY = 0;
+    let startCssLeft = 0;
+    let startCssTop = 0;
+
+    pipEl.addEventListener('pointerdown', (e) => {
+      if (e.button !== undefined && e.button !== 0) return;
+      if (e.target.closest('.pip-ctrl-btn')) return;
+
+      isPointerDown = true;
+      hasDragged = false;
+      startClientX = e.clientX;
+      startClientY = e.clientY;
+
+      startCssLeft = pipEl.offsetLeft;
+      startCssTop = pipEl.offsetTop;
+      pipEl.style.right = 'auto';
+      pipEl.style.bottom = 'auto';
+      pipEl.style.left = startCssLeft + 'px';
+      pipEl.style.top = startCssTop + 'px';
+    });
+
+    window.addEventListener('pointermove', (e) => {
+      if (!isPointerDown) return;
+      const dx = e.clientX - startClientX;
+      const dy = e.clientY - startClientY;
+
+      if (!hasDragged && Math.hypot(dx, dy) > 6) {
+        hasDragged = true;
+        pipEl.classList.add('is-dragging');
+        self._pipExpandedAnchor = null;
+      }
+
+      if (hasDragged) {
+        if (e.cancelable) e.preventDefault();
+        const metrics = self.getPipViewportMetrics(pipEl);
+        const maxLeft = Math.max(8, metrics.vw - pipEl.offsetWidth - 8);
+        const maxTop = Math.max(8, metrics.vh - pipEl.offsetHeight - 8);
+        const nextLeft = Math.max(8, Math.min(maxLeft, startCssLeft + dx / metrics.zoom));
+        const nextTop = Math.max(8, Math.min(maxTop, startCssTop + dy / metrics.zoom));
+
+        pipEl.style.left = Math.round(nextLeft) + 'px';
+        pipEl.style.top = Math.round(nextTop) + 'px';
+      }
+    }, { passive: false });
+
+    const finishDrag = () => {
+      if (!isPointerDown) return;
+      isPointerDown = false;
+      if (hasDragged) {
+        pipEl.classList.remove('is-dragging');
+        self.savePipCustomPosition(pipEl);
+        self._suppressNextPipClick = true;
+        setTimeout(() => { self._suppressNextPipClick = false; }, 80);
+      }
+    };
+
+    window.addEventListener('pointerup', finishDrag);
+    window.addEventListener('pointercancel', finishDrag);
+
+    // 全域捲動與視窗縮放即時偵測（Capture 捕捉 .main-content 與全螢幕捲動）
+    const onScrollOrResize = () => {
+      if (self._pipScrollRaf) return;
+      self._pipScrollRaf = requestAnimationFrame(() => {
+        self._pipScrollRaf = null;
+        self.updateFloatingDiagramVisibility();
+      });
+    };
+
+    document.addEventListener('scroll', onScrollOrResize, { capture: true, passive: true });
+    window.addEventListener('resize', () => {
+      self.applyPipSize();
+      self.updateFloatingDiagramVisibility();
+      if (self._pipIsVisible) {
+        self.clampPipToViewport();
+      }
+    });
+
+    if (origDiagImg) {
+      origDiagImg.addEventListener('load', onScrollOrResize);
+    }
+    if (pipImg) {
+      pipImg.addEventListener('load', () => {
+        if (self._pipIsVisible) self.clampPipToViewport();
+      });
+    }
+  },
+
+  getPipViewportMetrics: function(pipEl) {
+    let zoom = 1;
+    if (pipEl && pipEl.offsetWidth > 0) {
+      const rectW = pipEl.getBoundingClientRect().width;
+      if (rectW > 0) {
+        zoom = rectW / pipEl.offsetWidth;
+      }
+    } else {
+      try {
+        const z = parseFloat(getComputedStyle(document.documentElement).zoom);
+        if (!isNaN(z) && z > 0) zoom = z;
+      } catch (e) {}
+    }
+    return {
+      zoom: zoom || 1,
+      vw: window.innerWidth / (zoom || 1),
+      vh: window.innerHeight / (zoom || 1)
+    };
+  },
+
+  applyPipSize: function() {
+    const pipEl = document.getElementById('floating-diagram-pip');
+    if (!pipEl) return;
+    const isMobile = window.innerWidth <= 768;
+    const widths = isMobile ? [152, 196, 242, 288] : [215, 280, 350, 435];
+    const idx = Math.max(0, Math.min(widths.length - 1, this._pipSizeIndex));
+    if (!this._pipIsCollapsed) {
+      pipEl.style.width = widths[idx] + 'px';
+    }
+    const btnDown = document.getElementById('pip-size-down-btn');
+    const btnUp = document.getElementById('pip-size-up-btn');
+    if (btnDown) btnDown.disabled = (idx <= 0);
+    if (btnUp) btnUp.disabled = (idx >= widths.length - 1);
+  },
+
+  setPipCollapsed: function(collapsed) {
+    const pipEl = document.getElementById('floating-diagram-pip');
+    if (!pipEl) return;
+
+    const metrics = this.getPipViewportMetrics(pipEl);
+    const prevLeft = pipEl.offsetLeft;
+    const prevTop = pipEl.offsetTop;
+    const prevWidth = pipEl.offsetWidth;
+    const prevRight = prevLeft + prevWidth;
+    const isRightHalf = (prevLeft + prevWidth / 2) > (metrics.vw / 2);
+
+    this._pipIsCollapsed = !!collapsed;
+
+    if (this._pipIsCollapsed) {
+      // 紀錄展開時的邊界錨點，讓原地展開時無縫還原位置
+      this._pipExpandedAnchor = {
+        isRightHalf: isRightHalf,
+        leftEdge: prevLeft,
+        rightEdge: prevRight,
+        top: prevTop
+      };
+      pipEl.classList.add('is-collapsed');
+      pipEl.style.right = 'auto';
+      pipEl.style.bottom = 'auto';
+      const newW = pipEl.offsetWidth;
+      const targetLeft = isRightHalf ? (prevRight - newW) : prevLeft;
+      pipEl.style.left = Math.round(targetLeft) + 'px';
+      pipEl.style.top = Math.round(prevTop) + 'px';
+      this.clampPipToViewport();
+    } else {
+      pipEl.classList.remove('is-collapsed');
+      this.applyPipSize();
+      pipEl.style.right = 'auto';
+      pipEl.style.bottom = 'auto';
+      const newW = pipEl.offsetWidth;
+
+      if (this._pipExpandedAnchor) {
+        const anchor = this._pipExpandedAnchor;
+        const targetLeft = anchor.isRightHalf ? (anchor.rightEdge - newW) : anchor.leftEdge;
+        pipEl.style.left = Math.round(targetLeft) + 'px';
+        pipEl.style.top = Math.round(anchor.top) + 'px';
+      } else {
+        const targetLeft = isRightHalf ? (prevRight - newW) : prevLeft;
+        pipEl.style.left = Math.round(targetLeft) + 'px';
+        pipEl.style.top = Math.round(prevTop) + 'px';
+      }
+      this.clampPipToViewport();
+    }
+  },
+
+  clampPipToViewport: function() {
+    const pipEl = document.getElementById('floating-diagram-pip');
+    if (!pipEl || pipEl.classList.contains('hidden')) return;
+
+    const metrics = this.getPipViewportMetrics(pipEl);
+    const maxLeft = Math.max(8, metrics.vw - pipEl.offsetWidth - 8);
+    const maxTop = Math.max(8, metrics.vh - pipEl.offsetHeight - 8);
+
+    const curLeft = Math.max(8, Math.min(maxLeft, pipEl.offsetLeft));
+    const curTop = Math.max(8, Math.min(maxTop, pipEl.offsetTop));
+
+    pipEl.style.right = 'auto';
+    pipEl.style.bottom = 'auto';
+    pipEl.style.left = Math.round(curLeft) + 'px';
+    pipEl.style.top = Math.round(curTop) + 'px';
+  },
+
+  savePipCustomPosition: function(pipEl) {
+    if (!pipEl) return;
+    const metrics = this.getPipViewportMetrics(pipEl);
+    const maxLeft = Math.max(1, metrics.vw - pipEl.offsetWidth - 8);
+    const maxTop = Math.max(1, metrics.vh - pipEl.offsetHeight - 8);
+    const xRatio = Math.max(0, Math.min(1, (pipEl.offsetLeft - 8) / Math.max(1, maxLeft - 8)));
+    const yRatio = Math.max(0, Math.min(1, (pipEl.offsetTop - 8) / Math.max(1, maxTop - 8)));
+    this._pipCustomPos = { xRatio, yRatio };
+    try {
+      localStorage.setItem(this.PIP_POS_STORAGE_KEY, JSON.stringify(this._pipCustomPos));
+    } catch (e) {}
+  },
+
+  applySavedOrDefaultPipPosition: function() {
+    const pipEl = document.getElementById('floating-diagram-pip');
+    if (!pipEl) return;
+
+    const metrics = this.getPipViewportMetrics(pipEl);
+    const maxLeft = Math.max(8, metrics.vw - pipEl.offsetWidth - 8);
+    const maxTop = Math.max(8, metrics.vh - pipEl.offsetHeight - 8);
+
+    pipEl.style.right = 'auto';
+    pipEl.style.bottom = 'auto';
+
+    if (this._pipCustomPos) {
+      const targetLeft = 8 + this._pipCustomPos.xRatio * Math.max(0, maxLeft - 8);
+      const targetTop = 8 + this._pipCustomPos.yRatio * Math.max(0, maxTop - 8);
+      pipEl.style.left = Math.round(Math.max(8, Math.min(maxLeft, targetLeft))) + 'px';
+      pipEl.style.top = Math.round(Math.max(8, Math.min(maxTop, targetTop))) + 'px';
+    } else {
+      // 預設停靠於右上角（恰好在頂部導覽列下方，不擋題目與解析左側文字）
+      const topHeader = document.querySelector('.top-header');
+      let defaultTop = window.innerWidth <= 768 ? 64 : 88;
+      if (topHeader && topHeader.offsetHeight > 0 && getComputedStyle(topHeader).display !== 'none') {
+        const headerBottomCss = topHeader.getBoundingClientRect().bottom / metrics.zoom;
+        defaultTop = Math.max(defaultTop, Math.round(headerBottomCss + 10));
+      }
+      const rightMargin = window.innerWidth <= 768 ? 10 : 24;
+      const defaultLeft = Math.max(8, metrics.vw - pipEl.offsetWidth - rightMargin);
+      pipEl.style.left = Math.round(defaultLeft) + 'px';
+      pipEl.style.top = Math.round(Math.min(maxTop, defaultTop)) + 'px';
+    }
+  },
+
+  syncFloatingDiagramCard: function(q) {
+    const pipEl = document.getElementById('floating-diagram-pip');
+    const pipImg = document.getElementById('pip-diagram-img');
+    if (!pipEl || !pipImg) return;
+
+    if (!q || !q.diagramUrl) {
+      this._pipCurrentQuestionId = q ? q.id : null;
+      this.hideFloatingDiagramPip();
+      return;
+    }
+
+    // 若切換至新題目，預設恢復為「展開的子母畫面」狀態
+    if (this._pipCurrentQuestionId !== q.id) {
+      this._pipCurrentQuestionId = q.id;
+      this._pipIsCollapsed = false;
+      this._pipExpandedAnchor = null;
+      pipEl.classList.remove('is-collapsed');
+      this.applyPipSize();
+    }
+
+    if (pipImg.getAttribute('src') !== q.diagramUrl) {
+      pipImg.src = q.diagramUrl;
+    }
+
+    this.updateFloatingDiagramVisibility();
+  },
+
+  hideFloatingDiagramPip: function() {
+    const pipEl = document.getElementById('floating-diagram-pip');
+    if (!pipEl) return;
+    this._pipIsVisible = false;
+    pipEl.classList.add('hidden');
+    pipEl.classList.remove('is-dragging');
+  },
+
+  updateFloatingDiagramVisibility: function() {
+    const pipEl = document.getElementById('floating-diagram-pip');
+    const diagContainer = document.getElementById('fc-diagram-container');
+    const reviewView = document.getElementById('view-review');
+    if (!pipEl || !diagContainer) return;
+
+    // 僅在「每週錯題複習」頁面且當前題目有附圖時生效
+    const isReviewActive = reviewView ? reviewView.classList.contains('active') : true;
+    const q = (this.activeQuestions && this.activeQuestions.length > 0) ? this.activeQuestions[this.currentIndex] : null;
+    if (!isReviewActive || !q || !q.diagramUrl || diagContainer.classList.contains('hidden')) {
+      if (this._pipIsVisible || !pipEl.classList.contains('hidden')) {
+        this.hideFloatingDiagramPip();
+      }
+      return;
+    }
+
+    const diagRect = diagContainer.getBoundingClientRect();
+    if (diagRect.height <= 0) return;
+
+    const topHeader = document.querySelector('.top-header');
+    let headerBottom = 0;
+    if (topHeader && topHeader.offsetHeight > 0 && getComputedStyle(topHeader).display !== 'none') {
+      const pos = getComputedStyle(topHeader).position;
+      if (pos === 'sticky' || pos === 'fixed') {
+        headerBottom = Math.max(0, topHeader.getBoundingClientRect().bottom);
+      }
+    }
+
+    // 計算原始大圖在頂部導覽列下方剩餘可見的高度
+    const visibleHeightBelowHeader = diagRect.bottom - headerBottom;
+    const showThreshold = diagRect.height * 0.52;
+    const hideThreshold = diagRect.height * 0.64;
+
+    if (!this._pipIsVisible && visibleHeightBelowHeader < showThreshold) {
+      // 原圖已向上滑出超過一半 ➔ 自動平滑浮出子母附圖窗
+      this._pipIsVisible = true;
+      this.applyPipSize();
+      pipEl.classList.remove('hidden');
+      this.applySavedOrDefaultPipPosition();
+      this.clampPipToViewport();
+    } else if (this._pipIsVisible && visibleHeightBelowHeader > hideThreshold) {
+      // 畫面已滑回上方原圖區 ➔ 自動隱藏懸浮窗，避免雙圖重疊干擾
+      this.hideFloatingDiagramPip();
+    }
   }
 };
