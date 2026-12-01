@@ -3118,13 +3118,13 @@ window.ReviewModule = {
     this.showToast('✨ 筆記已成功傳送至手帳！繼續下一題 🚀');
   },
 
-  /* ==================== SMART FLOATING DIAGRAM PiP (智慧懸浮子母附圖窗 + 捲簾收折橫列) ==================== */
+  /* ==================== SMART FLOATING DIAGRAM PiP (智慧懸浮子母附圖窗 + 八向無段縮放 + 捲簾收折橫列) ==================== */
   PIP_POS_STORAGE_KEY: 'miley_pip_pos_v1',
-  PIP_SIZE_STORAGE_KEY: 'miley_pip_size_idx_v1',
+  PIP_WIDTH_STORAGE_KEY: 'miley_pip_custom_width_v2',
   _pipCurrentQuestionId: null,
   _pipIsCollapsed: false,
   _pipIsVisible: false,
-  _pipSizeIndex: 1,
+  _pipCustomWidth: null,
   _pipCustomPos: null,
   _pipExpandedAnchor: null,
   _suppressNextPipClick: false,
@@ -3135,11 +3135,11 @@ window.ReviewModule = {
     const pipEl = document.getElementById('floating-diagram-pip');
     if (!pipEl) return;
 
-    // 載入儲存的尺寸偏好與懸浮位置偏好
+    // 載入儲存的自訂視窗寬度與懸浮位置偏好
     try {
-      const savedSize = parseInt(localStorage.getItem(this.PIP_SIZE_STORAGE_KEY), 10);
-      if (!isNaN(savedSize) && savedSize >= 0 && savedSize <= 3) {
-        this._pipSizeIndex = savedSize;
+      const savedW = parseFloat(localStorage.getItem(this.PIP_WIDTH_STORAGE_KEY));
+      if (!isNaN(savedW) && savedW >= 120 && savedW <= 1400) {
+        this._pipCustomWidth = savedW;
       }
       const rawPos = localStorage.getItem(this.PIP_POS_STORAGE_KEY);
       if (rawPos) {
@@ -3153,60 +3153,10 @@ window.ReviewModule = {
       }
     } catch (e) {}
 
-    // 綁定頂部尺寸縮放與全螢幕燈箱按鈕
-    const btnDown = document.getElementById('pip-size-down-btn');
-    const btnUp = document.getElementById('pip-size-up-btn');
-    const btnLightbox = document.getElementById('pip-open-lightbox-btn');
     const btnCollapseUp = document.getElementById('pip-collapse-up-btn');
     const collapsedBar = document.getElementById('pip-collapsed-bar');
-    const pipBody = document.getElementById('pip-diagram-body');
     const pipImg = document.getElementById('pip-diagram-img');
     const origDiagImg = document.getElementById('fc-diagram-img');
-
-    if (btnDown) {
-      btnDown.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (self._pipSizeIndex > 0) {
-          const metrics = self.getPipViewportMetrics(pipEl);
-          const isRightHalf = (pipEl.offsetLeft + pipEl.offsetWidth / 2) > (metrics.vw / 2);
-          const rightEdge = pipEl.offsetLeft + pipEl.offsetWidth;
-          self._pipSizeIndex--;
-          try { localStorage.setItem(self.PIP_SIZE_STORAGE_KEY, String(self._pipSizeIndex)); } catch (err) {}
-          self.applyPipSize();
-          if (isRightHalf) {
-            pipEl.style.left = Math.round(rightEdge - pipEl.offsetWidth) + 'px';
-          }
-          self.clampPipToViewport();
-        }
-      });
-    }
-
-    if (btnUp) {
-      btnUp.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (self._pipSizeIndex < 3) {
-          const metrics = self.getPipViewportMetrics(pipEl);
-          const isRightHalf = (pipEl.offsetLeft + pipEl.offsetWidth / 2) > (metrics.vw / 2);
-          const rightEdge = pipEl.offsetLeft + pipEl.offsetWidth;
-          self._pipSizeIndex++;
-          try { localStorage.setItem(self.PIP_SIZE_STORAGE_KEY, String(self._pipSizeIndex)); } catch (err) {}
-          self.applyPipSize();
-          if (isRightHalf) {
-            pipEl.style.left = Math.round(rightEdge - pipEl.offsetWidth) + 'px';
-          }
-          self.clampPipToViewport();
-        }
-      });
-    }
-
-    if (btnLightbox) {
-      btnLightbox.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (pipImg && pipImg.getAttribute('src')) {
-          window.UploadModule?.openLightbox('題目附圖高清全螢幕放大檢視', pipImg.src);
-        }
-      });
-    }
 
     if (btnCollapseUp) {
       btnCollapseUp.addEventListener('click', (e) => {
@@ -3224,78 +3174,218 @@ window.ReviewModule = {
       });
     }
 
-    if (pipBody) {
-      pipBody.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (self._suppressNextPipClick) return;
-        if (pipImg && pipImg.getAttribute('src')) {
-          window.UploadModule?.openLightbox('題目附圖高清全螢幕放大檢視', pipImg.src);
-        }
-      });
-    }
-
-    // 自由拖曳邏輯（支援滑鼠、觸控與觸控筆，展開與收折橫列皆可隨意拖拉）
-    let isPointerDown = false;
-    let hasDragged = false;
+    // 統一指標互動引擎：支援「八方向邊框/四角動態縮放視窗」與「按住視窗自由拖曳移動」
+    let mode = null; // 'drag' | 'resize' | null
+    let resizeDir = '';
+    let hasMoved = false;
     let startClientX = 0;
     let startClientY = 0;
-    let startCssLeft = 0;
-    let startCssTop = 0;
+    let startLeft = 0;
+    let startTop = 0;
+    let startW = 0;
+    let startH = 0;
+    let fixedExtraW = 19;
+    let fixedExtraH = 68;
+    let imgAspect = 1.5;
 
     pipEl.addEventListener('pointerdown', (e) => {
       if (e.button !== undefined && e.button !== 0) return;
-      if (e.target.closest('.pip-ctrl-btn')) return;
 
-      isPointerDown = true;
-      hasDragged = false;
+      const handleEl = e.target.closest('.pip-resize-handle');
       startClientX = e.clientX;
       startClientY = e.clientY;
+      startLeft = pipEl.offsetLeft;
+      startTop = pipEl.offsetTop;
+      startW = pipEl.offsetWidth;
+      startH = pipEl.offsetHeight;
 
-      startCssLeft = pipEl.offsetLeft;
-      startCssTop = pipEl.offsetTop;
       pipEl.style.right = 'auto';
       pipEl.style.bottom = 'auto';
-      pipEl.style.left = startCssLeft + 'px';
-      pipEl.style.top = startCssTop + 'px';
+      pipEl.style.left = startLeft + 'px';
+      pipEl.style.top = startTop + 'px';
+
+      if (handleEl && !self._pipIsCollapsed) {
+        e.preventDefault();
+        e.stopPropagation();
+        mode = 'resize';
+        resizeDir = handleEl.getAttribute('data-resize') || 'se';
+        hasMoved = false;
+
+        const chrome = self.getPipChromeAndAspect();
+        fixedExtraW = chrome.extraW;
+        fixedExtraH = chrome.extraH;
+        imgAspect = chrome.aspect;
+
+        pipEl.classList.add('is-resizing');
+        self._pipExpandedAnchor = null;
+        return;
+      }
+
+      mode = 'drag';
+      hasMoved = false;
     });
 
     window.addEventListener('pointermove', (e) => {
-      if (!isPointerDown) return;
-      const dx = e.clientX - startClientX;
-      const dy = e.clientY - startClientY;
+      if (!mode) return;
+      const dxScreen = e.clientX - startClientX;
+      const dyScreen = e.clientY - startClientY;
 
-      if (!hasDragged && Math.hypot(dx, dy) > 6) {
-        hasDragged = true;
-        pipEl.classList.add('is-dragging');
-        self._pipExpandedAnchor = null;
-      }
-
-      if (hasDragged) {
+      if (mode === 'resize') {
         if (e.cancelable) e.preventDefault();
-        const metrics = self.getPipViewportMetrics(pipEl);
-        const maxLeft = Math.max(8, metrics.vw - pipEl.offsetWidth - 8);
-        const maxTop = Math.max(8, metrics.vh - pipEl.offsetHeight - 8);
-        const nextLeft = Math.max(8, Math.min(maxLeft, startCssLeft + dx / metrics.zoom));
-        const nextTop = Math.max(8, Math.min(maxTop, startCssTop + dy / metrics.zoom));
+        hasMoved = true;
 
+        const metrics = self.getPipViewportMetrics(pipEl);
+        const dx = dxScreen / metrics.zoom;
+        const dy = dyScreen / metrics.zoom;
+        const MARGIN = 6;
+        const MIN_W = window.innerWidth <= 768 ? 125 : 140;
+
+        const startRight = startLeft + startW;
+        const startBottom = startTop + startH;
+        const isRightHalf = (startLeft + startW / 2) > (metrics.vw / 2);
+        const isBottomHalf = (startTop + startH / 2) > (metrics.vh / 2);
+
+        const wFromH = (h) => (h - fixedExtraH) * imgAspect + fixedExtraW;
+        const hFromW = (w) => (w - fixedExtraW) / imgAspect + fixedExtraH;
+
+        let desiredW = startW;
+        let maxW = metrics.vw - MARGIN * 2;
+
+        if (resizeDir === 'e') {
+          desiredW = startW + dx;
+          const maxByRight = metrics.vw - startLeft - MARGIN;
+          const maxByScreenH = wFromH(metrics.vh - MARGIN * 2);
+          maxW = Math.min(maxByRight, maxByScreenH);
+        } else if (resizeDir === 'w') {
+          desiredW = startW - dx;
+          const maxByLeft = startRight - MARGIN;
+          const maxByScreenH = wFromH(metrics.vh - MARGIN * 2);
+          maxW = Math.min(maxByLeft, maxByScreenH);
+        } else if (resizeDir === 's') {
+          desiredW = wFromH(startH + dy);
+          const maxByBottom = wFromH(metrics.vh - startTop - MARGIN);
+          const maxByScreenW = metrics.vw - MARGIN * 2;
+          maxW = Math.min(maxByBottom, maxByScreenW);
+        } else if (resizeDir === 'n') {
+          desiredW = wFromH(startH - dy);
+          const maxByTop = wFromH(startBottom - MARGIN);
+          const maxByScreenW = metrics.vw - MARGIN * 2;
+          maxW = Math.min(maxByTop, maxByScreenW);
+        } else if (resizeDir === 'se') {
+          const wx = startW + dx;
+          const wy = wFromH(startH + dy);
+          desiredW = Math.abs(dx) >= Math.abs(dy) * imgAspect ? wx : wy;
+          maxW = Math.min(metrics.vw - startLeft - MARGIN, wFromH(metrics.vh - startTop - MARGIN));
+        } else if (resizeDir === 'sw') {
+          const wx = startW - dx;
+          const wy = wFromH(startH + dy);
+          desiredW = Math.abs(dx) >= Math.abs(dy) * imgAspect ? wx : wy;
+          maxW = Math.min(startRight - MARGIN, wFromH(metrics.vh - startTop - MARGIN));
+        } else if (resizeDir === 'ne') {
+          const wx = startW + dx;
+          const wy = wFromH(startH - dy);
+          desiredW = Math.abs(dx) >= Math.abs(dy) * imgAspect ? wx : wy;
+          maxW = Math.min(metrics.vw - startLeft - MARGIN, wFromH(startBottom - MARGIN));
+        } else if (resizeDir === 'nw') {
+          const wx = startW - dx;
+          const wy = wFromH(startH - dy);
+          desiredW = Math.abs(dx) >= Math.abs(dy) * imgAspect ? wx : wy;
+          maxW = Math.min(startRight - MARGIN, wFromH(startBottom - MARGIN));
+        }
+
+        const minAllowedW = Math.max(MIN_W, wFromH(fixedExtraH + 55));
+        const finalW = Math.max(minAllowedW, Math.min(Math.max(minAllowedW, maxW), desiredW));
+        const finalH = hFromW(finalW);
+
+        let nextLeft = startLeft;
+        let nextTop = startTop;
+
+        if (resizeDir === 'e') {
+          nextLeft = startLeft;
+          nextTop = isBottomHalf ? (startBottom - finalH) : startTop;
+        } else if (resizeDir === 'w') {
+          nextLeft = startRight - finalW;
+          nextTop = isBottomHalf ? (startBottom - finalH) : startTop;
+        } else if (resizeDir === 's') {
+          nextTop = startTop;
+          nextLeft = isRightHalf ? (startRight - finalW) : startLeft;
+        } else if (resizeDir === 'n') {
+          nextTop = startBottom - finalH;
+          nextLeft = isRightHalf ? (startRight - finalW) : startLeft;
+        } else if (resizeDir === 'se') {
+          nextLeft = startLeft;
+          nextTop = startTop;
+        } else if (resizeDir === 'sw') {
+          nextLeft = startRight - finalW;
+          nextTop = startTop;
+        } else if (resizeDir === 'ne') {
+          nextLeft = startLeft;
+          nextTop = startBottom - finalH;
+        } else if (resizeDir === 'nw') {
+          nextLeft = startRight - finalW;
+          nextTop = startBottom - finalH;
+        }
+
+        nextLeft = Math.max(MARGIN, Math.min(metrics.vw - finalW - MARGIN, nextLeft));
+        nextTop = Math.max(MARGIN, Math.min(metrics.vh - finalH - MARGIN, nextTop));
+
+        pipEl.style.width = Math.round(finalW) + 'px';
+        pipEl.style.height = Math.round(finalH) + 'px';
         pipEl.style.left = Math.round(nextLeft) + 'px';
         pipEl.style.top = Math.round(nextTop) + 'px';
+
+        self._pipCustomWidth = Math.round(finalW);
+        return;
+      }
+
+      if (mode === 'drag') {
+        if (!hasMoved && Math.hypot(dxScreen, dyScreen) > 5) {
+          hasMoved = true;
+          pipEl.classList.add('is-dragging');
+          self._pipExpandedAnchor = null;
+        }
+
+        if (hasMoved) {
+          if (e.cancelable) e.preventDefault();
+          const metrics = self.getPipViewportMetrics(pipEl);
+          const maxLeft = Math.max(6, metrics.vw - pipEl.offsetWidth - 6);
+          const maxTop = Math.max(6, metrics.vh - pipEl.offsetHeight - 6);
+          const nextLeft = Math.max(6, Math.min(maxLeft, startLeft + dxScreen / metrics.zoom));
+          const nextTop = Math.max(6, Math.min(maxTop, startTop + dyScreen / metrics.zoom));
+
+          pipEl.style.left = Math.round(nextLeft) + 'px';
+          pipEl.style.top = Math.round(nextTop) + 'px';
+        }
       }
     }, { passive: false });
 
-    const finishDrag = () => {
-      if (!isPointerDown) return;
-      isPointerDown = false;
-      if (hasDragged) {
-        pipEl.classList.remove('is-dragging');
-        self.savePipCustomPosition(pipEl);
-        self._suppressNextPipClick = true;
-        setTimeout(() => { self._suppressNextPipClick = false; }, 80);
+    const finishPointer = () => {
+      if (!mode) return;
+      const prevMode = mode;
+      mode = null;
+
+      if (prevMode === 'resize') {
+        pipEl.classList.remove('is-resizing');
+        if (hasMoved) {
+          if (self._pipCustomWidth) {
+            try { localStorage.setItem(self.PIP_WIDTH_STORAGE_KEY, String(self._pipCustomWidth)); } catch (err) {}
+          }
+          self.savePipCustomPosition(pipEl);
+          self._suppressNextPipClick = true;
+          setTimeout(() => { self._suppressNextPipClick = false; }, 90);
+        }
+      } else if (prevMode === 'drag') {
+        if (hasMoved) {
+          pipEl.classList.remove('is-dragging');
+          self.savePipCustomPosition(pipEl);
+          self._suppressNextPipClick = true;
+          setTimeout(() => { self._suppressNextPipClick = false; }, 90);
+        }
       }
     };
 
-    window.addEventListener('pointerup', finishDrag);
-    window.addEventListener('pointercancel', finishDrag);
+    window.addEventListener('pointerup', finishPointer);
+    window.addEventListener('pointercancel', finishPointer);
 
     // 全域捲動與視窗縮放即時偵測（Capture 捕捉 .main-content 與全螢幕捲動）
     const onScrollOrResize = () => {
@@ -3308,11 +3398,11 @@ window.ReviewModule = {
 
     document.addEventListener('scroll', onScrollOrResize, { capture: true, passive: true });
     window.addEventListener('resize', () => {
-      self.applyPipSize();
-      self.updateFloatingDiagramVisibility();
       if (self._pipIsVisible) {
+        self.applyPipSize();
         self.clampPipToViewport();
       }
+      self.updateFloatingDiagramVisibility();
     });
 
     if (origDiagImg) {
@@ -3320,9 +3410,39 @@ window.ReviewModule = {
     }
     if (pipImg) {
       pipImg.addEventListener('load', () => {
-        if (self._pipIsVisible) self.clampPipToViewport();
+        if (self._pipIsVisible && !self._pipIsCollapsed) {
+          const metrics = self.getPipViewportMetrics(pipEl);
+          const isRightHalf = (pipEl.offsetLeft + pipEl.offsetWidth / 2) > (metrics.vw / 2);
+          const rightEdge = pipEl.offsetLeft + pipEl.offsetWidth;
+          self.applyPipSize();
+          if (isRightHalf) {
+            pipEl.style.left = Math.round(rightEdge - pipEl.offsetWidth) + 'px';
+          }
+          self.clampPipToViewport();
+        }
       });
     }
+  },
+
+  getPipChromeAndAspect: function() {
+    const pipEl = document.getElementById('floating-diagram-pip');
+    const headerEl = document.getElementById('pip-drag-header');
+    const collapseBtn = document.getElementById('pip-collapse-up-btn');
+    const pipImg = document.getElementById('pip-diagram-img');
+
+    const headerH = (headerEl && headerEl.offsetHeight > 0) ? headerEl.offsetHeight : 27;
+    const footerH = (collapseBtn && collapseBtn.offsetHeight > 0) ? collapseBtn.offsetHeight : 26;
+    const extraW = 19; // 左右 padding (8*2) + 邊框 (1.5*2)
+    const extraH = headerH + footerH + 15; // 頂列 + 底列 + 上下 padding (6*2) + 邊框 (1.5*2)
+
+    let aspect = 1.45;
+    if (pipImg && pipImg.naturalWidth > 0 && pipImg.naturalHeight > 0) {
+      aspect = pipImg.naturalWidth / pipImg.naturalHeight;
+    } else if (pipEl && pipEl.offsetWidth > extraW && pipEl.offsetHeight > extraH) {
+      aspect = (pipEl.offsetWidth - extraW) / (pipEl.offsetHeight - extraH);
+    }
+    aspect = Math.max(0.25, Math.min(5.0, aspect));
+    return { extraW, extraH, aspect };
   },
 
   getPipViewportMetrics: function(pipEl) {
@@ -3347,17 +3467,23 @@ window.ReviewModule = {
 
   applyPipSize: function() {
     const pipEl = document.getElementById('floating-diagram-pip');
-    if (!pipEl) return;
+    if (!pipEl || this._pipIsCollapsed) return;
+
+    const metrics = this.getPipViewportMetrics(pipEl);
+    const chrome = this.getPipChromeAndAspect();
     const isMobile = window.innerWidth <= 768;
-    const widths = isMobile ? [152, 196, 242, 288] : [215, 280, 350, 435];
-    const idx = Math.max(0, Math.min(widths.length - 1, this._pipSizeIndex));
-    if (!this._pipIsCollapsed) {
-      pipEl.style.width = widths[idx] + 'px';
-    }
-    const btnDown = document.getElementById('pip-size-down-btn');
-    const btnUp = document.getElementById('pip-size-up-btn');
-    if (btnDown) btnDown.disabled = (idx <= 0);
-    if (btnUp) btnUp.disabled = (idx >= widths.length - 1);
+    const defaultW = isMobile ? 196 : 285;
+    const minW = isMobile ? 125 : 140;
+    const maxWByScreen = Math.max(minW, metrics.vw - 16);
+    const maxHByScreen = Math.max(chrome.extraH + 60, metrics.vh - 16);
+    const maxWByHeight = (maxHByScreen - chrome.extraH) * chrome.aspect + chrome.extraW;
+
+    let targetW = this._pipCustomWidth || defaultW;
+    targetW = Math.max(minW, Math.min(Math.min(maxWByScreen, maxWByHeight), targetW));
+    const targetH = (targetW - chrome.extraW) / chrome.aspect + chrome.extraH;
+
+    pipEl.style.width = Math.round(targetW) + 'px';
+    pipEl.style.height = Math.round(targetH) + 'px';
   },
 
   setPipCollapsed: function(collapsed) {
@@ -3374,7 +3500,6 @@ window.ReviewModule = {
     this._pipIsCollapsed = !!collapsed;
 
     if (this._pipIsCollapsed) {
-      // 紀錄展開時的邊界錨點，讓原地展開時無縫還原位置
       this._pipExpandedAnchor = {
         isRightHalf: isRightHalf,
         leftEdge: prevLeft,
@@ -3415,11 +3540,11 @@ window.ReviewModule = {
     if (!pipEl || pipEl.classList.contains('hidden')) return;
 
     const metrics = this.getPipViewportMetrics(pipEl);
-    const maxLeft = Math.max(8, metrics.vw - pipEl.offsetWidth - 8);
-    const maxTop = Math.max(8, metrics.vh - pipEl.offsetHeight - 8);
+    const maxLeft = Math.max(6, metrics.vw - pipEl.offsetWidth - 6);
+    const maxTop = Math.max(6, metrics.vh - pipEl.offsetHeight - 6);
 
-    const curLeft = Math.max(8, Math.min(maxLeft, pipEl.offsetLeft));
-    const curTop = Math.max(8, Math.min(maxTop, pipEl.offsetTop));
+    const curLeft = Math.max(6, Math.min(maxLeft, pipEl.offsetLeft));
+    const curTop = Math.max(6, Math.min(maxTop, pipEl.offsetTop));
 
     pipEl.style.right = 'auto';
     pipEl.style.bottom = 'auto';
@@ -3430,10 +3555,10 @@ window.ReviewModule = {
   savePipCustomPosition: function(pipEl) {
     if (!pipEl) return;
     const metrics = this.getPipViewportMetrics(pipEl);
-    const maxLeft = Math.max(1, metrics.vw - pipEl.offsetWidth - 8);
-    const maxTop = Math.max(1, metrics.vh - pipEl.offsetHeight - 8);
-    const xRatio = Math.max(0, Math.min(1, (pipEl.offsetLeft - 8) / Math.max(1, maxLeft - 8)));
-    const yRatio = Math.max(0, Math.min(1, (pipEl.offsetTop - 8) / Math.max(1, maxTop - 8)));
+    const maxLeft = Math.max(1, metrics.vw - pipEl.offsetWidth - 6);
+    const maxTop = Math.max(1, metrics.vh - pipEl.offsetHeight - 6);
+    const xRatio = Math.max(0, Math.min(1, (pipEl.offsetLeft - 6) / Math.max(1, maxLeft - 6)));
+    const yRatio = Math.max(0, Math.min(1, (pipEl.offsetTop - 6) / Math.max(1, maxTop - 6)));
     this._pipCustomPos = { xRatio, yRatio };
     try {
       localStorage.setItem(this.PIP_POS_STORAGE_KEY, JSON.stringify(this._pipCustomPos));
@@ -3445,19 +3570,18 @@ window.ReviewModule = {
     if (!pipEl) return;
 
     const metrics = this.getPipViewportMetrics(pipEl);
-    const maxLeft = Math.max(8, metrics.vw - pipEl.offsetWidth - 8);
-    const maxTop = Math.max(8, metrics.vh - pipEl.offsetHeight - 8);
+    const maxLeft = Math.max(6, metrics.vw - pipEl.offsetWidth - 6);
+    const maxTop = Math.max(6, metrics.vh - pipEl.offsetHeight - 6);
 
     pipEl.style.right = 'auto';
     pipEl.style.bottom = 'auto';
 
     if (this._pipCustomPos) {
-      const targetLeft = 8 + this._pipCustomPos.xRatio * Math.max(0, maxLeft - 8);
-      const targetTop = 8 + this._pipCustomPos.yRatio * Math.max(0, maxTop - 8);
-      pipEl.style.left = Math.round(Math.max(8, Math.min(maxLeft, targetLeft))) + 'px';
-      pipEl.style.top = Math.round(Math.max(8, Math.min(maxTop, targetTop))) + 'px';
+      const targetLeft = 6 + this._pipCustomPos.xRatio * Math.max(0, maxLeft - 6);
+      const targetTop = 6 + this._pipCustomPos.yRatio * Math.max(0, maxTop - 6);
+      pipEl.style.left = Math.round(Math.max(6, Math.min(maxLeft, targetLeft))) + 'px';
+      pipEl.style.top = Math.round(Math.max(6, Math.min(maxTop, targetTop))) + 'px';
     } else {
-      // 預設停靠於右上角（恰好在頂部導覽列下方，不擋題目與解析左側文字）
       const topHeader = document.querySelector('.top-header');
       let defaultTop = window.innerWidth <= 768 ? 64 : 88;
       if (topHeader && topHeader.offsetHeight > 0 && getComputedStyle(topHeader).display !== 'none') {
@@ -3465,7 +3589,7 @@ window.ReviewModule = {
         defaultTop = Math.max(defaultTop, Math.round(headerBottomCss + 10));
       }
       const rightMargin = window.innerWidth <= 768 ? 10 : 24;
-      const defaultLeft = Math.max(8, metrics.vw - pipEl.offsetWidth - rightMargin);
+      const defaultLeft = Math.max(6, metrics.vw - pipEl.offsetWidth - rightMargin);
       pipEl.style.left = Math.round(defaultLeft) + 'px';
       pipEl.style.top = Math.round(Math.min(maxTop, defaultTop)) + 'px';
     }
@@ -3482,17 +3606,21 @@ window.ReviewModule = {
       return;
     }
 
-    // 若切換至新題目，預設恢復為「展開的子母畫面」狀態
-    if (this._pipCurrentQuestionId !== q.id) {
+    const isNewQuestion = (this._pipCurrentQuestionId !== q.id);
+    if (isNewQuestion) {
       this._pipCurrentQuestionId = q.id;
       this._pipIsCollapsed = false;
       this._pipExpandedAnchor = null;
       pipEl.classList.remove('is-collapsed');
-      this.applyPipSize();
     }
 
     if (pipImg.getAttribute('src') !== q.diagramUrl) {
       pipImg.src = q.diagramUrl;
+    }
+
+    if (this._pipIsVisible && !this._pipIsCollapsed) {
+      this.applyPipSize();
+      this.clampPipToViewport();
     }
 
     this.updateFloatingDiagramVisibility();
@@ -3503,7 +3631,7 @@ window.ReviewModule = {
     if (!pipEl) return;
     this._pipIsVisible = false;
     pipEl.classList.add('hidden');
-    pipEl.classList.remove('is-dragging');
+    pipEl.classList.remove('is-dragging', 'is-resizing');
   },
 
   updateFloatingDiagramVisibility: function() {
@@ -3512,7 +3640,6 @@ window.ReviewModule = {
     const reviewView = document.getElementById('view-review');
     if (!pipEl || !diagContainer) return;
 
-    // 僅在「每週錯題複習」頁面且當前題目有附圖時生效
     const isReviewActive = reviewView ? reviewView.classList.contains('active') : true;
     const q = (this.activeQuestions && this.activeQuestions.length > 0) ? this.activeQuestions[this.currentIndex] : null;
     if (!isReviewActive || !q || !q.diagramUrl || diagContainer.classList.contains('hidden')) {
@@ -3534,20 +3661,17 @@ window.ReviewModule = {
       }
     }
 
-    // 計算原始大圖在頂部導覽列下方剩餘可見的高度
     const visibleHeightBelowHeader = diagRect.bottom - headerBottom;
     const showThreshold = diagRect.height * 0.52;
     const hideThreshold = diagRect.height * 0.64;
 
     if (!this._pipIsVisible && visibleHeightBelowHeader < showThreshold) {
-      // 原圖已向上滑出超過一半 ➔ 自動平滑浮出子母附圖窗
       this._pipIsVisible = true;
-      this.applyPipSize();
       pipEl.classList.remove('hidden');
+      this.applyPipSize();
       this.applySavedOrDefaultPipPosition();
       this.clampPipToViewport();
     } else if (this._pipIsVisible && visibleHeightBelowHeader > hideThreshold) {
-      // 畫面已滑回上方原圖區 ➔ 自動隱藏懸浮窗，避免雙圖重疊干擾
       this.hideFloatingDiagramPip();
     }
   }

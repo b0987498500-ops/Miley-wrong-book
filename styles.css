@@ -8267,7 +8267,7 @@ body.light-theme .btn-sidebar-install:hover {
   }
 }
 
-/* ==================== SMART FLOATING DIAGRAM PiP (智慧懸浮子母附圖窗 + 捲簾橫列) ==================== */
+/* ==================== SMART FLOATING DIAGRAM PiP (智慧懸浮子母附圖窗 + 八向無段縮放 + 捲簾橫列) ==================== */
 .floating-diagram-pip {
   position: fixed;
   top: 86px;
@@ -8280,21 +8280,17 @@ body.light-theme .btn-sidebar-install:hover {
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.06) inset;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  overflow: hidden;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
   user-select: none;
   -webkit-user-select: none;
   touch-action: none;
-  transition: opacity 0.22s ease, transform 0.22s ease, width 0.18s ease, box-shadow 0.2s ease;
+  transition: opacity 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .floating-diagram-pip.hidden {
   display: none !important;
-}
-
-.floating-diagram-pip.pip-fade-out {
-  opacity: 0;
-  pointer-events: none;
-  transform: translateY(-6px) scale(0.97);
 }
 
 .floating-diagram-pip.is-dragging {
@@ -8303,11 +8299,148 @@ body.light-theme .btn-sidebar-install:hover {
   box-shadow: 0 22px 48px rgba(0, 0, 0, 0.68), 0 0 0 2px rgba(129, 140, 248, 0.85);
 }
 
+.floating-diagram-pip.is-resizing {
+  transition: none !important;
+  border-color: rgba(129, 140, 248, 0.95);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.7), 0 0 0 2px rgba(99, 102, 241, 0.75);
+}
+
+/* 八方向無段拉動縮放控制邊條與四角感應區 */
+.pip-resize-handle {
+  position: absolute;
+  z-index: 6;
+  touch-action: none;
+}
+
+.pip-resize-n {
+  top: -5px;
+  left: 11px;
+  right: 11px;
+  height: 10px;
+  cursor: ns-resize;
+}
+
+.pip-resize-s {
+  bottom: -6px;
+  left: 11px;
+  right: 11px;
+  height: 9px;
+  cursor: ns-resize;
+}
+
+.pip-resize-w {
+  left: -5px;
+  top: 11px;
+  bottom: 11px;
+  width: 10px;
+  cursor: ew-resize;
+}
+
+.pip-resize-e {
+  right: -5px;
+  top: 11px;
+  bottom: 11px;
+  width: 10px;
+  cursor: ew-resize;
+}
+
+.pip-resize-nw,
+.pip-resize-ne,
+.pip-resize-sw,
+.pip-resize-se {
+  width: 16px;
+  height: 16px;
+  z-index: 8;
+}
+
+.pip-resize-nw {
+  top: -6px;
+  left: -6px;
+  cursor: nwse-resize;
+}
+
+.pip-resize-ne {
+  top: -6px;
+  right: -6px;
+  cursor: nesw-resize;
+}
+
+.pip-resize-sw {
+  bottom: -6px;
+  left: -6px;
+  cursor: nesw-resize;
+}
+
+.pip-resize-se {
+  bottom: -6px;
+  right: -6px;
+  cursor: nwse-resize;
+}
+
+/* 滑鼠移入或縮放時四角微光提示線，直覺提示可拉動四角縮放 */
+.pip-resize-nw::after,
+.pip-resize-ne::after,
+.pip-resize-sw::after,
+.pip-resize-se::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-color: rgba(165, 180, 252, 0.85);
+  border-style: solid;
+  opacity: 0;
+  transition: opacity 0.18s ease;
+  pointer-events: none;
+}
+
+.pip-resize-nw::after {
+  top: 4px;
+  left: 4px;
+  border-width: 2px 0 0 2px;
+  border-top-left-radius: 4px;
+}
+
+.pip-resize-ne::after {
+  top: 4px;
+  right: 4px;
+  border-width: 2px 2px 0 0;
+  border-top-right-radius: 4px;
+}
+
+.pip-resize-sw::after {
+  bottom: 4px;
+  left: 4px;
+  border-width: 0 0 2px 2px;
+  border-bottom-left-radius: 4px;
+}
+
+.pip-resize-se::after {
+  bottom: 4px;
+  right: 4px;
+  border-width: 0 2px 2px 0;
+  border-bottom-right-radius: 4px;
+}
+
+.floating-diagram-pip:hover .pip-resize-nw::after,
+.floating-diagram-pip:hover .pip-resize-ne::after,
+.floating-diagram-pip:hover .pip-resize-sw::after,
+.floating-diagram-pip:hover .pip-resize-se::after,
+.floating-diagram-pip.is-resizing .pip-resize-nw::after,
+.floating-diagram-pip.is-resizing .pip-resize-ne::after,
+.floating-diagram-pip.is-resizing .pip-resize-sw::after,
+.floating-diagram-pip.is-resizing .pip-resize-se::after {
+  opacity: 1;
+}
+
 /* 展開狀態 / 收折狀態切換 */
 .floating-diagram-pip .pip-expanded-wrap {
   display: flex;
   flex-direction: column;
   width: 100%;
+  height: 100%;
+  min-height: 0;
+  border-radius: 12.5px;
+  overflow: hidden;
 }
 
 .floating-diagram-pip .pip-collapsed-bar {
@@ -8316,10 +8449,15 @@ body.light-theme .btn-sidebar-install:hover {
 
 .floating-diagram-pip.is-collapsed {
   width: auto !important;
+  height: auto !important;
   min-width: 168px;
   border-radius: 999px;
   border-color: rgba(129, 140, 248, 0.65);
   box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+}
+
+.floating-diagram-pip.is-collapsed .pip-resize-handle {
+  display: none !important;
 }
 
 .floating-diagram-pip.is-collapsed .pip-expanded-wrap {
@@ -8369,13 +8507,14 @@ body.light-theme .btn-sidebar-install:hover {
   color: #ffffff;
 }
 
-/* 頂部拖曳標題與縮放列 */
+/* 頂部簡潔拖曳標題列（無多餘按鈕干擾） */
 .pip-header {
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 6px 10px;
-  background: rgba(30, 41, 59, 0.92);
+  padding: 5px 10px;
+  background: rgba(30, 41, 59, 0.94);
   border-bottom: 1px solid rgba(255, 255, 255, 0.09);
   cursor: grab;
 }
@@ -8388,63 +8527,43 @@ body.light-theme .btn-sidebar-install:hover {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 700;
   color: #e2e8f0;
   letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 
 .pip-grip-icon {
   color: #94a3b8;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
 }
 
 .pip-img-icon {
   color: #818cf8;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
 }
 
-.pip-header-actions {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.pip-ctrl-btn {
-  width: 22px;
-  height: 22px;
-  border-radius: 6px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: rgba(15, 23, 42, 0.65);
-  color: #cbd5e1;
+.pip-resize-hint {
   font-size: 0.68rem;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all 0.15s ease;
+  color: #94a3b8;
+  opacity: 0.72;
+  white-space: nowrap;
+  margin-left: 6px;
 }
 
-.pip-ctrl-btn:hover {
-  background: rgba(99, 102, 241, 0.45);
-  border-color: rgba(165, 180, 252, 0.6);
-  color: #ffffff;
-}
-
-.pip-ctrl-btn:disabled {
-  opacity: 0.35;
-  cursor: not-allowed;
-}
-
-/* 中間圖片檢視區（純白高對比襯底，確保幾何線條與文字清晰） */
+/* 中間圖片檢視區（解除高度限制，100% 隨視窗拉大拉小同步動態縮放！） */
 .pip-body {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  width: 100%;
   background: #ffffff;
-  padding: 8px 10px;
+  padding: 6px 8px;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: grab;
-  max-height: 42vh;
   overflow: hidden;
 }
 
@@ -8454,23 +8573,26 @@ body.light-theme .btn-sidebar-install:hover {
 
 .pip-body img {
   width: 100%;
-  max-height: 38vh;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
   display: block;
-  border-radius: 4px;
+  border-radius: 3px;
   filter: contrast(1.08);
   pointer-events: none;
 }
 
 /* 最底部：向上箭頭收折按鈕橫列 */
 .pip-bottom-collapse-bar {
+  flex-shrink: 0;
   width: 100%;
   border: none;
   border-top: 1px solid rgba(99, 102, 241, 0.28);
   background: linear-gradient(180deg, rgba(30, 41, 59, 0.95) 0%, rgba(15, 23, 42, 0.98) 100%);
   color: #c7d2fe;
-  padding: 6px 10px;
-  font-size: 0.76rem;
+  padding: 5px 10px;
+  font-size: 0.75rem;
   font-weight: 700;
   display: flex;
   align-items: center;
@@ -8486,7 +8608,7 @@ body.light-theme .btn-sidebar-install:hover {
 }
 
 .pip-bottom-collapse-bar i {
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   color: #fbbf24;
   transition: transform 0.18s ease;
 }
@@ -8512,16 +8634,8 @@ body.light-theme .floating-diagram-pip.is-collapsed .pip-collapsed-bar {
   color: #1e293b;
 }
 
-body.light-theme .pip-ctrl-btn {
-  background: #ffffff;
-  border-color: #cbd5e1;
-  color: #475569;
-}
-
-body.light-theme .pip-ctrl-btn:hover {
-  background: #6366f1;
-  border-color: #6366f1;
-  color: #ffffff;
+body.light-theme .pip-resize-hint {
+  color: #64748b;
 }
 
 body.light-theme .pip-bottom-collapse-bar {
@@ -8545,18 +8659,27 @@ body.light-theme .pip-expand-down-pill {
   color: #4338ca;
 }
 
+@media (pointer: coarse) {
+  .pip-resize-nw,
+  .pip-resize-ne,
+  .pip-resize-sw,
+  .pip-resize-se {
+    width: 22px;
+    height: 22px;
+  }
+}
+
 @media (max-width: 768px) {
   .floating-diagram-pip {
     top: 66px;
     right: 10px;
     border-radius: 12px;
   }
-  .pip-body {
-    padding: 6px;
-    max-height: 32vh;
+  .floating-diagram-pip .pip-expanded-wrap {
+    border-radius: 10.5px;
   }
-  .pip-body img {
-    max-height: 29vh;
+  .pip-resize-hint {
+    display: none;
   }
 }
 

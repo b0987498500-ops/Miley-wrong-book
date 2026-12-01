@@ -56,7 +56,7 @@
       // Register Service Worker
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js?v=345').then(function (reg) {
+          navigator.serviceWorker.register('sw.js?v=346').then(function (reg) {
             if (typeof reg.update === 'function') {
               reg.update();
             }
@@ -122,7 +122,7 @@
   <meta http-equiv="Expires" content="0">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=286">
+  <link rel="stylesheet" href="styles.css?v=287">
 
   <!-- External CDNs: KaTeX, Chart.js, jsPDF, html2canvas -->
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
@@ -1374,31 +1374,31 @@
     </div>
   </div>
 
-  <!-- ==================== SMART FLOATING DIAGRAM PiP (智慧懸浮子母附圖窗 + 捲簾收折橫列) ==================== -->
+  <!-- ==================== SMART FLOATING DIAGRAM PiP (智慧懸浮子母附圖窗 + 八向無段縮放 + 捲簾收折橫列) ==================== -->
   <div id="floating-diagram-pip" class="floating-diagram-pip hidden" aria-label="懸浮題目附圖視窗">
-    <!-- 展開狀態：頂部拖曳與縮放控制列 -->
+    <!-- 八方向無段視窗邊框與四角縮放控制點 (上、下、左、右、左上、右上、左下、右下) -->
+    <div class="pip-resize-handle pip-resize-n" data-resize="n" title="上下拉動調整視窗與圖片大小"></div>
+    <div class="pip-resize-handle pip-resize-s" data-resize="s" title="上下拉動調整視窗與圖片大小"></div>
+    <div class="pip-resize-handle pip-resize-w" data-resize="w" title="左右拉動調整視窗與圖片大小"></div>
+    <div class="pip-resize-handle pip-resize-e" data-resize="e" title="左右拉動調整視窗與圖片大小"></div>
+    <div class="pip-resize-handle pip-resize-nw" data-resize="nw" title="拉動左上角動態縮放視窗與圖片"></div>
+    <div class="pip-resize-handle pip-resize-ne" data-resize="ne" title="拉動右上角動態縮放視窗與圖片"></div>
+    <div class="pip-resize-handle pip-resize-sw" data-resize="sw" title="拉動左下角動態縮放視窗與圖片"></div>
+    <div class="pip-resize-handle pip-resize-se" data-resize="se" title="拉動右下角動態縮放視窗與圖片"></div>
+
+    <!-- 展開狀態：頂部拖曳列 + 動態縮放原圖區 + 底部向上收折橫列 -->
     <div class="pip-expanded-wrap" id="pip-expanded-wrap">
-      <div class="pip-header" id="pip-drag-header" title="按住可隨意拖曳至畫面任何位置">
+      <div class="pip-header" id="pip-drag-header" title="按住可隨意拖曳位置；拉動四周邊框或四角可無段縮放">
         <div class="pip-header-title">
           <i class="fa-solid fa-grip-vertical pip-grip-icon"></i>
           <i class="fa-regular fa-image pip-img-icon"></i>
           <span>題目附圖</span>
         </div>
-        <div class="pip-header-actions">
-          <button type="button" id="pip-size-down-btn" class="pip-ctrl-btn" title="縮小懸浮窗尺寸">
-            <i class="fa-solid fa-minus"></i>
-          </button>
-          <button type="button" id="pip-size-up-btn" class="pip-ctrl-btn" title="放大懸浮窗尺寸">
-            <i class="fa-solid fa-plus"></i>
-          </button>
-          <button type="button" id="pip-open-lightbox-btn" class="pip-ctrl-btn pip-ctrl-expand" title="全螢幕高清放大檢視">
-            <i class="fa-solid fa-expand"></i>
-          </button>
-        </div>
+        <span class="pip-resize-hint">拉邊角可縮放</span>
       </div>
 
-      <!-- 中間原圖檢視區（按住可拖曳，輕點可放大檢視） -->
-      <div class="pip-body" id="pip-diagram-body" title="按住可拖曳移動；輕點可全螢幕放大">
+      <!-- 中間原圖檢視區（隨視窗無段動態放大縮小，按住圖片亦可拖曳位置） -->
+      <div class="pip-body" id="pip-diagram-body" title="按住可拖曳視窗位置；拉動四周邊框或角落可動態放大縮小">
         <img id="pip-diagram-img" src="" alt="題目附圖對照" draggable="false">
       </div>
 
@@ -1431,12 +1431,12 @@
 
 
   <!-- Main JavaScript App Modules -->
-  <script src="js/data.js?v=573"></script>
+  <script src="js/data.js?v=574"></script>
   <script src="js/utils/katex_render.js?v=216"></script>
   <script src="js/utils/pdf_export.js?v=216"></script>
   <script src="js/modules/upload.js?v=216"></script>
   <script src="js/modules/archive.js?v=216"></script>
-  <script src="js/modules/review.js?v=225"></script>
+  <script src="js/modules/review.js?v=226"></script>
   <script src="js/modules/sprint.js?v=216"></script>
   <script src="js/modules/analytics.js?v=216"></script>
   <script src="js/modules/calendar.js?v=216"></script>
