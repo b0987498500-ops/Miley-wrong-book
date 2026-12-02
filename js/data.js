@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v576';
+const STORAGE_KEY = 'miley_wrong_questions_v577';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_sci_chem_slime_pva_linear_thermoplastic_polymer_606",
+    "examPeriod": "一段",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然/理化／有機聚合物／鏈狀聚合物與熱塑性塑膠（PVA 聚乙烯醇性質辨析）",
+    "uploadDate": "2026-12-02",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【鏈狀 vs 網狀聚合物秒判】：1. 表中標明 PVA 為「鏈狀聚合物」→ 屬於「熱塑性聚合物」，受熱會軟化熔化；2. 醇類（－OH）溶於水呈中性，有機酸（－COOH）才呈弱酸性；3. 聚合反應為化學變化，聚合物與原單體性質截然不同！",
+    "stem": "史萊姆製作是廣受學生喜愛的小實驗，可以利用膠水或白膠，加入硼酸或小蘇打等等凝聚劑，可以讓膠水凝聚成具有黏性的黏膠或是具有彈性的橡膠狀態，小銘想要自己製作史萊姆，所以事先查詢了使用的材料及性質並整理成附表。關於史萊姆製作的膠水的主成分聚乙烯醇的敘述下列何者正確？\n\n○ (A) 聚乙烯醇屬於小分子有機物\n○ (B) 聚乙烯醇的結構中與醋酸含有相同的原子團，所以應該是弱酸性\n○ (C) 膠水的主成分屬於熱塑性塑膠，所以以膠水黏合的物質在高溫下有可能會因為膠水融化分離\n○ (D) 聚乙烯醇與組成的單體乙烯醇的性質完全相同。",
+    "answer": "(C) 膠水的主成分屬於熱塑性塑膠，所以以膠水黏合的物質在高溫下有可能會因為膠水融化分離",
+    "explanation": "(A) 聚乙烯醇為高分子聚合物；(B) 醇類含－OH呈中性，醋酸含－COOH才呈弱酸性；(C) 鏈狀聚合物屬熱塑性，遇熱會軟化熔化；(D) 聚合為化學變化，單體與聚合物性質不同。選 (C)。",
+    "solution": "(A) 聚乙烯醇為高分子聚合物；(B) 醇類含－OH呈中性，醋酸含－COOH才呈弱酸性；(C) 鏈狀聚合物屬熱塑性，遇熱會軟化熔化；(D) 聚合為化學變化，單體與聚合物性質不同。選 (C)。",
+    "diagramUrl": "assets/questions/q_sci_chem_slime_pva_linear_thermoplastic_polymer_606.png"
+  },
   {
     "id": "q_sci_chem_saponification_salting_out_steps_605",
     "examPeriod": "一段",
