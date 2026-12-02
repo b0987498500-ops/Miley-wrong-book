@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v574';
+const STORAGE_KEY = 'miley_wrong_questions_v575';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_sci_chem_methanol_alcohol_structure_604",
+    "examPeriod": "一段",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然/理化／有機化合物／醇類分子結構辨識（甲醇 CH₃OH 與乙醇同屬醇類）",
+    "uploadDate": "2026-12-02",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記：有機物需含碳（CO、CO₂、碳酸鹽、氰化物除外），先排除 (A) 水 H₂O 與 (D) 氫氧化鈉 NaOH；圖中含羥基（－OH）為醇類（甲醇 CH₃OH），與 (C) 乙醇 C₂H₅OH 同類，非僅含碳氫的 (B) 甲烷 CH₄！",
+    "stem": "如圖為某一種有機化合物的分子結構示意圖，根據其原子種類判斷，下列何者最可能是同一類的有機化合物？【103年會考】\n\n○ (A) 水\n○ (B) 甲烷\n○ (C) 乙醇\n○ (D) 氫氧化鈉",
+    "answer": "(C) 乙醇",
+    "explanation": "由題目中分子結構可知化學式為 CH₃OH，為甲醇，屬於有機化合物中的醇類。(A)(D) 不為有機化合物；(B) 為烷類，不為醇類。故選 (C)。",
+    "solution": "由題目中分子結構可知化學式為 CH₃OH，為甲醇，屬於有機化合物中的醇類。(A)(D) 不為有機化合物；(B) 為烷類，不為醇類。故選 (C)。",
+    "diagramUrl": "assets/questions/q_sci_chem_methanol_alcohol_structure_604.png"
+  },
   {
     "id": "q_soc_his_renaissance_boccaccio_decameron_black_death_603",
     "examPeriod": "一段",
