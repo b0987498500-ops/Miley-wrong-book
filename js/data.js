@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v575';
+const STORAGE_KEY = 'miley_wrong_questions_v576';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_sci_chem_saponification_salting_out_steps_605",
+    "examPeriod": "一段",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然/理化／有機化學／皂化反應與鹽析實驗步驟（乙醇助溶、飽和食鹽水鹽析分離肥皂與甘油）",
+    "uploadDate": "2026-12-02",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【皂化實驗必考雙陷阱】：1. 加乙醇（酒精）是當「溶劑」幫助油脂與鹼液互溶，並非反應物也非催化劑！2. 加飽和食鹽水稱為「鹽析」（物理變化），因肥皂難溶於食鹽水且密度較小而浮於上層，藉此與溶於下層的甘油分離！",
+    "stem": "附圖為小琪進行實驗的步驟示意圖。關於此實驗，下列說明何者正確？〔112.會考〕\n\n○ (A) 步驟一蒸發皿中的物質均為反應物\n○ (B) 步驟二的目的可以避免反應速率過快\n○ (C) 步驟三所加入的水是催化劑\n○ (D) 步驟四的目的是為了分離不同的生成物。",
+    "answer": "(D) 步驟四的目的是為了分離不同的生成物。",
+    "explanation": "(A) 乙醇為助溶劑非反應物；(B) 加熱是為加快皂化反應速率；(C) 加水是檢驗皂化是否完成，非催化劑；(D) 加飽和食鹽水為鹽析，使肥皂浮出以分離肥皂與甘油兩種生成物。選 (D)。",
+    "solution": "(A) 乙醇為助溶劑非反應物；(B) 加熱是為加快皂化反應速率；(C) 加水是檢驗皂化是否完成，非催化劑；(D) 加飽和食鹽水為鹽析，使肥皂浮出以分離肥皂與甘油兩種生成物。選 (D)。",
+    "diagramUrl": "assets/questions/q_sci_chem_saponification_salting_out_steps_605.png"
+  },
   {
     "id": "q_sci_chem_methanol_alcohol_structure_604",
     "examPeriod": "一段",
