@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v577';
+const STORAGE_KEY = 'miley_wrong_questions_v578';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_sci_chem_non_organic_compounds_count_607",
+    "examPeriod": "一段",
+    "subject": "自然/理化",
+    "errorReason": "審題不清",
+    "concept": "自然/理化／有機化合物定義與例外辨析（碳酸鹽、CO₂、木炭與無機酸鹼鹽）",
+    "uploadDate": "2026-12-02",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【有機物定義三大必背陷阱】：1. 不含碳必非有機物（食鹽、硫酸、氫氧化鈉）；2. 含碳但屬無機物：CO、CO₂、碳酸鹽（如碳酸鈣）、氰化物；3. 碳元素單質或混合物（鑽石、石墨、木炭）並非有機化合物！注意題目問的是「並非」有機物有幾個！",
+    "stem": "就現在對於有機化合物的定義而言：酒精、碳酸鈣、蔗糖、塑膠、食鹽、橄欖油、木炭、CO₂、硫酸、醋酸、氫氧化鈉、尼龍、輪胎、蛋白質等並非有機化合物者有幾個？\n\n○ (A) 7\n○ (B) 6\n○ (C) 5\n○ (D) 4。",
+    "answer": "(B) 6",
+    "explanation": "非有機物共6個：食鹽、硫酸、氫氧化鈉（不含碳）；碳酸鈣、CO₂（含碳無機物）；木炭（碳元素混合物）。其餘酒精、蔗糖、塑膠、橄欖油、醋酸、尼龍、輪胎、蛋白質共8個皆為有機物，故選 (B)。",
+    "solution": "非有機物共6個：食鹽、硫酸、氫氧化鈉（不含碳）；碳酸鈣、CO₂（含碳無機物）；木炭（碳元素混合物）。其餘酒精、蔗糖、塑膠、橄欖油、醋酸、尼龍、輪胎、蛋白質共8個皆為有機物，故選 (B)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_sci_chem_slime_pva_linear_thermoplastic_polymer_606",
     "examPeriod": "一段",
