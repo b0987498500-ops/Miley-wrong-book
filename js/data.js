@@ -3,10 +3,31 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v586';
+const STORAGE_KEY = 'miley_wrong_questions_v587';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_criminal_prosecution_prosecutor_vs_court_role_616",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "審題不清",
+    "concept": "社會／公民／刑事訴訟與國家追訴犯罪流程（告發、偵查不公開、檢察官起訴 vs 法院審判）",
+    "uploadDate": "2026-12-03",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【追訴犯罪職權與名詞秒殺】：1. 決定是否「起訴」是「檢察官」的職權，「法院（法官）」負責的是「審判與判決」，切勿張冠李戴！2. 被害人提告稱「告訴」，非被害人之第三人（如目擊小販）報警檢舉稱「告發」！",
+    "stem": "公民課時，老師教完「國家追訴犯罪的流程」後，請同學們發表意見。規則是：每個人負責扮演一位法庭成員，並說出與該成員法定職權相關的臺詞。請問，下列哪一位同學的扮演是錯誤的？根據我國相關法律判斷，哪一段內容必須更正？\n\n○ (A) 小販：我看到那個男的拿著菜刀亂砍，我就趕快報警告發他\n○ (B) 警察：我要協助檢察官偵查，但過程中是不能公開的\n○ (C) 檢察官：我負責蒐集證據，以便法院判定是否要起訴嫌疑人\n○ (D) 法官：我在獨立審判時，要釐清所有事證後才會判決",
+    "answer": "(C) 檢察官：我負責蒐集證據，以便法院判定是否要起訴嫌疑人",
+    "explanation": "決定是否起訴屬「檢察官」職權，法院負責審判；(A)第三人告發、(B)偵查不公開皆正確，選 (C)。",
+    "solution": "決定是否起訴屬「檢察官」職權，法院負責審判；(A)第三人告發、(B)偵查不公開皆正確，選 (C)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_civ_law_amendment_legislative_yuan_president_615",
     "examPeriod": "一段",
