@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v580';
+const STORAGE_KEY = 'miley_wrong_questions_v581';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_non_indictment_crime_no_mediation_petition_610",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／權利救濟與訴訟／告訴乃論與非告訴乃論、調解範圍、請願權與立法院修法",
+    "uploadDate": "2026-12-03",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【調解適用範圍必背鐵則】：僅「民事事件」與「告訴乃論之刑事案件」可聲請調解；「非告訴乃論之罪」絕不可調解！另向機關陳情修法屬「請願權」（非訴願權），修法機關為「立法院」。",
+    "stem": "有些大學生為了節省開銷而使用盜版教科書，嚴重影響圖書業者的權益，因此某圖書協會向政府陳情，希望能修法將盜印書籍的行為，由告訴乃論改為非告訴乃論之罪。根據上述內容判斷，下列敘述何者正確？【107 年會考】\n\n○ (A) 文中團體所行使的人民基本權利為訴願權\n○ (B) 能實現該團體要求的中央政府機關為司法院\n○ (C) 文中大學生若被提告，將可能要負起行政責任\n○ (D) 若修法通過，盜印書籍紛爭就不再能以調解解決",
+    "answer": "(D) 若修法通過，盜印書籍紛爭就不再能以調解解決",
+    "explanation": "非告訴乃論不得調解。(A)陳情屬請願權；(B)修法為立法院；(C)犯罪負刑事責任。故選 (D)。",
+    "solution": "非告訴乃論不得調解。(A)陳情屬請願權；(B)修法為立法院；(C)犯罪負刑事責任。故選 (D)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_civ_criminal_trial_sanction_vs_administrative_fine_609",
     "examPeriod": "一段",
