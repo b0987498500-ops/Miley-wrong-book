@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v585';
+const STORAGE_KEY = 'miley_wrong_questions_v586';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -21712,13 +21712,31 @@ const INITIAL_SEED_DATA = [
 
 const DELETED_KEYS_STORAGE = 'miley_deleted_question_ids_v31';
 const REMOVED_MONDAYS_STORAGE = 'miley_removed_mondays_map_v1';
+const CUSTOM_SCOPE_MAP_STORAGE = 'miley_custom_scope_map_v1';
 
 class DataManager {
   constructor() {
     this.questions = [];
     this.deletedIds = [];
     this.removedMondaysMap = {};
+    this.customScopeMap = {};
+    this.loadCustomScopeMap();
     this.init();
+  }
+
+  loadCustomScopeMap() {
+    try {
+      const raw = localStorage.getItem(CUSTOM_SCOPE_MAP_STORAGE);
+      this.customScopeMap = raw ? (JSON.parse(raw) || {}) : {};
+    } catch (e) {
+      this.customScopeMap = {};
+    }
+  }
+
+  saveCustomScopeMap() {
+    try {
+      localStorage.setItem(CUSTOM_SCOPE_MAP_STORAGE, JSON.stringify(this.customScopeMap || {}));
+    } catch (e) {}
   }
 
   loadDeletedIds() {
@@ -22443,6 +22461,140 @@ class DataManager {
     let events = this.getCalendarEvents();
     events = events.filter(e => e.id !== id);
     this.saveCalendarEvents(events);
+  }
+
+  // ==================== 九上進度 vs 模擬考複習 (七上～八下) 智慧分類引擎 ====================
+  getQuestionScope(q) {
+    if (!q) return '9a';
+    const qid = String(q.id || '');
+    if (this.customScopeMap && (this.customScopeMap[qid] === '9a' || this.customScopeMap[qid] === 'review')) {
+      return this.customScopeMap[qid];
+    }
+    if (q.curriculumScope === '9a' || q.curriculumScope === 'review') {
+      return q.curriculumScope;
+    }
+
+    const subj = String(q.subject || '').trim();
+    const concept = String(q.concept || '');
+
+    // 1. 自然科（生物 / 理化 / 地球科學）
+    if (subj.includes('自然') || subj.includes('生物') || subj.includes('理化') || subj.includes('地科')) {
+      // 九上地球科學（第 5 冊：水圈、地表地質作用、三大岩類礦物、板塊運動、褶皺斷層、地震、地層年代化石）
+      if (/地科|地球科學|水循環|水資源|鹹水湖|冰川|海水鹽度|地下水|水圈|岩石圈|軟流圈|地質作用|外營力|地貌|火成岩|沉積岩|變質岩|花崗岩|玄武岩|安山岩|大理岩|板岩|砂岩|礫岩|頁岩|石灰岩|礦物|風化|侵蝕|搬運|海岸線|板塊|中洋脊|海溝|褶皺|斷層|地震|震央|震度|規模|地層|截切定律|化石|三葉蟲/.test(concept)) {
+        return '9a';
+      }
+      // 國中生物全數為七上、七下（第 1～2 冊）➔ 模擬考複習
+      if (subj.includes('生物') || qid.startsWith('q_bio_') || qid.startsWith('q_sci_bio_')) {
+        return 'review';
+      }
+      // 九上理化（第 5 冊：直線運動、牛頓運動定律、圓周與萬有引力、功與能、力矩與簡單機械、基本電學）
+      if (/直線運動|位置.*位移|平均速率|平均速度|瞬間速度|加速度|v-t\s*圖|x-t\s*圖|a-t\s*圖|打點計時器|自由落體|鉛直上拋|牛頓第[一二三]|慣性|作用力與反作用力|連體運動|隔離體受力|接觸推力|向心力|向心加速度|圓周運動|萬有引力|人造衛星|同步衛星|作功|功與功率|功與能|功能定理|動能|位能|力學能|能量守恆|伽利略雙斜面|力矩|轉動平衡|槓桿|桿秤|輪軸|滑輪|斜面|簡單機械|靜電|庫侖|電路|歐姆定律|電功率/i.test(concept)) {
+        if (concept.includes('浮力')) return 'review';
+        return '9a';
+      }
+      // 八年級理化（熱學比熱、化學計量莫耳、氧化還原、酸鹼鹽pH、反應速率、有機化合物/聚合物/皂化/酯化、浮力）➔ 模擬考複習
+      return 'review';
+    }
+
+    // 2. 數學科
+    if (subj.includes('數學')) {
+      // 七～八年級明確單元（數列級數、一次/線型函數、平方根根號、因式分解、二元一次、不等式、統計、質因數）➔ 模擬考複習
+      if (/數列|級數|函數|平方根|根號運算|因式分解|因式定理|綜合除法|一元一次不等式|二元一次|三元一次|質因數|最大公因數|最簡分數|折線圖|百分率調價/.test(concept)) {
+        return 'review';
+      }
+      if (concept.includes('一元二次方程式') && !concept.includes('黃金')) {
+        return 'review';
+      }
+      if (concept.includes('配方法') && !/相似|圓/.test(concept)) {
+        return 'review';
+      }
+      if (concept.includes('乘法公式') && !/相似|圓/.test(concept)) {
+        return 'review';
+      }
+      // 九上數學（第 5 冊：相似形、比例線段、內角平分線比例與同高底邊比、三角比、黃金分割、圓形幾何性質、幾何證明與三心）
+      if (/相似|平行線截|比例線段|中點連線|平行輔助線|過頂點.*平行|內角平分線性質|同高.*底邊比|底邊比等於面積比|三角比|tan\s*15|傾斜樹木影子|黃金比例|黃金分割|黃金等腰|圓|扇形|弓形|弦|切線|直徑|半徑|弧|四點共圓|外心|內心|重心|九年級|國三/i.test(concept)) {
+        return '9a';
+      }
+      return 'review';
+    }
+
+    // 3. 社會科（歷史 / 地理 / 公民）
+    if (subj.includes('社會') || subj.includes('歷史') || subj.includes('地理') || subj.includes('公民')) {
+      // 七～八年級地理（臺灣地理、中國地理、東北亞日本、東南亞、南亞、西亞北非、漠南非洲）優先歸入模擬考複習
+      if ((qid.startsWith('q_soc_geo_') || concept.includes('地理')) &&
+          /中國|東北亞|日本|東亞季風|東南亞|中南半島|越南|印尼|菲律賓|新加坡|馬來西亞|泰國|寮國|馬六甲|麻六甲|南亞|印度.*棉|恆河|西亞|西南亞|北非|阿拉伯半島|沙烏地|卡達|伊拉克|敘利亞|伊朗|以色列|死海|椰棗|土耳其|非洲|西非|馬達加斯加|新住民|南向政策|新南向/.test(concept) &&
+          !/古印度|佛教起源|阿拉伯數字|兩河流域古巴比倫|腓尼基|波斯帝國|圖特摩斯|亞歷山大/.test(concept)) {
+        return 'review';
+      }
+      // 七～八年級公民（憲法、法律位階、五院中央政府、地方自治、民法、刑法、行政救濟、訴訟、兒少勞基法、媒體、親屬）➔ 模擬考複習
+      if (/憲法|修憲|法位階|法規範|立法院|總統|五院|內閣制|彈劾|大法官|懲戒法院|參政權|罷免|公投|地方自治|地方政府|直轄市|縣轄市|市民代表|候選人年齡|利益團體|遊說|民法|刑法|刑事|行政處分|行政罰|罰鍰|罰金|訴願|訴訟|調解委員會|告訴乃論|公訴|自訴|法袍|少年事件|兒童.*少年|童工|勞動基準法|傳播媒體|收養/.test(concept)) {
+        return 'review';
+      }
+      // 七～八年級歷史（臺灣史、中國史、東亞現代史一戰五四／二戰南進／鄭和下西洋）➔ 模擬考複習
+      if (/臺灣史|鄭氏時期|臺灣議會|五四運動|日本.*南進政策|鄭和下西洋/.test(concept)) {
+        return 'review';
+      }
+      // 九上公民（第 5 冊經濟篇：稀少性、機會成本、生產要素、供需法則、市場競爭消保法公平法、分工與國際貿易關稅）
+      if (/機會成本|外顯成本|隱藏成本|稀少性|生產要素|需求法則|供給|市場均衡|公平交易法|消費者保護|消保|消費者服務中心|分工|國際貿易|比較利益|關稅|自由貿易協定|FTA|CPTPP|區域經濟整合/i.test(concept)) {
+        return '9a';
+      }
+      // 九上歷史（第 5 冊世界史：上古文明、希臘羅馬、中古歐洲、拜占庭、伊斯蘭、鄂圖曼、文藝復興、大航海與美洲古文明、大洋洲殖民）
+      if (/兩河流域|美索不達米亞|漢摩拉比|巴比倫|腓尼基|波斯帝國|祆教|古埃及|金字塔|圖特摩斯|古印度|佛教起源|佛教改革婆羅門|阿拉伯數字|印度數字|古希臘|雅典|斯巴達|亞歷山大|希臘化|古羅馬|羅馬共和|羅馬帝國|十二表法|凱撒|狄奧多西|基督教|東西教會|中古歐洲|拜占庭|希臘正教|東正教|聖索菲亞|君士坦丁堡|伊斯蘭文明|伊斯蘭教興起|阿拉伯帝國|百年翻譯|怛羅斯|伊比利半島|鄂圖曼|跨歐亞非|文藝復興|薄伽丘|十日談|米開朗基羅|達文西|拉斐爾|但丁|佩脫拉克|馬雅|阿茲提克|印加|美洲古文明|大英國協|澳洲.*殖民|庫克船長|荷蘭東印度/.test(concept)) {
+        return '9a';
+      }
+      // 九上地理（第 5 冊：歐洲、俄羅斯、北美洲、中南美洲、大洋洲、兩極）
+      if (/歐洲|西歐|北歐|南歐|東歐|歐盟|阿爾卑斯|萊因河|鹿特丹|北海油田|芬蘭|瑞典|挪威|冰島|斯堪地那維亞|峽灣|義大利|英國|西班牙|俄羅斯|西伯利亞|莫斯科|聖彼得堡|莫曼斯克|加里寧格勒|泰加林|美洲|北美洲|南美洲|中南美洲|拉丁美洲|盎格魯美洲|美國|洛磯山|阿帕拉契|黃石國家公園|五大湖|小麥帶|酪農帶|舊金山|洛杉磯|紐約|芝加哥|休士頓|西雅圖|颶風|安地斯山|亞馬孫|阿他加馬|巴塔哥尼亞|泛美公路|里約|巴西|智利|阿根廷|大洋洲|澳洲|紐西蘭/.test(concept)) {
+        return '9a';
+      }
+      return 'review';
+    }
+
+    // 4. 英文科
+    if (subj.includes('英文')) {
+      // 九上英文（第 5 冊：現在完成式、情緒動詞/形容詞、附加問句、被動語態、名詞子句/間接問句/wh-不定詞、九上段考單字閱讀）
+      if (/現在完成|完成式|have\/has|haven't|hasn't|since|how long|名詞子句|間接問句|wh-\s*\+\s*to|疑問詞\s*\+\s*不定詞|附加問句|Tag Question|情緒動詞|情緒形容詞|bored with|interested|surprised at|tiring|exciting|被動語態|被動與主動|國三英語/i.test(concept)) {
+        return '9a';
+      }
+      if (/_(110|111|112|113|114|120|121|122|369|372)$/.test(qid)) {
+        return '9a';
+      }
+      return 'review';
+    }
+
+    // 5. 國文科
+    if (subj.includes('國文')) {
+      if (concept.includes('會考')) {
+        return 'review';
+      }
+      if (/與宋元思書|吳均|叔庠|故鄣|朝請|縹|邈|窺谷|橫柯|負勢競上|望峰息心|蘇軾|松風亭|黃州突圍|卜算子|東坡|王庠|儋州|巫山|詞選|宋詞|辛棄疾|李煜|一闋詞|兜鍪|悠悠|大明湖|老殘遊記|對聯|楹聯/.test(concept)) {
+        return '9a';
+      }
+      const mNum = qid.match(/_(\d{3})$/);
+      if (mNum) {
+        const n = parseInt(mNum[1], 10);
+        if ((n >= 227 && n <= 241) || (n >= 402 && n <= 421) || (n >= 473 && n <= 482) || (n >= 523 && n <= 573) || (n >= 11 && n <= 14 && qid.startsWith('q_chi_'))) {
+          return '9a';
+        }
+      }
+      return 'review';
+    }
+
+    return 'review';
+  }
+
+  toggleQuestionScope(id) {
+    const q = this.getById(id);
+    if (!q) return null;
+    const current = this.getQuestionScope(q);
+    const next = (current === '9a') ? 'review' : '9a';
+    q.curriculumScope = next;
+    if (!this.customScopeMap) this.customScopeMap = {};
+    this.customScopeMap[id] = next;
+    this.saveCustomScopeMap();
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(this.questions));
+    } catch (e) {}
+    return next;
   }
 }
 

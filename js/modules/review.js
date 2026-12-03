@@ -109,6 +109,23 @@ window.ReviewModule = {
     document.getElementById('fc-prev-btn')?.addEventListener('click', () => self.prevQuestion());
     document.getElementById('fc-next-btn')?.addEventListener('click', () => self.nextQuestion());
 
+    // 九上 / 複習 (七上～八下模擬考) 範圍篩選按鈕與單題歸類切換
+    document.getElementById('btn-scope-9a')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      self.toggleScopeFilter('9a');
+    });
+    document.getElementById('btn-scope-review')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      self.toggleScopeFilter('review');
+    });
+    document.getElementById('btn-card-scope-toggle')?.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      self.handleToggleCurrentQuestionScope();
+    });
+
     // See Explanation Yellow Button & Card Body Click
     const revealBtn = document.getElementById('fc-reveal-btn');
     if (revealBtn) {
@@ -757,6 +774,49 @@ window.ReviewModule = {
 
   currentSubjectFilter: null,
   currentMondayFilter: null,
+  currentScopeFilter: 'ALL',
+
+  toggleScopeFilter: function(scope) {
+    if (this.currentScopeFilter === scope) {
+      this.currentScopeFilter = 'ALL';
+    } else {
+      this.currentScopeFilter = scope;
+    }
+    this.saveCurrentQuestionScratchState();
+    if (window.app && typeof window.app.updateSidebarCounts === 'function') {
+      window.app.updateSidebarCounts();
+    }
+    this.loadReviewQueue(this.currentSubjectFilter, this.currentMondayFilter);
+  },
+
+  updateScopeFilterButtonsUI: function(count9a = 0, countReview = 0) {
+    const btn9a = document.getElementById('btn-scope-9a');
+    const btnReview = document.getElementById('btn-scope-review');
+    const count9aEl = document.getElementById('scope-count-9a');
+    const countRevEl = document.getElementById('scope-count-review');
+
+    if (count9aEl) count9aEl.innerText = String(count9a);
+    if (countRevEl) countRevEl.innerText = String(countReview);
+    if (btn9a) btn9a.classList.toggle('active', this.currentScopeFilter === '9a');
+    if (btnReview) btnReview.classList.toggle('active', this.currentScopeFilter === 'review');
+  },
+
+  handleToggleCurrentQuestionScope: function() {
+    if (!this.activeQuestions || this.activeQuestions.length === 0) return;
+    const q = this.activeQuestions[this.currentIndex];
+    if (!q || !window.dataManager?.toggleQuestionScope) return;
+
+    this.saveCurrentQuestionScratchState();
+    const newScope = window.dataManager.toggleQuestionScope(q.id);
+    const labelText = (newScope === '9a') ? '九上（本學期段考進度）' : '複習（七上～八下模擬考範圍）';
+    this.showToast(`📌 已將此題手動歸類為【${labelText}】！`);
+
+    if (window.app && typeof window.app.updateSidebarCounts === 'function') {
+      window.app.updateSidebarCounts();
+    }
+    const keepIdx = this.currentIndex;
+    this.loadReviewQueue(this.currentSubjectFilter, this.currentMondayFilter, keepIdx);
+  },
 
   loadReviewQueue: function(subjectFilter = null, mondayFilter = null, targetIndex = null) {
     this.loadSkippedQuestionIds();
@@ -809,6 +869,23 @@ window.ReviewModule = {
 
     if (targetMonday && targetMonday !== 'ALL' && targetMonday !== 'undefined') {
       list = list.filter(q => window.dataManager.isQuestionInMonday(q, targetMonday));
+    }
+
+    // 統計當前週次與科目下「九上」與「複習」各自題數，並套用範圍篩選
+    let count9a = 0;
+    let countReview = 0;
+    list.forEach(q => {
+      const sc = window.dataManager?.getQuestionScope ? window.dataManager.getQuestionScope(q) : '9a';
+      if (sc === '9a') count9a++;
+      else countReview++;
+    });
+    this.updateScopeFilterButtonsUI(count9a, countReview);
+
+    if (this.currentScopeFilter === '9a' || this.currentScopeFilter === 'review') {
+      list = list.filter(q => {
+        const sc = window.dataManager?.getQuestionScope ? window.dataManager.getQuestionScope(q) : '9a';
+        return sc === this.currentScopeFilter;
+      });
     }
 
     // Miley's sorting rule:
@@ -1538,17 +1615,31 @@ window.ReviewModule = {
 
       const stemTextEl = document.getElementById('fc-stem-text');
       if (stemTextEl) {
+        const scopeTitleSuffix = this.currentScopeFilter === '9a'
+          ? '【九上（段考範圍）】'
+          : (this.currentScopeFilter === 'review' ? '【複習（七上～八下模擬考）】' : '');
+        const resetScopeBtnHtml = (this.currentScopeFilter !== 'ALL')
+          ? `<div style="margin-top: 16px;">
+               <button type="button" id="btn-empty-reset-scope" class="btn-secondary" style="padding: 7px 16px; border-radius: 999px; font-weight: 700;">
+                 <i class="fa-solid fa-rotate-left"></i> 顯示全部範圍題目
+               </button>
+             </div>`
+          : '';
         stemTextEl.innerHTML = `
           <div class="empty-subject-box" style="text-align: center; padding: 60px 20px; color: var(--text-muted);">
             <div style="width: 76px; height: 76px; margin: 0 auto 18px; border-radius: 50%; background: rgba(255, 255, 255, 0.05); display: flex; align-items: center; justify-content: center;">
               <i class="fa-solid fa-folder-open" style="font-size: 2.3rem; color: var(--accent-purple, #8b5cf6); opacity: 0.85;"></i>
             </div>
-            <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main, #f1f5f9); margin-bottom: 8px;">此科目 (${activeSubj}) 目前尚無錯題</h3>
+            <h3 style="font-size: 1.25rem; font-weight: 700; color: var(--text-main, #f1f5f9); margin-bottom: 8px;">此科目 (${activeSubj}) 目前尚無${scopeTitleSuffix}錯題</h3>
             <p style="font-size: 0.95rem; color: var(--text-muted, #94a3b8); max-width: 420px; margin: 0 auto; line-height: 1.6;">
-              太棒了！這個分類目前沒有需要複習的題目。<br>您可以切換其它科目複習，或在左側選單拍照上傳新錯題！
+              太棒了！這個分類目前沒有需要複習的題目。<br>您可以切換上方「九上／複習」範圍、切換其它科目，或在左側選單上傳新錯題！
             </p>
+            ${resetScopeBtnHtml}
           </div>
         `;
+        document.getElementById('btn-empty-reset-scope')?.addEventListener('click', () => {
+          this.toggleScopeFilter(this.currentScopeFilter);
+        });
       }
 
       this.selectedChoice = null;
@@ -1580,6 +1671,25 @@ window.ReviewModule = {
     document.getElementById('fc-subject').innerText = q.subject;
     document.getElementById('fc-reason').innerText = q.errorReason;
     document.getElementById('fc-concept').innerText = `# ${q.concept}`;
+
+    // 同步更新卡片頂部「九上 / 複習」歸類徽章
+    const scopeBtn = document.getElementById('btn-card-scope-toggle');
+    const scopeIcon = document.getElementById('fc-scope-icon');
+    const scopeLabel = document.getElementById('fc-scope-label');
+    if (scopeBtn && scopeLabel) {
+      const qScope = window.dataManager?.getQuestionScope ? window.dataManager.getQuestionScope(q) : '9a';
+      if (qScope === '9a') {
+        scopeBtn.className = 'btn-card-scope-badge scope-9a';
+        if (scopeIcon) scopeIcon.className = 'fa-solid fa-book-open';
+        scopeLabel.innerText = '九上';
+        scopeBtn.title = '目前歸類：九上（段考進度）｜點擊可手動改為「複習」';
+      } else {
+        scopeBtn.className = 'btn-card-scope-badge scope-review';
+        if (scopeIcon) scopeIcon.className = 'fa-solid fa-layer-group';
+        scopeLabel.innerText = '複習';
+        scopeBtn.title = '目前歸類：複習（七上～八下模擬考）｜點擊可手動改為「九上」';
+      }
+    }
     
     // Miley's Review Status Badge (已複習 / 未複習)
     const reviewStatusBadgeEl = document.getElementById('fc-review-status-badge');
@@ -2797,27 +2907,10 @@ window.ReviewModule = {
       subjectName = '自然';
     }
 
-    // 2. 冊數與手帳辨識 (review 複習 1~4 冊 vs progress 進度 5~6 冊)
-    const fullText = [
-      q.gradeVersion || '',
-      q.unit || '',
-      q.concept || '',
-      q.examPeriod || '',
-      q.stem || '',
-      q.mistakeNote || ''
-    ].join(' ');
-
-    const isProgress = (
-      /九年級|國三|第[5-6]冊|五冊|六冊|進度/i.test(fullText) ||
-      // 社會公民九上：機會成本、外顯成本、隱藏成本、供給與需求、生產可能曲線、市場均衡、比較利益、貿易、貨幣
-      /機會成本|外顯成本|隱藏成本|供給與需求|生產可能曲線|市場均衡|比較利益|貿易|貨幣政策|消保法/i.test(fullText) ||
-      // 社會歷史九上：上古西亞、埃及文明、兩河流域、希臘羅馬、亞歷山大、基督教、羅馬和平、拜占庭
-      /上古文明|西亞文明|兩河流域|美索不達米亞|漢摩拉比|希臘羅馬|雅典|斯巴達|亞歷山大|羅馬帝國|拜占庭|封建/i.test(fullText) ||
-      // 自然地科九上：變質岩、地球構造、板塊運動、地震、斷層
-      /變質岩|地球構造|板塊運動|聚合性|張裂性|斷層|震央|震度|地震波/i.test(fullText) ||
-      // 自然理化九上：直線運動、加速度、牛頓運動定律、自由落體、萬有引力、功與功率、動能位能、電學
-      /牛頓|運動定律|自由落體|加速度|功與能|機械能|電功率|歐姆定律/i.test(fullText)
-    );
+    // 2. 冊數與手帳辨識 (與全站 九上 vs 複習 智慧分類引擎 100% 同步)
+    const isProgress = window.dataManager?.getQuestionScope
+      ? (window.dataManager.getQuestionScope(q) === '9a')
+      : true;
 
     const stage = isProgress ? 'progress' : 'review';
     const stageName = isProgress ? '進度手帳 (第 5 冊)' : '複習手帳 (第 1～4 冊)';

@@ -56,7 +56,7 @@
       // Register Service Worker
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js?v=357').then(function (reg) {
+          navigator.serviceWorker.register('sw.js?v=358').then(function (reg) {
             if (typeof reg.update === 'function') {
               reg.update();
             }
@@ -122,7 +122,7 @@
   <meta http-equiv="Expires" content="0">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=287">
+  <link rel="stylesheet" href="styles.css?v=288">
 
   <!-- External CDNs: KaTeX, Chart.js, jsPDF, html2canvas -->
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
@@ -713,6 +713,20 @@
                 <div class="review-header">
                   <div class="review-mode-info">
                     <h3><i class="fa-solid fa-calendar-check" style="color: #6366f1;"></i> 每週錯題複習</h3>
+                    <div class="review-scope-filter-group" id="review-scope-filter-group" role="group" aria-label="學期進度與模擬考複習範圍篩選">
+                      <button type="button" id="btn-scope-9a" class="btn-scope-filter scope-9a" data-scope="9a"
+                        title="僅顯示「九上進度（段考範圍）」題目；再次點擊恢復顯示全部">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>九上</span>
+                        <span class="scope-count-pill" id="scope-count-9a">0</span>
+                      </button>
+                      <button type="button" id="btn-scope-review" class="btn-scope-filter scope-review" data-scope="review"
+                        title="僅顯示「七上～八下（模擬考複習範圍）」題目；再次點擊恢復顯示全部">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>複習</span>
+                        <span class="scope-count-pill" id="scope-count-review">0</span>
+                      </button>
+                    </div>
                   </div>
 
                   <div class="review-top-actions">
@@ -873,6 +887,11 @@
                         <span class="tag-concept" id="fc-concept">連通管原理</span>
                       </div>
                       <div class="card-top-actions">
+                        <button type="button" id="btn-card-scope-toggle" class="btn-card-scope-badge scope-9a"
+                          title="此題考試範圍歸類（點擊可手動切換「九上」或「複習」）">
+                          <i class="fa-solid fa-book-open" id="fc-scope-icon"></i>
+                          <span id="fc-scope-label">九上</span>
+                        </button>
                         <button type="button" id="btn-card-pin-bookmark" class="btn-card-pin-bookmark"
                           title="標記/收藏此題書籤">
                           <i class="fa-regular fa-bookmark"></i> <span class="card-pin-label">標籤此題</span>
@@ -1431,18 +1450,18 @@
 
 
   <!-- Main JavaScript App Modules -->
-  <script src="js/data.js?v=585"></script>
+  <script src="js/data.js?v=586"></script>
   <script src="js/utils/katex_render.js?v=216"></script>
   <script src="js/utils/pdf_export.js?v=216"></script>
   <script src="js/modules/upload.js?v=216"></script>
   <script src="js/modules/archive.js?v=216"></script>
-  <script src="js/modules/review.js?v=226"></script>
+  <script src="js/modules/review.js?v=227"></script>
   <script src="js/modules/sprint.js?v=216"></script>
   <script src="js/modules/analytics.js?v=216"></script>
   <script src="js/modules/calendar.js?v=216"></script>
   <script src="js/modules/wisdom.js?v=217"></script>
   <script src="js/modules/sync.js?v=219"></script>
-  <script src="js/app.js?v=219"></script>
+  <script src="js/app.js?v=220"></script>
 </body>
 
 </html>

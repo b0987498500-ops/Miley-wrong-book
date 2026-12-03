@@ -2081,6 +2081,168 @@ body.fullscreen-review-mode .sidebar-resizer {
 
 .review-mode-info {
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.review-scope-filter-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px;
+  border-radius: 12px;
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-scope-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #cbd5e1;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-scope-filter i {
+  font-size: 0.8rem;
+  opacity: 0.88;
+}
+
+.btn-scope-filter.scope-9a:hover {
+  background: rgba(99, 102, 241, 0.16);
+  color: #e0e7ff;
+  border-color: rgba(99, 102, 241, 0.35);
+}
+
+.btn-scope-filter.scope-review:hover {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fef3c7;
+  border-color: rgba(245, 158, 11, 0.35);
+}
+
+.btn-scope-filter.scope-9a.active {
+  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+  color: #ffffff;
+  border-color: rgba(165, 180, 252, 0.65);
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.45);
+}
+
+.btn-scope-filter.scope-review.active {
+  background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+  color: #ffffff;
+  border-color: rgba(253, 230, 138, 0.65);
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.45);
+}
+
+.scope-count-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 18px;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  background: rgba(255, 255, 255, 0.12);
+  color: #e2e8f0;
+}
+
+.btn-scope-filter.active .scope-count-pill {
+  background: rgba(15, 23, 42, 0.32);
+  color: #ffffff;
+}
+
+/* 卡片頂部單題範圍標籤（點擊可一鍵切換 九上 ↔ 複習） */
+.btn-card-scope-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  white-space: nowrap;
+}
+
+.btn-card-scope-badge.scope-9a {
+  background: rgba(99, 102, 241, 0.16);
+  border: 1px solid rgba(129, 140, 248, 0.42);
+  color: #a5b4fc;
+}
+
+.btn-card-scope-badge.scope-9a:hover {
+  background: rgba(99, 102, 241, 0.3);
+  color: #ffffff;
+}
+
+.btn-card-scope-badge.scope-review {
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  color: #fcd34d;
+}
+
+.btn-card-scope-badge.scope-review:hover {
+  background: rgba(245, 158, 11, 0.3);
+  color: #ffffff;
+}
+
+/* 明亮主題適配 */
+body.light-theme .review-scope-filter-group {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+body.light-theme .btn-scope-filter {
+  color: #475569;
+}
+
+body.light-theme .btn-scope-filter.scope-9a:hover {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+body.light-theme .btn-scope-filter.scope-review:hover {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+body.light-theme .btn-scope-filter.active {
+  color: #ffffff;
+}
+
+body.light-theme .scope-count-pill {
+  background: rgba(15, 23, 42, 0.08);
+  color: #334155;
+}
+
+body.light-theme .btn-scope-filter.active .scope-count-pill {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+body.light-theme .btn-card-scope-badge.scope-9a {
+  background: #eef2ff;
+  border-color: #a5b4fc;
+  color: #4338ca;
+}
+
+body.light-theme .btn-card-scope-badge.scope-review {
+  background: #fffbeb;
+  border-color: #fcd34d;
+  color: #b45309;
 }
 
 .review-mode-info h3 {

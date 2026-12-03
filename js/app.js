@@ -367,6 +367,9 @@ class App {
 
       this.currentSubjectFilter = null;
       this.currentMondayFilter = null;
+      if (window.ReviewModule) {
+        window.ReviewModule.currentScopeFilter = 'ALL';
+      }
 
       document.querySelectorAll('.sidebar-subject-btn').forEach(b => b.classList.remove('active'));
       document.querySelectorAll('.monday-chip').forEach(c => c.classList.remove('active'));
@@ -677,6 +680,11 @@ class App {
     if (hasSelectedWeek) {
       let targetQuestions = window.dataManager.getAll();
       targetQuestions = targetQuestions.filter(q => window.dataManager.isQuestionInMonday(q, this.currentMondayFilter));
+
+      const activeScope = window.ReviewModule?.currentScopeFilter || 'ALL';
+      if ((activeScope === '9a' || activeScope === 'review') && window.dataManager?.getQuestionScope) {
+        targetQuestions = targetQuestions.filter(q => window.dataManager.getQuestionScope(q) === activeScope);
+      }
 
       const isSubjMatch = (qSubj, targetSubj) => {
         if (!targetSubj || targetSubj === 'ALL') return true;
