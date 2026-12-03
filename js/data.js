@@ -3,10 +3,50 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v583';
+const STORAGE_KEY = 'miley_wrong_questions_v584';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_child_labor_night_work_labor_standards_act_614",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／兒少勞動權益／童工定義（15歲以上未滿16歲）與禁止夜間工作（勞動基準法）",
+    "uploadDate": "2026-12-03",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【童工年齡與工時保護（勞動基準法）】：1. 僱用 15 歲以上未滿 16 歲者為「童工」；2. 依據《勞動基準法》，童工每日工時不得逾 8 小時、每週不得逾 40 小時、例假日不得工作，且嚴禁於「午後 8 時至翌晨 6 時」夜間工作！",
+    "stem": "桃園市政府勞動檢查處發現，某間物流公司因物流繁忙急需人力的情況下，在未確實查核應聘者年齡的情況下，僱用 15 歲少年在夜間工作，因此將相關違法資料移送到桃園地檢署偵辦，該公司業者可能面臨最高 6 個月有期徒刑或併科最高 30 萬元罰金的刑責。該公司的業者被移送偵辦是因為違反下列何法？\n\n○ (A) 少年事件處理法\n○ (B) 兒童及少年福利與權益保障法\n○ (C) 勞動基準法\n○ (D) 刑法。",
+    "answer": "(C) 勞動基準法",
+    "explanation": "該少年為童工，業者讓童工在夜間工作違反勞動基準法規定。故選 (C)。",
+    "solution": "該少年為童工，業者讓童工在夜間工作違反勞動基準法規定。故選 (C)。",
+    "diagramUrl": ""
+  },
+  {
+    "id": "q_soc_civ_child_juvenile_age_definition_law_613",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／兒少身分法定年齡界定（兒童未滿12歲、少年12～18歲與少年事件處理法）",
+    "uploadDate": "2026-12-03",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【兒童與少年法定年齡必背】：1. 兒童：未滿 12 歲者（切勿與民法未滿 7 歲無行為能力混淆！）；2. 少年：12 歲以上未滿 18 歲者；3. 《少年事件處理法》適用年齡＝12～18 歲（未滿 12 歲兒童不適用）！",
+    "stem": "依據我國《兒童及少年福利與權益保障法》及《少年事件處理法》對於年齡身分的界定，下列敘述何者正確？\n\n○ (A) 「兒童」是指未滿 7 歲之人\n○ (B) 「兒童」是指未滿 12 歲之人，「少年」是指 12 歲以上未滿 18 歲之人\n○ (C) 《少年事件處理法》的適用對象包含未滿 12 歲的兒童\n○ (D) 年滿 18 歲未滿 20 歲者仍適用《少年事件處理法》",
+    "answer": "(B) 「兒童」是指未滿 12 歲之人，「少年」是指 12 歲以上未滿 18 歲之人",
+    "explanation": "兒童為未滿12歲，少年為12歲以上未滿18歲；少年事件處理法僅適用12～18歲，故選 (B)。",
+    "solution": "兒童為未滿12歲，少年為12歲以上未滿18歲；少年事件處理法僅適用12～18歲，故選 (B)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_civ_courtroom_criminal_private_prosecution_612",
     "examPeriod": "一段",
