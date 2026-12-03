@@ -3,10 +3,31 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v587';
+const STORAGE_KEY = 'miley_wrong_questions_v588';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_dispute_resolution_mediation_settlement_litigation_617",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／權利救濟途徑辨析（調解委員會、和解、法院訴訟與請願）",
+    "uploadDate": "2026-12-03",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【權利救濟三大必考陷阱】：1. 調解：應向「鄉鎮市區公所調解委員會」或「法院」聲請（絕非向警局聲請！）；2. 和解：「檢察官」職司偵查起訴，不介入和解；3. 請願：針對公共利害或政策向民意機關／主管機關陳述願望，並非解決私人糾紛之途徑！",
+    "stem": "民主社會當中，發生糾紛必須依據合法程序解決，才是最佳途徑。但是，解決糾紛的各種法律程序會根據糾紛的屬性而有所差異。關於這場糾紛下列哪一項處理方式，是合乎法律規定的？\n\n○ (A) 調解：可向當地警局聲請，由公正第三人來協調\n○ (B) 和解：律師、法官、檢察官都可以介入協助處理\n○ (C) 訴訟：可向當地法院提出，交由法官依法來判決\n○ (D) 請願：地方政府設有專門機關，可接受民眾陳情。",
+    "answer": "(C) 訴訟：可向當地法院提出，交由法官依法來判決",
+    "explanation": "(A)調解向公所或法院聲請；(B)檢察官不介入和解；(D)請願非解決私人糾紛，故選 (C)。",
+    "solution": "(A)調解向公所或法院聲請；(B)檢察官不介入和解；(D)請願非解決私人糾紛，故選 (C)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_civ_criminal_prosecution_prosecutor_vs_court_role_616",
     "examPeriod": "一段",
