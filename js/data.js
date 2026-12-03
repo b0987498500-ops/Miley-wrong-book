@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v582';
+const STORAGE_KEY = 'miley_wrong_questions_v583';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_courtroom_criminal_private_prosecution_612",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／法庭人員配置與訴訟類型辨析（刑事自訴、公然侮辱罪 vs 過失毀損民事賠償）",
+    "uploadDate": "2026-12-03",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【法庭配置與過失毀損雙考點】：1. 圖中法官「處罰犯罪」且由「被害人委任律師」出庭（無檢察官），為「刑事自訴」法庭；2. 必考陷阱：(B)「不小心」擦撞路邊轎車屬過失毀損，《刑法》不罰過失毀損（僅負民事賠償）；(C) 網路貼文辱罵觸犯《刑法》公然侮辱罪！",
+    "stem": "至寶有一次參觀法庭時，看到法庭裡的人員配置如附圖，請依據內容判斷，下列哪一事件涉及的訴訟最可能與圖中的訴訟類型相同？\n\n○ (A) 與兄弟發生遺產繼承紛爭的曉思\n○ (B) 騎車不小心擦撞路邊轎車的曉嘉\n○ (C) 不爽前男友在網路貼文辱罵的曉羽\n○ (D) 收到超速交通罰單感到不服的曉瑛",
+    "answer": "(C) 不爽前男友在網路貼文辱罵的曉羽",
+    "explanation": "圖為刑事自訴。(A)遺產、(B)過失擦撞屬民事；(C)辱罵涉公然侮辱；(D)屬行政訴訟，選(C)。",
+    "solution": "圖為刑事自訴。(A)遺產、(B)過失擦撞屬民事；(C)辱罵涉公然侮辱；(D)屬行政訴訟，選(C)。",
+    "diagramUrl": "assets/questions/q_soc_civ_courtroom_criminal_private_prosecution_612.png"
+  },
   {
     "id": "q_soc_civ_criminal_third_instance_supreme_court_appeal_611",
     "examPeriod": "一段",
