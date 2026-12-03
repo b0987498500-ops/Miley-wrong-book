@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v578';
+const STORAGE_KEY = 'miley_wrong_questions_v579';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_criminal_procedure_appeal_order_608",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／刑事訴訟程序與三級三審（提起公訴→地院一審→上訴二審→最高法院三審）",
+    "uploadDate": "2026-12-03",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【刑事案件處理四階段順序】：1. 偵查起訴（丙：檢察官提起公訴）→ 2. 第一審（乙：地方法院開庭判決）→ 3. 第二審上訴（丁：不服判決決定上訴高等法院）→ 4. 第三審終審（甲：最高法院「只剩這個機會」最終審理）！",
+    "stem": "小杜向朋友借一部影集回家觀賞，影集內容與一件刑事案件有關，但因包裝盒破損，僅剩部分劇情說明可辨識，如附表所示。根據我國現行法律判斷，若將四張光碟片按照案件處理的先後次序排列，則其順序應為下列何者？【106 年會考】\n\n○ (A) 丙、乙、丁、甲\n○ (B) 丁、丙、乙、甲\n○ (C) 丙、丁、乙、甲\n○ (D) 乙、丙、甲、丁",
+    "answer": "(A) 丙、乙、丁、甲",
+    "explanation": "刑事流程：丙檢察官公訴→乙地院一審判決→丁決定上訴二審→甲三審最終機會，順序丙乙丁甲，選 (A)。",
+    "solution": "刑事流程：丙檢察官公訴→乙地院一審判決→丁決定上訴二審→甲三審最終機會，順序丙乙丁甲，選 (A)。",
+    "diagramUrl": "assets/questions/q_soc_civ_criminal_procedure_appeal_order_608.png"
+  },
   {
     "id": "q_sci_chem_non_organic_compounds_count_607",
     "examPeriod": "一段",
