@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v584';
+const STORAGE_KEY = 'miley_wrong_questions_v585';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_law_amendment_legislative_yuan_president_615",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／法位階與法律修正程序（立法院三讀通過、總統公布 vs 修憲公投複決與命令）",
+    "uploadDate": "2026-12-03",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【修憲 vs 修法 vs 命令必背對照】：1. 修憲：立法院提案→全國公民投票複決；2. 修法（名稱含法、律、條例、通則，如《勞動基準法》）：提案→立法院三讀通過→總統公布；3. 訴願是針對違法或不當「行政處分」，希望修法應行使「請願權」！",
+    "stem": "大法官會議宣告《勞動基準法》第49條第1項規定違憲後，根據現行法規，如欲修改此項規定，必須透過何種方式始能達成？\n\n○ (A) 由中央選舉委員會辦理全國性的公民投票來複決\n○ (B) 由行政院指派勞動部頒布命令以符合釋憲的意旨\n○ (C) 由人民向立法院進行訴願並提出法律修正案，請立法院修正該法\n○ (D) 由主管機關提出修正草案送立法院審議，三讀後再送請總統公布",
+    "answer": "(D) 由主管機關提出修正草案送立法院審議，三讀後再送請總統公布",
+    "explanation": "(A)修憲才須公投複決；(B)勞基法屬法律非命令；(C)訴願針對行政處分，修法經立法院，選(D)。",
+    "solution": "(A)修憲才須公投複決；(B)勞基法屬法律非命令；(C)訴願針對行政處分，修法經立法院，選(D)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_civ_child_labor_night_work_labor_standards_act_614",
     "examPeriod": "一段",
