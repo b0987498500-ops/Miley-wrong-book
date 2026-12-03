@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v581';
+const STORAGE_KEY = 'miley_wrong_questions_v582';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_criminal_third_instance_supreme_court_appeal_611",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／刑事訴訟法第三審上訴限制修正／最高法院、立法院修法與司法受益權",
+    "uploadDate": "2026-12-03",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【刑事第三審上訴三大考點】：1. 民刑事第三審法院為「最高法院」；2. 人民提起訴訟與上訴的權利屬《憲法》「司法受益權」（請願、訴願才是行政受益權）；3. 《刑事訴訟法》為法律，須經「立法院」三讀修正、總統公布！",
+    "stem": "我國《刑事訴訟法》對於部分案件，有上訴第三審的限制。日前政府針對該條文進行修正，以落實《憲法》保障人民基本權利的意旨。附圖是該法條修正背景因素與新、舊規定的比對說明。根據內容判斷，下列敘述何者正確？\n\n○ (A) 新規定之案件經上訴後，被告有可能會被判死刑或無期徒刑\n○ (B) 新規定是由行政院法務部負責修正，行政院院長核定後實施\n○ (C) 新規定將可以使符合條件的被告，依法繼續上訴至最高法院\n○ (D) 新規定之實施，有助於落實《憲法》保障人民的行政受益權",
+    "answer": "(C) 新規定將可以使符合條件的被告，依法繼續上訴至最高法院",
+    "explanation": "(A)最重三年以下；(B)法律由立法院修；(C)刑事三審為最高法院；(D)屬司法受益權，選(C)。",
+    "solution": "(A)最重三年以下；(B)法律由立法院修；(C)刑事三審為最高法院；(D)屬司法受益權，選(C)。",
+    "diagramUrl": "assets/questions/q_soc_civ_criminal_third_instance_supreme_court_appeal_611.png"
+  },
   {
     "id": "q_soc_civ_non_indictment_crime_no_mediation_petition_610",
     "examPeriod": "一段",
