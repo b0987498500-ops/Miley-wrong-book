@@ -3,10 +3,30 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v579';
+const STORAGE_KEY = 'miley_wrong_questions_v580';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_criminal_trial_sanction_vs_administrative_fine_609",
+    "examPeriod": "一段",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／法律責任辨析／刑事責任（刑罰：徒刑、褫奪公權、沒收）vs 行政責任（罰鍰）",
+    "uploadDate": "2026-12-03",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【罰金 vs 罰鍰必考秒殺】：1. 「罰金」屬刑事刑罰（與有期徒刑、褫奪公權、沒收犯罪所得皆由刑事法院判決）；2. 「罰鍰」（ㄏㄨㄢˊ）屬行政罰，由行政機關開罰，刑事法院絕不會判處罰鍰！",
+    "stem": "新聞報導：「某知名人士疑似涉及不法活動，經檢察官偵查後提起公訴，全案目前正由臺北地方法院審理中。」對於上述訴訟案件，法院最不可能出現下列何種判決結果？【107 年會考】\n\n○ (A) 處以有期徒刑\n○ (B) 宣告褫奪公權\n○ (C) 處以高額罰鍰\n○ (D) 沒收犯罪所得",
+    "answer": "(C) 處以高額罰鍰",
+    "explanation": "檢察官提起公訴屬刑事案件，負起的法律責任為刑罰。刑罰不包括罰鍰，罰鍰為行政罰，故選 (C)。",
+    "solution": "檢察官提起公訴屬刑事案件，負起的法律責任為刑罰。刑罰不包括罰鍰，罰鍰為行政罰，故選 (C)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_civ_criminal_procedure_appeal_order_608",
     "examPeriod": "一段",
