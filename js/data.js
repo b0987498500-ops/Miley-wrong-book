@@ -3,10 +3,31 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v589';
+const STORAGE_KEY = 'miley_wrong_questions_v590';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_criminal_mediation_indictment_injury_619",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／權利救濟與調解範圍（告訴乃論：傷害罪 vs 非告訴乃論：詐欺、竊盜、殺人）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【刑事調解適用範圍秒殺】：調解僅適用於「民事事件」與「告訴乃論之刑事案件」（如普通傷害、公然侮辱、誹謗、過失傷害）；「非告訴乃論之罪」（如殺人、竊盜、詐欺、搶奪、酒駕公共危險）絕不可聲請調解！",
+    "stem": "文中提及刑事事件調解件數是民事事件的兩倍。請問下列何者最有可能是刑事事件調解的案件？\n\n○ (A) 詐欺\n○ (B) 竊盜\n○ (C) 傷害\n○ (D) 殺人。",
+    "answer": "(C) 傷害",
+    "explanation": "僅告訴乃論可調解。(A)詐欺(B)竊盜(D)殺人皆非告訴乃論；(C)傷害屬告訴乃論，選(C)。",
+    "solution": "僅告訴乃論可調解。(A)詐欺(B)竊盜(D)殺人皆非告訴乃論；(C)傷害屬告訴乃論，選(C)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_civ_civil_capacity_parental_rights_618",
     "examPeriod": "一段",
