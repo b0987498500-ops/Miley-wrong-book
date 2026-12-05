@@ -3,10 +3,115 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v590';
+const STORAGE_KEY = 'miley_wrong_questions_v591';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_his_sui_song_unification_624",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／隋朝楊堅與宋朝趙匡胤（結束分裂、統一南北）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【結束長期分裂、統一南北的朝代】：1. 隋文帝（楊堅）結束魏晉南北朝分裂；2. 宋太祖（趙匡胤）結束五代十國分裂；3. 注意(B)平民稱帝為漢高祖劉邦、明太祖朱元璋，(C)察舉孝廉為漢武帝。",
+    "stem": "楊堅創建的隋朝，和趙匡胤創建的宋朝，在中國歷史發展上都同樣具有哪一項特徵？\n\n○ (A) 多元民族\n○ (B) 平民稱帝\n○ (C) 察舉孝廉\n○ (D) 統一南北",
+    "answer": "(D) 統一南北",
+    "explanation": "創建隋朝的楊堅和創建宋朝之趙匡胤皆在建國南征北戰，實現國家南北統一，故選(D)。",
+    "solution": "創建隋朝的楊堅和創建宋朝之趙匡胤皆在建國南征北戰，實現國家南北統一，故選(D)。",
+    "diagramUrl": ""
+  },
+  {
+    "id": "q_soc_his_northern_wei_sinicization_map_623",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／魏晉南北朝／北魏孝文帝漢化（遷都洛陽、改漢姓、禁鮮卑語）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【北魏孝文帝漢化措施】：由平城遷都至洛陽、改漢姓（拓跋改元）、禁說鮮卑語、穿漢服、鼓勵胡漢通婚。注意(C)東晉南遷是西晉滅亡後王室南渡建康。",
+    "stem": "慧慧在一本介紹魏 晉 南北朝歷史的書中，看到一幅插圖如附圖。這幅圖最可能是在說明下列哪一段史實？【101年基測】\n\n○ (A) 蜀漢的建立\n○ (B) 北魏的漢化\n○ (C) 東晉的南遷\n○ (D) 西晉的封建",
+    "answer": "(B) 北魏的漢化",
+    "explanation": "圖中「遷都（平城→洛陽）、改姓氏、禁鮮卑語」為北魏孝文帝推行漢化改革之措施，故選(B)。",
+    "solution": "圖中「遷都（平城→洛陽）、改姓氏、禁鮮卑語」為北魏孝文帝推行漢化改革之措施，故選(B)。",
+    "diagramUrl": "assets/questions/q_soc_his_northern_wei_sinicization_map_623.png"
+  },
+  {
+    "id": "q_soc_his_thought_unification_flow_622",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／先秦至漢代學術演變（百家爭鳴→焚書坑儒→獨尊儒術／思想趨向統一）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【思想從多元到統一三部曲】：春秋戰國「百家爭鳴」（思想自由多元）→ 秦始皇「焚書坑儒」（法家高壓統治）→ 漢武帝「罷黜百家、獨尊儒術」（儒家成為正統），整體趨勢為「思想趨向於統一」！",
+    "stem": "天豪老師在黑板上，寫下如附圖的重點整理：\n請問，這一堂課的主題，最有可能是討論什麼概念？\n\n○ (A) 平民地位的提升\n○ (B) 學術思想的自由\n○ (C) 中國文化的多元\n○ (D) 思想趨向於統一",
+    "answer": "(D) 思想趨向於統一",
+    "explanation": "從春秋戰國「百家爭鳴」到秦「焚書坑儒」、漢「獨尊儒術」，顯示思想由多元趨向統一，故選(D)。",
+    "solution": "從春秋戰國「百家爭鳴」到秦「焚書坑儒」、漢「獨尊儒術」，顯示思想由多元趨向統一，故選(D)。",
+    "diagramUrl": "assets/questions/q_soc_his_thought_unification_flow_622.png"
+  },
+  {
+    "id": "q_soc_his_emperor_wu_of_han_policies_621",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／漢武帝政績（獨尊儒術、設太學、北伐匈奴、鹽鐵專賣）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【漢武帝四大關鍵字】：1. 罷黜百家、獨尊儒術；2. 設立太學（培育儒家官員）；3. 派衛青、霍去病北伐匈奴；4. 實行鹽鐵酒國營專賣籌措軍費！",
+    "stem": "有一本史書寫道：「他在位時，國力強盛，在國家規制上有許多建樹，如罷黜百家、獨尊儒家思想，設太學培育官員等。然而，由於長期與北方游牧民族對抗，致使國力消耗甚鉅，因此推行國營專賣等措施來擴充財源。」這段話應是描述下列哪位君王？【99年第2次基測】\n\n○ (A) 秦始皇\n○ (B) 漢武帝\n○ (C) 唐太宗\n○ (D) 明太祖。",
+    "answer": "(B) 漢武帝",
+    "explanation": "罷黜百家、獨尊儒家；設太學；北伐匈奴；專賣的國營事業皆屬漢武帝的事蹟。",
+    "solution": "罷黜百家、獨尊儒家；設太學；北伐匈奴；專賣的國營事業皆屬漢武帝的事蹟。",
+    "diagramUrl": ""
+  },
+  {
+    "id": "q_soc_his_nine_rank_system_aristocracy_620",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／魏晉南北朝選才制度（九品官人法、世族獨大、社會階層缺乏流動）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【中國歷代選才制度演變】：漢代「察舉制（舉孝廉）」→ 魏晉南北朝「九品官人法」（上品無寒門、下品無世族，造成世族門閥獨大、階層固化）→ 隋唐「科舉制度」（破除世族壟斷，促進社會流動）。",
+    "stem": "中國歷代選才方式各有不同，魏晉南北朝時期，有一種選拔人才的方式，實施了三百多年，造成重大影響。下列哪一段描述，最合乎當時的情境？\n\n○ (A) 布衣卿相，平民百姓獲得重用\n○ (B) 世族獨大，社會階層缺乏流動\n○ (C) 百家爭鳴，精通佛學亦可為官\n○ (D) 士紳出現，文人競相獵取功名",
+    "answer": "(B) 世族獨大，社會階層缺乏流動",
+    "explanation": "本題背景為魏晉南北朝時期的九品官人法，其造成世族獨大，社會階層缺乏流動，故選(B)。",
+    "solution": "本題背景為魏晉南北朝時期的九品官人法，其造成世族獨大，社會階層缺乏流動，故選(B)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_civ_criminal_mediation_indictment_injury_619",
     "examPeriod": "一段",
