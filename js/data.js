@@ -3,10 +3,52 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v595';
+const STORAGE_KEY = 'miley_wrong_questions_v596';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "id": "q_math_circumcenter_perpendicular_bisector_642",
+    "concept": "數學／幾何／尺規作圖／中垂線性質與外心（PA＝PB＝PC）",
+    "mistakeNote": "💡 易錯筆記【等距點秒判】：到兩「點」等距 → 中垂線（外心）；到兩「邊」等距 → 角平分線（內心）。(B) 角平分線交點是內心，(C) 垂線交點是垂心，皆非所求！",
+    "stem": "如圖，小楊欲找出一點 P，使得 PA＝PB＝PC，應以下列哪種作圖法才能達成？\n\n○ (A) 作 AB、BC 的中垂線，此兩線交點即為 P 點\n○ (B) 連接 AC，作∠ABC、∠ACB 的角平分線，此兩線交點即為 P 點\n○ (C) 過 A 點作 BC 的垂線，過 C 點作 AB 的垂線，此兩線交點即為 P 點\n○ (D) 以 B 點為圓心，分別以 AB、BC 為半徑畫圓，此兩圓交點即為 P 點。",
+    "answer": "(A) 作 AB、BC 的中垂線，此兩線交點即為 P 點",
+    "explanation": "中垂線上的點到線段兩端等距。作 AB、BC 中垂線交點 P，則 PA＝PB 且 PB＝PC（即外心），選 (A)。",
+    "solution": "中垂線上的點到線段兩端等距。作 AB、BC 中垂線交點 P，則 PA＝PB 且 PB＝PC（即外心），選 (A)。",
+    "diagramUrl": "assets/questions/q_math_circumcenter_perpendicular_bisector_642.png"
+  },
+  {
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "id": "q_math_rectangle_symmetry_axis_641",
+    "concept": "數學／幾何／線對稱與中垂線性質（矩形對角線對稱軸、PA＝PC 與畢氏定理）",
+    "mistakeNote": "💡 易錯筆記【矩形對稱軸陷阱】：矩形對角線等長互相平分但「不垂直」，故 MN 不是對稱軸！A、C 對稱軸＝AC 中垂線，必過中心 N，用 PA＝PC 配合畢氏定理求點位。",
+    "stem": "如圖，矩形 ABCD 中，M、E、F 三點在 AD 上，N 是矩形兩對角線的交點。若 AB＝24，AD＝32，MD＝16，ED＝8，FD＝7，則下列哪一條直線是 A、C 兩點的對稱軸？\n\n○ (A) 直線 MN\n○ (B) 直線 EN\n○ (C) 直線 FN\n○ (D) 直線 DN。",
+    "answer": "(C) 直線 FN",
+    "explanation": "A、C 對稱軸為 AC 中垂線，其上點 P 滿足 PA＝PC。設 PD＝x，(32－x)²＝x²＋24²，得 x＝7＝FD，故直線 FN 為對稱軸，選 (C)。",
+    "solution": "A、C 對稱軸為 AC 中垂線，其上點 P 滿足 PA＝PC。設 PD＝x，(32－x)²＝x²＋24²，得 x＝7＝FD，故直線 FN 為對稱軸，選 (C)。",
+    "diagramUrl": "assets/questions/q_math_rectangle_symmetry_axis_641.png"
+  },
   {
     "id": "q_math_perpendicular_bisector_ratio_count_640",
     "examPeriod": "一段",
