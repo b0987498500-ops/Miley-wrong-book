@@ -3,10 +3,115 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v592';
+const STORAGE_KEY = 'miley_wrong_questions_v593';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_his_tang_xuanzang_foreign_envoys_638",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／唐朝對外文化交流（遣唐使、新羅留學生與玄奘西行取經）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【各朝代對外交流代表人物】：漢代「張騫通西域」；唐代「玄奘西行天竺取經」（外國則有日本遣唐使、新羅留學生、大食使者來華）；元代「蒙古三次西征」；明代「鄭和下西洋」。",
+    "stem": "老師用附圖說明中國某朝代外國人來華情況，同時又舉出該朝代中國向外活動的例子，該例子最可能為下列何者？【103年特招】\n\n○ (A) 張騫通西域\n○ (B) 鄭和下西洋\n○ (C) 蒙古三次西征\n○ (D) 玄奘西行取經。",
+    "answer": "(D) 玄奘西行取經。",
+    "explanation": "大食、日本遣唐使與新羅留學生來華皆為「唐朝」盛況；唐朝向外交流代表為玄奘西行天竺取經，選(D)。",
+    "solution": "大食、日本遣唐使與新羅留學生來華皆為「唐朝」盛況；唐朝向外交流代表為玄奘西行天竺取經，選(D)。",
+    "diagramUrl": "assets/questions/q_soc_his_tang_foreign_envoys_note_638.png"
+  },
+  {
+    "id": "q_soc_his_zhu_yuanzhang_overthrow_yuan_637",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／明太祖朱元璋推翻元朝（平民出身、攻占金陵、驅逐蒙古）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【朱元璋建明朝關鍵字】：1. 「宋朝覆亡、北方外族入主（元朝）、百年不到」；2. 「平民出身、攻占金陵（南京）、驅逐胡虜」；3. 「色目人」（元朝四階級之一）→ 秒判為明太祖朱元璋推翻蒙古元朝！",
+    "stem": "一份歷史文告寫道：\n自宋朝覆亡，北方外族入主中原，百年不到，天下大亂。我本是平民，被眾人推舉，率軍攻占金陵（今南京），再北上驅逐胡虜。色目等雖為異族，但若衷心歸順，仍是中華子民。以上敘述與下列哪一史事關係最密切？\n\n○ (A) 明太祖推翻蒙古\n○ (B) 鄭成功反清復明\n○ (C) 南宋岳飛北伐復國\n○ (D) 東晉偏安感嘆亡國",
+    "answer": "(A) 明太祖推翻蒙古",
+    "explanation": "「平民出身、攻占金陵、驅逐胡虜、色目異族」指明太祖朱元璋推翻蒙古元朝建立明朝，故選(A)。",
+    "solution": "「平民出身、攻占金陵、驅逐胡虜、色目異族」指明太祖朱元璋推翻蒙古元朝建立明朝，故選(A)。",
+    "diagramUrl": ""
+  },
+  {
+    "id": "q_soc_his_tang_cosmopolitanism_emperor_taizong_636",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／唐朝世界主義與胡漢融合（打敗東突厥、天可汗、宗教自由）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【各選項朝代辨析】：(A)斷北語、通婚姻為「北魏孝文帝漢化」；(B)對各種族一視同仁、留學生定居為「唐朝世界主義」；(C)分四階級為「元朝種族歧視」；(D)禮聘外國人士指導科技為「清末自強運動」。",
+    "stem": "丹廷寫一篇歷史報告，結語如下：\n　　總而言之，這個朝代是中國最具世界主義色彩的朝代。政治上，皇帝因打敗強敵東突厥，曾被周邊民族尊為國際盟主；社會上，……；宗教上，因對自己的文化具有自信與安全感，對信仰自由給予保障，許多宗教傳入，是一段充滿光輝的時期。\n文中「……」部分，最適合填入下列哪一段敘述？【99年第1次基測】\n\n○ (A) 朝廷宣揚漢人文化，積極推行各種改革措施，如斷北語、通婚姻\n○ (B) 朝廷對於各種族一視同仁，許多留學生與外國人前來學習、定居\n○ (C) 朝廷為了方便管理，將人民區分為四個不同階級，訂定各種規範\n○ (D) 朝廷有感於西方國家科技先進產業發達，禮聘外國人士來華指導。",
+    "answer": "(B) 朝廷對於各種族一視同仁，許多留學生與外國人前來學習、定居",
+    "explanation": "唐朝打敗東突厥且宗教開放，對各種族一視同仁，吸引大量外國人與留學生來華，選(B)。",
+    "solution": "唐朝打敗東突厥且宗教開放，對各種族一視同仁，吸引大量外國人與留學生來華，選(B)。",
+    "diagramUrl": ""
+  },
+  {
+    "id": "q_soc_his_zheng_chenggong_koxinga_yongli_635",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／臺灣史／鄭成功抗清（國姓爺、南明永曆通寶）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【鄭成功抗清兩大歷史文物線索】：1. 「國姓爺」：南明隆武帝賜鄭成功國姓「朱」，故稱國姓爺；2. 「永曆通寶」：鄭氏政權奉南明「永曆」正朔（年號）所鑄流通銅錢！",
+    "stem": "有一篇新聞報導如下：\n西元2000年，福建省某海灣挖掘出鐵炮、彈丸、陶瓷器等文物。打撈上來的槍械火器，均鑄有「國姓爺」的「國」字。鑄有「永曆通寶」字樣的銅錢，則是當時東南沿海流通的貨幣……。\n依報導內容推斷，此項挖掘工作將有助於我們了解下列哪一時期的歷史？\n\n○ (A) 八二三炮戰\n○ (B) 古寧頭大捷\n○ (C) 鄭成功抗清\n○ (D) 施琅攻臺灣",
+    "answer": "(C) 鄭成功抗清",
+    "explanation": "「國姓爺」指鄭成功，「永曆通寶」為南明永曆帝年號錢幣，對應鄭成功抗清時期，選(C)。",
+    "solution": "「國姓爺」指鄭成功，「永曆通寶」為南明永曆帝年號錢幣，對應鄭成功抗清時期，選(C)。",
+    "diagramUrl": ""
+  },
+  {
+    "id": "q_soc_his_tang_song_qing_officials_order_634",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／朝代順序判斷（唐胡風→宋科舉與遼→清中斷傳教士交流）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【三大線索秒定朝代】：(丙)胡舞、胡樂盛行＝「唐朝」；(乙)科舉官員＋北方「遼國」入侵＝「宋朝」（北宋與遼訂澶淵之盟）；(甲)外國傳教士交流被皇帝下令中斷＝「清朝」（康熙、雍正禁教）。順序：丙→乙→甲！",
+    "stem": "阿朗閱讀中國歷史故事時，看到書上對三個不同朝代的官員描述如下：\n(甲)官員常與外國傳教士交流科技知識，卻被皇帝的聖旨下令中斷。\n(乙)官員大多出身科舉，皇帝常和他們討論如何應付北方遼國的入侵。\n(丙)官員相約到西域 胡人經營的酒館飲酒，欣賞當時盛行的胡舞、胡樂表演。\n下列哪一選項最符合上述官員在歷史上出現的朝代順序？\n\n○ (A) 甲→乙→丙\n○ (B) 乙→甲→丙\n○ (C) 丙→甲→乙\n○ (D) 丙→乙→甲。",
+    "answer": "(D) 丙→乙→甲。",
+    "explanation": "丙胡舞胡樂為「唐朝」；乙科舉應付遼國為「宋朝」；甲中斷傳教士交流為「清朝」，選(D)。",
+    "solution": "丙胡舞胡樂為「唐朝」；乙科舉應付遼國為「宋朝」；甲中斷傳教士交流為「清朝」，選(D)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_his_southern_song_wazi_linan_633",
     "examPeriod": "一段",
