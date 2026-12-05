@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v5.88] - 2026-12-05
+- **新增收錄數學科角平分線與內心作圖考題 (Q643，總題數達到 747 題)**：
+  - **Q643**：到三個面板垂直距離均相等之位置（到兩邊等距用角平分線，取∠ABC 與∠BCD 角平分線交點，選 (D)），歸類「複習」，附圖存檔至 `assets/questions/q_math_incenter_angle_bisectors_643.png`。
+- **快取與版本更新**：`miley-pwa-cache-v5.58`、SW `v=369`、`STORAGE_KEY` 與腳本參數 `v597`。
+
 ## [v5.87] - 2026-12-05
 - **新增收錄數學科中垂線性質考題 2 題 (Q641～Q642，總題數達到 746 題)**：
   - **Q641**：矩形中 A、C 兩點對稱軸（AC 中垂線上 PA＝PC，(32－x)²＝x²＋24² 得 x＝7＝FD，選 (C)）。

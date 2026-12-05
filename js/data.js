@@ -3,10 +3,31 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v596';
+const STORAGE_KEY = 'miley_wrong_questions_v597';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_math_incenter_angle_bisectors_643",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／幾何／尺規作圖／角平分線性質與內心（到兩邊等距）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【到邊等距 vs 到點等距】：角平分線上的點到「兩邊」等距；中垂線上的點到「兩端點」等距。題目問「垂直距離」（到面板）相等，要用角平分線，不是中垂線！",
+    "stem": "如圖，宜瑩到文化中心觀賞淳淳所作的數學科科學展之作品，若宜瑩想站在與作品之三個面板的垂直距離均相等處看作品，試問此位置在何處？\n\n○ (A) AB 中垂線與∠BCD 角平分線之交點\n○ (B) AB 與 CD 中垂線之交點\n○ (C) ∠ABC 角平分線與 CD 中垂線之交點\n○ (D) ∠ABC 角平分線與∠BCD 角平分線之交點。",
+    "answer": "(D) ∠ABC 角平分線與∠BCD 角平分線之交點",
+    "explanation": "到三個面板（三直線）距離相等的點為內心。內心在角平分線上，故取∠ABC與∠BCD角平分線之交點，選 (D)。",
+    "solution": "到三個面板（三直線）距離相等的點為內心。內心在角平分線上，故取∠ABC與∠BCD角平分線之交點，選 (D)。",
+    "diagramUrl": "assets/questions/q_math_incenter_angle_bisectors_643.png"
+  },
   {
     "examPeriod": "一段",
     "curriculumScope": "review",
