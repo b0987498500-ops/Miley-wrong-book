@@ -3,10 +3,31 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v593';
+const STORAGE_KEY = 'miley_wrong_questions_v594';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_math_compass_straightedge_construction_concepts_639",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／幾何／尺規作圖基本觀念（線外一點作垂線、任意角三等分、線段垂直線與直線中垂線）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【尺規作圖四大必考是非】：1. 過線外（或線上）一點作垂線，在同一平面上「恰有一條」；2. 任意角無法用尺規三等分；3. 線段有無數點，故可作「無限多條」垂直線（但中垂線恰有一條）；4. 直線無限延伸無中點，故「沒有中垂線」！",
+    "stem": "就同一平面上的尺規作圖，下列敘述何者正確？\n\n○ (A) 過已知線外一點，必可做無限多條垂直線垂直此線\n○ (B) 對任意一個角必定可以尺規作圖將其三等分\n○ (C) 對任意線段必可做無限多條垂直線垂直此線段\n○ (D) 對任意直線必可作出一條中垂線。",
+    "answer": "(C) 對任意線段必可做無限多條垂直線垂直此線段",
+    "explanation": "(A)只有一條垂線（線外一點作垂線）；(B)任意角不可以三等分；(C)線段有無數個點，故可作無限多條垂直線；(D)直線沒有中點，故無法作出中垂線。選(C)。",
+    "solution": "(A)只有一條垂線（線外一點作垂線）；(B)任意角不可以三等分；(C)線段有無數個點，故可作無限多條垂直線；(D)直線沒有中點，故無法作出中垂線。選(C)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_soc_his_tang_xuanzang_foreign_envoys_638",
     "examPeriod": "一段",
