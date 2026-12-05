@@ -3,10 +3,31 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v594';
+const STORAGE_KEY = 'miley_wrong_questions_v595';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_math_perpendicular_bisector_ratio_count_640",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／幾何／尺規作圖／中垂線等分線段次數（先化簡最簡整數比再求 2ⁿ）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【中垂線分割線段「至少作圖次數」陷阱】：1. 務必先將比例化為「最簡整數比」（10：6＝5：3），否則直接用 10＋6＝16＝2⁴ 會誤選 (B) 4 次！2. 總份數 5＋3＝8＝2³，指數 3 即為至少作圖次數（每次對半切：8 → 4＋4 → 2＋2＋4 → 1＋1＋2＋4，即可拼出 5：3）！",
+    "stem": "將一線段分成 10：6，至少要利用垂直平分線作圖 m 次，則 m 值為下列何者？\n\n○ (A) 3\n○ (B) 4\n○ (C) 7\n○ (D) 15。",
+    "answer": "(A) 3",
+    "explanation": "10：6＝5：3（要先化為最簡整數比），5＋3＝8＝2³，∴ 至少作圖 3 次，故選 (A)。",
+    "solution": "10：6＝5：3（要先化為最簡整數比），5＋3＝8＝2³，∴ 至少作圖 3 次，故選 (A)。",
+    "diagramUrl": ""
+  },
   {
     "id": "q_math_compass_straightedge_construction_concepts_639",
     "examPeriod": "一段",
