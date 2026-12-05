@@ -3,10 +3,199 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v591';
+const STORAGE_KEY = 'miley_wrong_questions_v592';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_his_southern_song_wazi_linan_633",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／南宋城市生活（瓦子、臨安城與通宵夜市）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【宋代都市娛樂與商業特徵】：1. 「瓦子」（瓦舍）為宋代城市中平民娛樂場所；「臨安」為南宋首都（今杭州）；2. 宋代打破唐代「坊市分離」與宵禁限制，出現通宵達旦的「夜市」；3. (B)美洲白銀流入為明清，(C)禁天主教為清雍正，(D)婦女穿胡服為唐朝。",
+    "stem": "附圖是小農籌備班上話劇表演的企劃書，由內容推斷，下列哪一種情境最可能出現在其中？\n\n○ (A) 夜市通宵達旦，各種貨物琳琅滿目\n○ (B) 美洲白銀流入，賦稅貨款以銀繳納\n○ (C) 禁止西方宗教，天主教堂被迫關閉\n○ (D) 婦女穿著胡服，穿梭於大街小巷間",
+    "answer": "(A) 夜市通宵達旦，各種貨物琳琅滿目",
+    "explanation": "「瓦子」與「臨安城」皆為南宋特徵，宋代商業打破坊市與時間限制，出現通宵夜市，選(A)。",
+    "solution": "「瓦子」與「臨安城」皆為南宋特徵，宋代商業打破坊市與時間限制，出現通宵夜市，選(A)。",
+    "diagramUrl": "assets/questions/q_soc_his_southern_song_wazi_linan_633.png"
+  },
+  {
+    "id": "q_soc_his_song_dynasty_commerce_coins_632",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／宋朝商業發達（茶鹽酒稅收、大量鑄錢與紙幣交子）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【宋朝商業極盛關鍵字】：1. 商業稅收（茶鹽酒）超過農業稅與歷代；2. 銅錢鑄造量空前龐大，且因商業交易頻繁出現世界最早紙幣「交子」（北宋）與「會子」（南宋）。",
+    "stem": "「＿＿在商業方面的收入，茶鹽酒等等，都超過以前各代。」\n「政府又大量鑄錢，貨幣之擴充，……兩年的鑄錢數，就要超過四百年後。」\n「朱明全朝代，二百七十六年所鑄之總和。」\n請問，這位學者在評價哪一個朝代？\n\n○ (A) 兼容並蓄的唐朝\n○ (B) 商業發達的宋朝\n○ (C) 統一貨幣的秦朝\n○ (D) 輸入白銀的明朝",
+    "answer": "(B) 商業發達的宋朝",
+    "explanation": "宋朝茶鹽酒商業稅收極盛且大量鑄錢（甚至出現交子等紙幣），為商業極度發達的時代，選(B)。",
+    "solution": "宋朝茶鹽酒商業稅收極盛且大量鑄錢（甚至出現交子等紙幣），為商業極度發達的時代，選(B)。",
+    "diagramUrl": ""
+  },
+  {
+    "id": "q_soc_his_buddhist_grottoes_heritage_631",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／魏晉南北朝佛教藝術（龍門石窟、雲岡石窟、敦煌莫高窟）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【中國三大佛教石窟】：大同「雲岡石窟」、洛陽「龍門石窟」（皆北魏開鑿）與敦煌「莫高窟」，皆為宣揚「佛教」之宗教藝術古代瑰寶！",
+    "stem": "聯合國教科文組織，將中國的洛陽 龍門石窟、大同 雲岡石窟、敦煌 莫高窟並列為「世界文化遺產」。請問：這三處文化遺產，具有什麼共同特色？\n\n○ (A) 抵禦外族的防禦據點\n○ (B) 宗教藝術的古代瑰寶\n○ (C) 完整保存石灰岩地形\n○ (D) 運河貿易的重要遺址",
+    "answer": "(B) 宗教藝術的古代瑰寶",
+    "explanation": "上述石窟乃是宣揚佛教之作品，故選(B)。",
+    "solution": "上述石窟乃是宣揚佛教之作品，故選(B)。",
+    "diagramUrl": ""
+  },
+  {
+    "id": "q_soc_his_ming_tributary_system_table_630",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／明朝對外關係（朝貢體系、冊封與海禁朝貢貿易）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【明朝朝貢貿易體系】：明朝實行海禁，僅允許外國使節團藉「進貢」名義與中國進行官方互惠通商（朝貢貿易），並藉冊封周邊國家建立安全保障！",
+    "stem": "附表，是中國古代某種對外關係模式的分析。根據表中內容判斷，此種模式應為下列哪一時期所採取的對外政策？\n\n○ (A) 漢朝\n○ (B) 唐朝\n○ (C) 宋朝\n○ (D) 明朝",
+    "answer": "(D) 明朝",
+    "explanation": "以中國為中心冊封周邊、派使節且藉進貢名義通商，為「明朝」的朝貢貿易體系（如鄭和下西洋），選(D)。",
+    "solution": "以中國為中心冊封周邊、派使節且藉進貢名義通商，為「明朝」的朝貢貿易體系（如鄭和下西洋），選(D)。",
+    "diagramUrl": "assets/questions/q_soc_his_ming_tributary_system_table_630.png"
+  },
+  {
+    "id": "q_soc_his_zheng_he_voyages_table_629",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／明成祖鄭和下西洋（1405～1433年、七次、朝貢貿易與華人海外移民）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【鄭和下西洋兩大歷史影響】：1. 擴大明朝「朝貢貿易」規模（南海、印度洋諸國前來朝貢）；2. 帶動華人移居南洋，促進「海外移民」出現與南洋開發（早於歐洲大航海時代八十餘年）。",
+    "stem": "根據資料判斷，關於此航行活動對中國造成的影響，下列敘述何者正確？\n\n○ (A) 海上非法貿易開始盛行\n○ (B) 版圖擴張橫跨歐亞大陸\n○ (C) 指南針與印刷術的發明\n○ (D) 朝貢與海外移民的出現",
+    "answer": "(D) 朝貢與海外移民的出現",
+    "explanation": "此為鄭和下西洋資料，明帝國聲威遠播使南海諸國陸續朝貢，並帶動華人海外移民，選(D)。",
+    "solution": "此為鄭和下西洋資料，明帝國聲威遠播使南海諸國陸續朝貢，並帶動華人海外移民，選(D)。",
+    "diagramUrl": "assets/questions/q_soc_his_zheng_he_voyages_table_629.png"
+  },
+  {
+    "id": "q_soc_his_shang_ji_centralization_628",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／西漢上計制度與中央集權",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【地方官向中央彙報＝中央集權】：西漢地方郡國每年須派人到首都「長安」向中央彙報政績（上計制度），顯示中央對地方具有高度控制力，屬於「中央集權」制度！",
+    "stem": "有位著名的學者，在解釋西漢帝國的運作時提到：西漢時期，各地方政府每年年末，要派人到長安。向上級彙報一年的工作成果，稱之為「上計」。類似的彙報比如說：某官：本郡過去一年的政績如下……本郡的貢品有……。請問：這項「上計制度」主要說明了何種歷史現象？\n\n○ (A) 統一思想\n○ (B) 君主獨裁\n○ (C) 封建制度\n○ (D) 中央集權",
+    "answer": "(D) 中央集權",
+    "explanation": "自本題所述，地方政府每年年末，要派人到長安可知，當時已經是中央集權，故選(D)。",
+    "solution": "自本題所述，地方政府每年年末，要派人到長安可知，當時已經是中央集權，故選(D)。",
+    "diagramUrl": ""
+  },
+  {
+    "id": "q_soc_his_battle_of_talas_751_627",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／唐朝對外關係（751年怛羅斯之役、造紙術西傳）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【怛羅斯之役（西元 751 年）】：唐朝 vs 大食（阿拉伯帝國阿拔斯王朝），地點在中亞，結果唐軍戰敗，卻促使中國「造紙術」傳入阿拉伯進而西傳歐洲（非印刷術！）。",
+    "stem": "小厚購買一款遊戲，其中有一關是某場重要的戰爭，其簡略介紹如附圖，如果要過此關，就必須答出這場戰爭的影響。請問：他應該要如何作答才能過關？\n\n○ (A) 佛教傳入中國\n○ (B) 君子國的出現\n○ (C) 簽訂澶淵之盟\n○ (D) 造紙術的西傳",
+    "answer": "(D) 造紙術的西傳",
+    "explanation": "西元751年唐朝與大食（阿拉伯帝國）發生「怛羅斯之役」，戰敗後中國造紙術西傳歐洲，選(D)。",
+    "solution": "西元751年唐朝與大食（阿拉伯帝國）發生「怛羅斯之役」，戰敗後中國造紙術西傳歐洲，選(D)。",
+    "diagramUrl": "assets/questions/q_soc_his_battle_of_talas_751_627.png"
+  },
+  {
+    "id": "q_soc_his_ming_dynasty_outline_626",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／明朝政治與外患（廢丞相集權、鄭和下西洋、東林黨爭、倭寇與女真）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【明朝四大歷史特徵】：1. 明太祖廢丞相、設錦衣衛，君主集權達頂峰；2. 明成祖派鄭和下西洋宣揚國威；3. 明末宦官（魏忠賢）與東林黨人爭權；4. 「南倭（倭寇）北虜（蒙古／女真）」外患不斷！",
+    "stem": "天豪老師返回母校，參加一場歷史系舉辦的演講，附圖是這場演講的簡報大綱。由圖中內容判斷，此演講的主題應為下列何者？\n\n○ (A) 大漠采風，西域風雲\n○ (B) 十一世紀的商業文明\n○ (C) 君主獨裁的農業帝國\n○ (D) 地跨歐 亞的天之驕子",
+    "answer": "(C) 君主獨裁的農業帝國",
+    "explanation": "集權中央、鄭和下西洋、東林黨爭及倭寇女真皆屬「明朝」特徵，明代為君主獨裁農業帝國，選(C)。",
+    "solution": "集權中央、鄭和下西洋、東林黨爭及倭寇女真皆屬「明朝」特徵，明代為君主獨裁農業帝國，選(C)。",
+    "diagramUrl": "assets/questions/q_soc_his_ming_dynasty_outline_626.png"
+  },
+  {
+    "id": "q_soc_his_shang_yang_reform_625",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中國史／戰國時期秦國商鞅變法（連坐法、軍功爵、重農抑商、土地私有）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【戰國秦國「商鞅變法」四大內容】：1. 編戶齊民、實施連坐法；2. 廢除世襲貴族，依軍功授予爵位田宅；3. 重農抑商、獎勵農耕紡織；4. 廢井田、承認土地私有自由買賣！",
+    "stem": "這個時代由於國與國之間競爭激烈，部分君主推動改革，希望能富國強兵。右列是某個時代的變法。請問：根據變法內容判斷，這應該是什麼時代的改革？\n\n○ (A) 戰國\n○ (B) 漢朝\n○ (C) 宋朝\n○ (D) 明朝",
+    "answer": "(A) 戰國",
+    "explanation": "改革戶籍連坐、依軍功授爵、鼓勵農織與土地私有買賣為戰國秦國「商鞅變法」，使秦富國強兵，選(A)。",
+    "solution": "改革戶籍連坐、依軍功授爵、鼓勵農織與土地私有買賣為戰國秦國「商鞅變法」，使秦富國強兵，選(A)。",
+    "diagramUrl": "assets/questions/q_soc_his_shang_yang_reform_625.png"
+  },
   {
     "id": "q_soc_his_sui_song_unification_624",
     "examPeriod": "一段",
