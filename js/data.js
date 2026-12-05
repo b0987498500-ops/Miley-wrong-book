@@ -3,10 +3,31 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v588';
+const STORAGE_KEY = 'miley_wrong_questions_v589';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_soc_civ_civil_capacity_parental_rights_618",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／公民／民法行為能力、親權與連帶賠償責任（18歲成年、限制行為能力人純獲法律上利益）",
+    "uploadDate": "2026-12-05",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【民法行為能力與親權必考】：1. 7～18 歲為「限制行為能力人」，買電腦須父母同意（第1題對），但「純獲法律上利益」（如領獎學金）不須父母同意（第2題對）；2. 滿 18 歲才成年，16 歲父母仍有親權（第4題錯）；3. 未成年人侵權，父母須負連帶賠償責任（第5題對）。",
+    "stem": "翰翰國中舉辦一場法治教育的演講，演講者最後進行「事實勝於雄辯」的趣味競賽，五題都答對則可獲得精美獎品，就讀八年級的志剛參加競賽，附圖是他判斷後所站的位置。依圖中內容判斷，志剛是否能獲獎及原因為何？\n\n○ (A) 否，因第 1、3 題站錯位置\n○ (B) 否，因第 2、4 題站錯位置\n○ (C) 否，因第 4、5 題站錯位置\n○ (D) 是，因五題全部都站對位置。",
+    "answer": "(C) 否，因第 4、5 題站錯位置",
+    "explanation": "第4題16歲仍未成年，父母有親權(錯)；第5題未成年侵權父母須連帶賠償(對)，4、5站錯，選(C)。",
+    "solution": "第4題16歲仍未成年，父母有親權(錯)；第5題未成年侵權父母須連帶賠償(對)，4、5站錯，選(C)。",
+    "diagramUrl": "assets/questions/q_soc_civ_civil_capacity_parental_rights_618.png"
+  },
   {
     "id": "q_soc_civ_dispute_resolution_mediation_settlement_litigation_617",
     "examPeriod": "一段",
