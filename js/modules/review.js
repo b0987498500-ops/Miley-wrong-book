@@ -819,12 +819,12 @@ window.ReviewModule = {
   },
 
   loadReviewQueue: function(subjectFilter = null, mondayFilter = null, targetIndex = null) {
-    this.loadSkippedQuestionIds();
-    this.cleanUpCompletedSkippedQuestions();
     if (subjectFilter !== undefined) this.currentSubjectFilter = subjectFilter;
     if (mondayFilter !== undefined) {
       this.currentMondayFilter = mondayFilter;
     }
+    this.loadSkippedQuestionIds();
+    this.cleanUpCompletedSkippedQuestions();
 
     const welcomeStage = document.getElementById('review-welcome-stage');
     const cardContainer = document.getElementById('review-card-container');
@@ -1004,10 +1004,19 @@ window.ReviewModule = {
 
   isQuestionReviewed: function(q) {
     if (!q) return false;
-    if (this.sessionReviewedIds && this.sessionReviewedIds.has(q.id)) return true;
     const currentMonday = this.currentMondayFilter || window.app?.currentMondayFilter;
+    const sessionKey = (currentMonday && currentMonday !== 'ALL') ? `${currentMonday}::${q.id}` : q.id;
+    if (this.sessionReviewedIds && this.sessionReviewedIds.has(sessionKey)) return true;
     if (window.dataManager && typeof window.dataManager.isQuestionReviewed === 'function') {
       return window.dataManager.isQuestionReviewed(q, currentMonday);
+    }
+    if (currentMonday && currentMonday !== 'ALL') {
+      if (Array.isArray(q.reviewedMondays) && q.reviewedMondays.includes(currentMonday)) return true;
+      if (q.isArchived === true || (q.consecutiveMastered || 0) >= 2) return true;
+      return false;
+    }
+    if (q.lastReviewDecision === 'unmastered' && q.mondayDate && (!Array.isArray(q.reviewedMondays) || !q.reviewedMondays.includes(q.mondayDate))) {
+      return false;
     }
     return q.isReviewed === true || q.reviewStatus === 'reviewed' || (Array.isArray(q.reviewedMondays) && q.reviewedMondays.length > 0) || !!q.lastReviewDecision;
   },
@@ -1991,15 +2000,24 @@ window.ReviewModule = {
     const q = this.activeQuestions[this.currentIndex];
     if (!q) return;
 
-    const currentMonday = window.app?.currentMondayFilter && window.app.currentMondayFilter !== 'ALL'
-      ? window.app.currentMondayFilter
-      : (window.dataManager?.getCurrentMondayDate() || '2026-09-14');
+    const currentMonday = (this.currentMondayFilter && this.currentMondayFilter !== 'ALL')
+      ? this.currentMondayFilter
+      : (window.app?.currentMondayFilter && window.app.currentMondayFilter !== 'ALL'
+        ? window.app.currentMondayFilter
+        : (window.dataManager?.getCurrentMondayDate() || '2026-09-14'));
 
-    // 1. Mark as reviewed in session and in question object
-    this.sessionReviewedIds.add(q.id);
+    // 1. Mark as reviewed for THIS week only (so carryover to next week stays【未複習】)
+    const hasSpecificWeek = (this.currentMondayFilter && this.currentMondayFilter !== 'ALL') ||
+      (window.app?.currentMondayFilter && window.app.currentMondayFilter !== 'ALL');
+    const sessionKey = hasSpecificWeek ? `${currentMonday}::${q.id}` : q.id;
+    if (isMastered || hasSpecificWeek) {
+      this.sessionReviewedIds.add(sessionKey);
+    } else {
+      this.sessionReviewedIds.delete(q.id);
+    }
     this.removeSkippedQuestionId(q.id);
-    q.isReviewed = true;
-    q.reviewStatus = 'reviewed';
+    q.isReviewed = !!isMastered;
+    q.reviewStatus = isMastered ? 'reviewed' : 'unreviewed';
 
     const updatedQ = window.dataManager.updateQuestionMastery(q.id, isMastered, currentMonday);
 

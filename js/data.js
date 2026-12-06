@@ -22797,6 +22797,13 @@ class DataManager {
     }
 
     // 全站/歷史全域檢視
+    if (q.isArchived === true || (q.consecutiveMastered || 0) >= 2) {
+      return true;
+    }
+    // 若最近一次為「未擊敗」，且最新排程週次尚未複習，代表跨週待重戰，應維持【未複習】
+    if (q.lastReviewDecision === 'unmastered' && q.mondayDate && (!Array.isArray(q.reviewedMondays) || !q.reviewedMondays.includes(q.mondayDate))) {
+      return false;
+    }
     if (q.isReviewed === true || q.reviewStatus === 'reviewed' || !!q.lastReviewDecision || (q.consecutiveMastered || 0) > 0) {
       return true;
     }
@@ -22825,8 +22832,8 @@ class DataManager {
     q.lastReviewedMonday = currentMonday;
     q.lastReviewedDate = this.getTodayDateStr();
     q.lastReviewDecision = isMastered ? 'mastered' : 'unmastered';
-    q.isReviewed = true;
-    q.reviewStatus = 'reviewed';
+    q.isReviewed = !!isMastered;
+    q.reviewStatus = isMastered ? 'reviewed' : 'unreviewed';
 
     if (!Array.isArray(q.reviewHistory)) {
       q.reviewHistory = [];

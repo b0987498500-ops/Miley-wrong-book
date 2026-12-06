@@ -4,6 +4,13 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v5.90] - 2026-12-06
+- **修復跨週未擊敗題目滾動至下一週後誤顯示「已複習」之狀態判定 Bug**：
+  - **問題根因**：`ReviewModule.sessionReviewedIds` 原本僅以 `q.id` 記錄，未區分週次（`mondayDate`），導致前週點「未擊敗」後切換至下一週時，`isQuestionReviewed()` 直接命中快取而誤判為「已複習」；此外全域檢視與 `updateQuestionMastery()` 在「未擊敗」滾動到下一週時亦會把 `isReviewed` 設為 `true`。
+  - **修正內容**：
+    1. `js/modules/review.js`：將 `sessionReviewedIds` 改以 `${currentMonday}::${q.id}` 分週隔離記錄，並修正 `loadReviewQueue()` 切換週次順序與 `handleFeedback()` 狀態設定。
+    2. `js/data.js`：`updateQuestionMastery()` 點擊「未擊敗」時保持 `isReviewed = false` / `reviewStatus = 'unreviewed'`（僅將該週寫入 `reviewedMondays`），並修正 `isQuestionReviewed()` 全域檢視邏輯，確保滾動到新週次的未擊敗題目一律維持「未複習」狀態。
+
 ## [v5.89] - 2026-12-06
 - **新增收錄數學科中垂線與角平分線求角度會考題 (Q644，總題數達到 748 題)**：
   - **Q644**：103 年會考銳角△ABC 中利用 BC 中垂線（PB＝PC）與∠ABC 角平分線設未知數 x° 解 ∠ABP＝32°，選 (C)，歸類至「複習」模擬考範圍。
