@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v5.89] - 2026-12-06
+- **新增收錄數學科中垂線與角平分線求角度會考題 (Q644，總題數達到 748 題)**：
+  - **Q644**：103 年會考銳角△ABC 中利用 BC 中垂線（PB＝PC）與∠ABC 角平分線設未知數 x° 解 ∠ABP＝32°，選 (C)，歸類至「複習」模擬考範圍。
+  - **數學科極簡規範落實**：解析嚴格控制在 91 字（100 字以內），零奇怪符號，附圖裁切存檔至 `assets/questions/q_math_triangle_bisector_angle_cap103_644.png`。
+- **快取與版本更新**：`miley-pwa-cache-v5.59`、SW `v=370`、`STORAGE_KEY` 與腳本參數 `v598`。
+
 ## [v5.88] - 2026-12-05
 - **新增收錄數學科角平分線與內心作圖考題 (Q643，總題數達到 747 題)**：
   - **Q643**：到三個面板垂直距離均相等之位置（到兩邊等距用角平分線，取∠ABC 與∠BCD 角平分線交點，選 (D)），歸類「複習」，附圖存檔至 `assets/questions/q_math_incenter_angle_bisectors_643.png`。

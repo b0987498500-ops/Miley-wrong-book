@@ -3,10 +3,31 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v597';
+const STORAGE_KEY = 'miley_wrong_questions_v598';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
+  {
+    "id": "q_math_triangle_bisector_angle_cap103_644",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／幾何／中垂線等距與角平分線求角度（103年會考）",
+    "uploadDate": "2026-12-06",
+    "mondayDate": "2026-11-30",
+    "mondayDates": [
+      "2026-11-30"
+    ],
+    "weekLabel": "2026-11-30 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【中垂線＋角平分線雙重等角】：看到「中垂線」立刻連結 PB＝PC（等腰△底角相等：∠PBC＝∠PCB）；看到「角平分線」立刻連結 ∠ABP＝∠PBC，三個角全設為 x° 再用三角形內角和 180° 秒解！",
+    "stem": "如圖，銳角三角形 ABC 中，直線 L 為 BC 的中垂線，直線 M 為∠ABC 的角平分線，L 與 M 相交於 P 點。若∠A＝60°，∠ACP＝24°，則∠ABP 的度數為何？〔103.會考〕\n\n○ (A) 24\n○ (B) 30\n○ (C) 32\n○ (D) 36。",
+    "answer": "(C) 32",
+    "explanation": "L為BC中垂線得PB＝PC，∠PBC＝∠PCB；M平分∠ABC，設∠ABP＝∠PBC＝∠PCB＝x°。60°＋2x°＋(x°＋24°)＝180° ⇒ 3x＝96 ⇒ x＝32°，選(C)。",
+    "solution": "L為BC中垂線得PB＝PC，∠PBC＝∠PCB；M平分∠ABC，設∠ABP＝∠PBC＝∠PCB＝x°。60°＋2x°＋(x°＋24°)＝180° ⇒ 3x＝96 ⇒ x＝32°，選(C)。",
+    "diagramUrl": "assets/questions/q_math_triangle_bisector_angle_cap103_644.png"
+  },
   {
     "id": "q_math_incenter_angle_bisectors_643",
     "examPeriod": "一段",
