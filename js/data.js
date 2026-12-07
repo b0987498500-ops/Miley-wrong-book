@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v599';
+const STORAGE_KEY = 'miley_wrong_questions_v600';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22336,6 +22336,66 @@ const INITIAL_SEED_DATA = [
     "explanation": "AE // BD，以 BD 為底同底等高得 △ABD＝△BDE；E 為 CD 中點，等底同高得 △BCE＝△BDE。故 △ABD＝△BDE＝△BCE，唯 △ABE 與其他三者不一定相等，選 (B)。",
     "solution": "AE // BD，以 BD 為底同底等高得 △ABD＝△BDE；E 為 CD 中點，等底同高得 △BCE＝△BDE。故 △ABD＝△BDE＝△BCE，唯 △ABE 與其他三者不一定相等，選 (B)。",
     "diagramUrl": "assets/questions/q_math_parallel_triangle_area_midpoint_645.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_incenter_ext_bisector_sum_646",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／三角形內心與內外角平分線夾角",
+    "uploadDate": "2026-12-07",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【內心＋內外角平分線夾角】：內角平分線交角 ∠BIC＝90°＋(1/2)∠A；一內一外角平分線交角 ∠P＝(1/2)∠A，兩者相加正好消掉分數、直接等於 90°＋∠A！",
+    "stem": "如右圖，在 △ABC 中，∠ABC、∠ACB 的角平分線相交於 I 點，∠ABC、∠ACD 的角平分線相交於 P 點，若 ∠A＝35°，則 ∠P＋∠BIC＝______ 度。",
+    "answer": "125",
+    "explanation": "I 為內心，∠BIC＝90°＋(1/2)∠A；外角平分得 ∠PCD＝(1/2)∠A＋∠PBC，故 ∠P＝(1/2)∠A。因此 ∠P＋∠BIC＝90°＋∠A＝90°＋35°＝125°。",
+    "solution": "I 為內心，∠BIC＝90°＋(1/2)∠A；外角平分得 ∠PCD＝(1/2)∠A＋∠PBC，故 ∠P＝(1/2)∠A。因此 ∠P＋∠BIC＝90°＋∠A＝90°＋35°＝125°。",
+    "diagramUrl": "assets/questions/q_math_incenter_ext_bisector_sum_646.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_rectangle_fold_crease_length_647",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／長方形對角摺疊與相似三角形求摺線長",
+    "uploadDate": "2026-12-07",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【長方形對角摺疊秒殺法】：將 D 摺疊至 B 時，摺線 PQ 就是對角線 BD 的「中垂線」！先用畢氏定理算出 BD＝10（一半 OD＝5），再用 △POD～△BAD 算出半條摺線 PO＝15/4，乘以 2 即得 PQ＝15/2！",
+    "stem": "如右圖，在長方形 ABCD 中，將頂點 D 摺疊至 B 點，摺線為 PQ，頂點 C 摺疊至 E 點。若 AB＝6，BC＝8，則 PQ＝______。",
+    "answer": "15/2",
+    "explanation": "BD＝√(6²＋8²)＝10。D 摺至 B，故摺線 PQ 垂直平分 BD（交點 O，OD＝5）。△POD～△BAD（AA 相似），得 PO：OD＝AB：AD＝6：8 ⇒ PO＝5×(3/4)＝15/4。由對稱性 PQ＝2×PO＝15/2。",
+    "solution": "BD＝√(6²＋8²)＝10。D 摺至 B，故摺線 PQ 垂直平分 BD（交點 O，OD＝5）。△POD～△BAD（AA 相似），得 PO：OD＝AB：AD＝6：8 ⇒ PO＝5×(3/4)＝15/4。由對稱性 PQ＝2×PO＝15/2。",
+    "diagramUrl": "assets/questions/q_math_rectangle_fold_crease_length_647.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
