@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v5.91] - 2026-12-07
+- **新增收錄數學科平行線同底等高與中點面積考題 (Q645，總題數達到 749 題)**：
+  - **Q645**：AE // BD 且 E 為 CD 中點，利用同底等高得 △ABD＝△BDE＝△BCE，唯 △ABE 與其他三個不一定相等，選 (B)，歸類至 `2026-12-07`「複習」模擬考範圍。
+  - **數學科極簡規範落實**：解析嚴格控制在 82 字（100 字以內），零奇怪符號，附圖裁切存檔至 `assets/questions/q_math_parallel_triangle_area_midpoint_645.png`。
+- **快取與版本更新**：`miley-pwa-cache-v5.60`、SW `v=371`、`STORAGE_KEY` 與腳本參數 `v599`。
+
 ## [v5.90] - 2026-12-06
 - **修復跨週未擊敗題目滾動至下一週後誤顯示「已複習」之狀態判定 Bug**：
   - **問題根因**：`ReviewModule.sessionReviewedIds` 原本僅以 `q.id` 記錄，未區分週次（`mondayDate`），導致前週點「未擊敗」後切換至下一週時，`isQuestionReviewed()` 直接命中快取而誤判為「已複習」；此外全域檢視與 `updateQuestionMastery()` 在「未擊敗」滾動到下一週時亦會把 `isReviewed` 設為 `true`。

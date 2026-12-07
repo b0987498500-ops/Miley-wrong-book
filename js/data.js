@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v598';
+const STORAGE_KEY = 'miley_wrong_questions_v599';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22315,6 +22315,36 @@ const INITIAL_SEED_DATA = [
     "lastReviewDecision": null,
     "reviewedMondays": [],
     "explanation": "正確：資源有限下，追求「最高效率」的分配與運用是選擇課題的最主要目的。 故選 (B)。"
+  },
+  {
+    "id": "q_math_parallel_triangle_area_midpoint_645",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／幾何／平行線同底等高與中點等積變形",
+    "uploadDate": "2026-12-07",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【平行線同底等高找對底邊】：AE // BD 時，同底等高的兩個三角形是以「BD 為底」（△ABD＝△BDE），或以「AE 為底」（△ABE＝△ADE）；切勿誤以為 △ABE 也等於 △BDE！",
+    "stem": "如圖，AE 與 BD 平行，E 為 CD 的中點，則下列哪一個三角形的面積與其它三個三角形的面積不一定相等？\n\n○ (A) △BDE\n○ (B) △ABE\n○ (C) △BCE\n○ (D) △ABD",
+    "answer": "(B) △ABE",
+    "explanation": "AE // BD，以 BD 為底同底等高得 △ABD＝△BDE；E 為 CD 中點，等底同高得 △BCE＝△BDE。故 △ABD＝△BDE＝△BCE，唯 △ABE 與其他三者不一定相等，選 (B)。",
+    "solution": "AE // BD，以 BD 為底同底等高得 △ABD＝△BDE；E 為 CD 中點，等底同高得 △BCE＝△BDE。故 △ABD＝△BDE＝△BCE，唯 △ABE 與其他三者不一定相等，選 (B)。",
+    "diagramUrl": "assets/questions/q_math_parallel_triangle_area_midpoint_645.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
   }
 ];
 
