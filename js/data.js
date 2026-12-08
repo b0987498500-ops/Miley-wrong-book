@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v609';
+const STORAGE_KEY = 'miley_wrong_questions_v610';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22696,6 +22696,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "(甲) 帶電棒接近＋手碰觸接地後移開，為「感應起電」，A 帶與棒異種電；(乙) 帶電棒直接碰觸 B 球，為「接觸起電」，B 帶與棒同種電。故 A、B 都帶電且為異種電，選 (D)。",
     "solution": "(甲) 帶電棒接近＋手碰觸接地後移開，為「感應起電」，A 帶與棒異種電；(乙) 帶電棒直接碰觸 B 球，為「接觸起電」，B 帶與棒同種電。故 A、B 都帶電且為異種電，選 (D)。",
     "diagramUrl": "assets/questions/q_sci_phys_induction_vs_contact_charging_657.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_coulomb_contact_ratio_658",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "計算粗心",
+    "concept": "自然／理化／九上／接觸電荷平分與庫侖靜電力比值",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【先中和再平分】：＋18 與 －36 接觸後先中和剩 －18，再平分為各 －9！最後問「接觸前是接觸後的幾倍」，(18×36)：(9×9)＝8：1，故為 8 倍！",
+    "stem": "相同的兩銅球 A 和 B，A 帶 18 庫侖的正電荷，B 帶 36 庫侖的負電荷，接觸後再分開，若接觸前後兩球距離不變，則接觸前 A、B 間的靜電力是接觸後的幾倍？\n\n○ (A) 2\n○ (B) 4\n○ (C) 8\n○ (D) 16。",
+    "answer": "(C) 8",
+    "explanation": "接觸後再分開，各帶 9 庫侖的負電荷。庫侖定律：F 正比於 (Q₁Q₂)/r²，(18×36)/1² ： (9×9)/1²＝8：1。",
+    "solution": "接觸後再分開，各帶 9 庫侖的負電荷。庫侖定律：F 正比於 (Q₁Q₂)/r²，(18×36)/1² ： (9×9)/1²＝8：1。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
