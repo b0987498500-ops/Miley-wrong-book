@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v608';
+const STORAGE_KEY = 'miley_wrong_questions_v609';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22666,6 +22666,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "避雷針為上端尖銳的銅棒製成，架設作用為當建築物被雲層感應起電時，其感應電荷可藉由銅棒尖端慢慢釋放出去，減少閃電的機率，即使遭到雷擊，亦可順著導線將電流傳入地底。",
     "solution": "避雷針為上端尖銳的銅棒製成，架設作用為當建築物被雲層感應起電時，其感應電荷可藉由銅棒尖端慢慢釋放出去，減少閃電的機率，即使遭到雷擊，亦可順著導線將電流傳入地底。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_induction_vs_contact_charging_657",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／感應起電（異種電）與接觸起電（同種電）",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【感應起電＝異種電；接觸起電＝同種電】：(甲) 圖有手指碰觸（接地）屬於感應起電，A 帶與棒「異種電」；(乙) 圖直接碰觸後彈開屬於接觸起電，B 帶與棒「同種電」！",
+    "stem": "如圖 (甲)、(乙) 中的帶電棒都帶同種電荷，A、B 兩金屬球原先都不帶電，最後這兩個金屬球的帶電情形會如何？\n\n○ (A) 只有 A 帶電\n○ (B) 只有 B 帶電\n○ (C) A、B 帶同種電荷\n○ (D) A、B 都帶電，但帶異種電。",
+    "answer": "(D) A、B 都帶電，但帶異種電",
+    "explanation": "(甲) 帶電棒接近＋手碰觸接地後移開，為「感應起電」，A 帶與棒異種電；(乙) 帶電棒直接碰觸 B 球，為「接觸起電」，B 帶與棒同種電。故 A、B 都帶電且為異種電，選 (D)。",
+    "solution": "(甲) 帶電棒接近＋手碰觸接地後移開，為「感應起電」，A 帶與棒異種電；(乙) 帶電棒直接碰觸 B 球，為「接觸起電」，B 帶與棒同種電。故 A、B 都帶電且為異種電，選 (D)。",
+    "diagramUrl": "assets/questions/q_sci_phys_induction_vs_contact_charging_657.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
