@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v5.94] - 2026-12-08
+- **新增收錄數學科正三角形 SAS 全等與面積證明題 (Q650，總題數達到 754 題)**：
+  - **Q650**：正 △ABC 中 BD＝CE，證 △ABD ≅ △BCE（SAS）後同減 △BPD 面積得 △ABP 面積＝四邊形 PDCE 面積，歸類至 `2026-12-07`「九上」進度。
+  - **原圖解析優先與數學極簡規範**：忠實照錄原截圖證明並精簡至 96 字（100 字以內），零奇怪符號，附圖裁切存檔至 `assets/questions/q_math_equilateral_area_congruence_proof_650.png`。
+- **快取與版本更新**：`miley-pwa-cache-v5.63`、SW `v=374`、`STORAGE_KEY` 與腳本參數 `v602`。
+
 ## [v5.93] - 2026-12-08
 - **新增收錄數學科幾何證明題 2 題 (Q648～Q649，總題數達到 753 題)**：
   - **Q648**：正 △ABC 內部一點 P 延伸正 △QBP、正 △PRC，證 △QBA ≅ △PBC 與 △PBC ≅ △RAC（SAS）得四邊形 AQPR 為平行四邊形，故 AQ // RP，歸類至 `2026-12-07`「九上」進度。

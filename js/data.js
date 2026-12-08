@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v601';
+const STORAGE_KEY = 'miley_wrong_questions_v602';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22456,6 +22456,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "1. △OAP 與 △OBP 中，∠AOP＝∠BOP、OA＝OB、OP＝OP（公用邊），故 △OAP ≅ △OBP（SAS），得 ∠OAP＝∠OBP。\n2. △OAQ 與 △OBR 中，OA＝OB、∠AOQ＝∠BOR（公用角）、∠OAQ＝∠OBR，故 △OAQ ≅ △OBR（ASA），得 AQ＝BR。",
     "solution": "1. △OAP 與 △OBP 中，∠AOP＝∠BOP、OA＝OB、OP＝OP（公用邊），故 △OAP ≅ △OBP（SAS），得 ∠OAP＝∠OBP。\n2. △OAQ 與 △OBR 中，OA＝OB、∠AOQ＝∠BOR（公用角）、∠OAQ＝∠OBR，故 △OAQ ≅ △OBR（ASA），得 AQ＝BR。",
     "diagramUrl": "assets/questions/q_math_angle_bisector_congruence_proof_649.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_equilateral_area_congruence_proof_650",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／幾何證明：正三角形 SAS 全等與面積等積變換",
+    "uploadDate": "2026-12-08",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【全等扣重疊面積】：把「△ABP＋△BPD＝△ABD」與「四邊形 PDCE＋△BPD＝△BCE」拆開來看，只要證出 △ABD ≅ △BCE（SAS），兩邊同減重疊的 △BPD 面積就秒證！",
+    "stem": "如右圖，在正 △ABC 中，D、E 兩點分別在 BC、AC 上，AD 和 BE 相交於 P 點，BD＝CE，求證 △ABP 的面積＝四邊形 PDCE 的面積。",
+    "answer": "先證 △ABD ≅ △BCE（SAS）得面積相等，再同減重疊的 △BPD 面積，即得 △ABP 面積＝四邊形 PDCE 面積",
+    "explanation": "1. △ABD 與 △BCE 中，AB＝BC、∠ABD＝∠BCE＝60°、BD＝CE，故 △ABD ≅ △BCE（SAS），得 △ABD 面積＝△BCE 面積。\n2. 兩邊同減 △BPD 面積，即得 △ABP 面積＝四邊形 PDCE 面積。",
+    "solution": "1. △ABD 與 △BCE 中，AB＝BC、∠ABD＝∠BCE＝60°、BD＝CE，故 △ABD ≅ △BCE（SAS），得 △ABD 面積＝△BCE 面積。\n2. 兩邊同減 △BPD 面積，即得 △ABP 面積＝四邊形 PDCE 面積。",
+    "diagramUrl": "assets/questions/q_math_equilateral_area_congruence_proof_650.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
