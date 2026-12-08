@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v5.95] - 2026-12-08
+- **新增收錄數學科四邊形對角線 AA 相似證明題 (Q651，總題數達到 755 題)**：
+  - **Q651**：四邊形 ABCD 中 ∠BCA＝∠DCA 且 BA＝BE，利用等腰底角與對頂角證得 ∠BAE＝∠CED，故 △ABC～△EDC（AA 相似），歸類至 `2026-12-07`「九上」進度。
+  - **原圖解析優先與數學極簡規範**：忠實照錄原截圖證明並精簡至 95 字（100 字以內），零奇怪符號，附圖裁切存檔至 `assets/questions/q_math_quadrilateral_aa_similarity_proof_651.png`。
+- **快取與版本更新**：`miley-pwa-cache-v5.64`、SW `v=375`、`STORAGE_KEY` 與腳本參數 `v603`。
+
 ## [v5.94] - 2026-12-08
 - **新增收錄數學科正三角形 SAS 全等與面積證明題 (Q650，總題數達到 754 題)**：
   - **Q650**：正 △ABC 中 BD＝CE，證 △ABD ≅ △BCE（SAS）後同減 △BPD 面積得 △ABP 面積＝四邊形 PDCE 面積，歸類至 `2026-12-07`「九上」進度。

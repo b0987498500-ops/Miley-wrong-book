@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v602';
+const STORAGE_KEY = 'miley_wrong_questions_v603';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22486,6 +22486,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "1. △ABD 與 △BCE 中，AB＝BC、∠ABD＝∠BCE＝60°、BD＝CE，故 △ABD ≅ △BCE（SAS），得 △ABD 面積＝△BCE 面積。\n2. 兩邊同減 △BPD 面積，即得 △ABP 面積＝四邊形 PDCE 面積。",
     "solution": "1. △ABD 與 △BCE 中，AB＝BC、∠ABD＝∠BCE＝60°、BD＝CE，故 △ABD ≅ △BCE（SAS），得 △ABD 面積＝△BCE 面積。\n2. 兩邊同減 △BPD 面積，即得 △ABP 面積＝四邊形 PDCE 面積。",
     "diagramUrl": "assets/questions/q_math_equilateral_area_congruence_proof_650.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_quadrilateral_aa_similarity_proof_651",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／幾何證明：等腰底角＋對頂角證 AA 相似",
+    "uploadDate": "2026-12-08",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【等腰底角＋對頂角轉接】：題目給 BA＝BE 就是要你推出 ∠BAE＝∠BEA，再透過對頂角 ∠BEA＝∠CED 把角傳進 △EDC 裡，就能湊齊兩組對應角相等（AA 相似）！",
+    "stem": "如右圖，在四邊形 ABCD 中，對角線 AC 和 BD 相交於 E 點，∠BCA＝∠DCA，BA＝BE，求證 △ABC～△EDC。",
+    "answer": "先由 BA＝BE 得 ∠BAE＝∠BEA，再由對頂角 ∠BEA＝∠CED 得 ∠BAE＝∠CED，搭配 ∠BCA＝∠DCA，故 △ABC～△EDC（AA 相似）",
+    "explanation": "∵ BA＝BE，∴ ∠BAE＝∠BEA；又 ∠BEA＝∠CED（對頂角），故 ∠BAE＝∠CED。在 △ABC 與 △EDC 中，∠BCA＝∠DCA 且 ∠BAE＝∠CED，∴ △ABC～△EDC（AA 相似）。",
+    "solution": "∵ BA＝BE，∴ ∠BAE＝∠BEA；又 ∠BEA＝∠CED（對頂角），故 ∠BAE＝∠CED。在 △ABC 與 △EDC 中，∠BCA＝∠DCA 且 ∠BAE＝∠CED，∴ △ABC～△EDC（AA 相似）。",
+    "diagramUrl": "assets/questions/q_math_quadrilateral_aa_similarity_proof_651.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
