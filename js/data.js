@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v603';
+const STORAGE_KEY = 'miley_wrong_questions_v604';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22516,6 +22516,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "∵ BA＝BE，∴ ∠BAE＝∠BEA；又 ∠BEA＝∠CED（對頂角），故 ∠BAE＝∠CED。在 △ABC 與 △EDC 中，∠BCA＝∠DCA 且 ∠BAE＝∠CED，∴ △ABC～△EDC（AA 相似）。",
     "solution": "∵ BA＝BE，∴ ∠BAE＝∠BEA；又 ∠BEA＝∠CED（對頂角），故 ∠BAE＝∠CED。在 △ABC 與 △EDC 中，∠BCA＝∠DCA 且 ∠BAE＝∠CED，∴ △ABC～△EDC（AA 相似）。",
     "diagramUrl": "assets/questions/q_math_quadrilateral_aa_similarity_proof_651.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_elementary_charge_652",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "審題不清",
+    "concept": "自然／理化／九上／基本電荷與電量量子化",
+    "uploadDate": "2026-12-08",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【負次方比大小陷阱】：10⁻²⁰ 比 10⁻¹⁹ 還要小（相當於 0.1 個基本電荷），不可能是 1.6×10⁻¹⁹ 的整數倍，別被前面數字 1.6 騙了！",
+    "stem": "已知每個基本電荷的電量為 1.6×10⁻¹⁹ 庫侖，下列何者的帶電量不可能存在於自然界中？\n\n○ (A) －3.2×10⁻¹² 庫侖\n○ (B) ＋4.8×10⁻¹⁸ 庫侖\n○ (C) －1.6×10⁻²⁰ 庫侖\n○ (D) ＋9.6×10⁻¹² 庫侖。",
+    "answer": "(C) －1.6×10⁻²⁰ 庫侖",
+    "explanation": "(C) 不是 1.6×10⁻¹⁹ 的整數倍。",
+    "solution": "(C) 不是 1.6×10⁻¹⁹ 的整數倍。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
