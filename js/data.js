@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v607';
+const STORAGE_KEY = 'miley_wrong_questions_v608';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22635,6 +22635,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 先吸引後排斥",
     "explanation": "(A) 接觸前，兩者之間會互相吸引。接觸後，兩者帶同種的電而互相排斥。",
     "solution": "(A) 接觸前，兩者之間會互相吸引。接觸後，兩者帶同種的電而互相排斥。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_lightning_rod_principle_656",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／雷電與避雷針尖端放電原理",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【避雷針不是「避開」雷擊，而是「釋放／引導」電流】：避雷針靠尖端慢慢釋放感應電荷（降低閃電機率），真遭雷擊時則把電流安全導入地底，不是把閃電避開！",
+    "stem": "下列有關雷電的產生與原理及避雷針的敘述，何者錯誤？\n\n○ (A) 雷電產生前的雲層有帶電是因為摩擦起電\n○ (B) 雷聲跟閃電幾乎是同時產生的，但因光速較快故會先看到閃電\n○ (C) 避雷針是富蘭克林發明的，架設目的主要為避開雷擊\n○ (D) 避雷針即便遭到雷擊，亦可將電流導出，有效保護建築物內的生命財產。",
+    "answer": "(C) 避雷針是富蘭克林發明的，架設目的主要為避開雷擊",
+    "explanation": "避雷針為上端尖銳的銅棒製成，架設作用為當建築物被雲層感應起電時，其感應電荷可藉由銅棒尖端慢慢釋放出去，減少閃電的機率，即使遭到雷擊，亦可順著導線將電流傳入地底。",
+    "solution": "避雷針為上端尖銳的銅棒製成，架設作用為當建築物被雲層感應起電時，其感應電荷可藉由銅棒尖端慢慢釋放出去，減少閃電的機率，即使遭到雷擊，亦可順著導線將電流傳入地底。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
