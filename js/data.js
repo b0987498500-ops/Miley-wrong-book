@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v600';
+const STORAGE_KEY = 'miley_wrong_questions_v601';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22396,6 +22396,66 @@ const INITIAL_SEED_DATA = [
     "explanation": "BD＝√(6²＋8²)＝10。D 摺至 B，故摺線 PQ 垂直平分 BD（交點 O，OD＝5）。△POD～△BAD（AA 相似），得 PO：OD＝AB：AD＝6：8 ⇒ PO＝5×(3/4)＝15/4。由對稱性 PQ＝2×PO＝15/2。",
     "solution": "BD＝√(6²＋8²)＝10。D 摺至 B，故摺線 PQ 垂直平分 BD（交點 O，OD＝5）。△POD～△BAD（AA 相似），得 PO：OD＝AB：AD＝6：8 ⇒ PO＝5×(3/4)＝15/4。由對稱性 PQ＝2×PO＝15/2。",
     "diagramUrl": "assets/questions/q_math_rectangle_fold_crease_length_647.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_equilateral_proof_parallel_648",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／幾何證明：SAS 全等與平行四邊形判別",
+    "uploadDate": "2026-12-08",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【共頂點正三角形必找 SAS 全等】：利用 ∠QBP－∠ABP＝∠ABC－∠ABP 證出 ∠QBA＝∠PBC，搭配兩正三角形對應邊相等，就能同時得出 AQ＝PR 與 AR＝QP，進而證明四邊形 AQPR 為平行四邊形！",
+    "stem": "如右圖，P 為正 △ABC 內部一點，分別以 PB、PC 為邊作正 △QBP、正 △PRC，求證 AQ // RP。",
+    "answer": "證明四邊形 AQPR 為平行四邊形（兩組對邊分別相等），故 AQ // RP",
+    "explanation": "1. △QBA 與 △PBC 中，BQ＝BP、AB＝BC、∠QBA＝60°－∠ABP＝∠PBC，故 △QBA ≅ △PBC（SAS），得 AQ＝PC＝PR。\n2. 同理 △PBC ≅ △RAC（SAS），得 PB＝RA＝PQ。\n3. 四邊形 AQPR 兩組對邊分別相等，為平行四邊形，故 AQ // RP。",
+    "solution": "1. △QBA 與 △PBC 中，BQ＝BP、AB＝BC、∠QBA＝60°－∠ABP＝∠PBC，故 △QBA ≅ △PBC（SAS），得 AQ＝PC＝PR。\n2. 同理 △PBC ≅ △RAC（SAS），得 PB＝RA＝PQ。\n3. 四邊形 AQPR 兩組對邊分別相等，為平行四邊形，故 AQ // RP。",
+    "diagramUrl": "assets/questions/q_math_equilateral_proof_parallel_648.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_angle_bisector_congruence_proof_649",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／幾何證明：角平分線與兩階段全等（SAS＋ASA）",
+    "uploadDate": "2026-12-08",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【兩階段全等接力】：題目條件無法一步證出 △OAQ ≅ △OBR，必須先用角平分線證 △OAP ≅ △OBP（SAS）取得 ∠OAP＝∠OBP，再接力用 ASA 證 △OAQ ≅ △OBR！",
+    "stem": "如右圖，射線 OP 為 ∠XOY 的角平分線，A、B 兩點分別在射線 OX、OY 上，且 OA＝OB，P 為射線 OP 上一點，AP、BP 分別交射線 OY、OX 於 Q、R 兩點，求證 AQ＝BR。",
+    "answer": "先證 △OAP ≅ △OBP（SAS）得 ∠OAP＝∠OBP，再證 △OAQ ≅ △OBR（ASA），故 AQ＝BR",
+    "explanation": "1. △OAP 與 △OBP 中，∠AOP＝∠BOP、OA＝OB、OP＝OP（公用邊），故 △OAP ≅ △OBP（SAS），得 ∠OAP＝∠OBP。\n2. △OAQ 與 △OBR 中，OA＝OB、∠AOQ＝∠BOR（公用角）、∠OAQ＝∠OBR，故 △OAQ ≅ △OBR（ASA），得 AQ＝BR。",
+    "solution": "1. △OAP 與 △OBP 中，∠AOP＝∠BOP、OA＝OB、OP＝OP（公用邊），故 △OAP ≅ △OBP（SAS），得 ∠OAP＝∠OBP。\n2. △OAQ 與 △OBR 中，OA＝OB、∠AOQ＝∠BOR（公用角）、∠OAQ＝∠OBR，故 △OAQ ≅ △OBR（ASA），得 AQ＝BR。",
+    "diagramUrl": "assets/questions/q_math_angle_bisector_congruence_proof_649.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
