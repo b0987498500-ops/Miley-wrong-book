@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v606';
+const STORAGE_KEY = 'miley_wrong_questions_v607';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22605,6 +22605,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 乙比較容易吸引小紙片，因為塑膠棒導電性不佳，摩擦所帶的電荷比較不易被中和",
     "explanation": "乙比較容易吸引小紙片，因為塑膠棒導電性不佳，摩擦所帶的電荷比較不易傳到人體及其他導體內。",
     "solution": "乙比較容易吸引小紙片，因為塑膠棒導電性不佳，摩擦所帶的電荷比較不易傳到人體及其他導體內。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_electrostatic_attract_repel_655",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／靜電感應與接觸起電（先吸引後排斥）",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【接近＝靜電感應（吸引）；碰觸＝接觸起電（排斥）】：帶電體接近電中性金屬球時，因靜電感應而互相吸引；一旦碰觸，電荷轉移使兩者帶同性電，立刻互相排斥彈開！",
+    "stem": "用絲絹摩擦過的玻璃棒，水平接近乃至碰觸一個鉛直懸掛的極輕且呈電中性的小金屬球時，則兩者之間會如何？\n\n○ (A) 先吸引後排斥\n○ (B) 先排斥後吸引\n○ (C) 吸引後保持接觸\n○ (D) 沒有反應。",
+    "answer": "(A) 先吸引後排斥",
+    "explanation": "(A) 接觸前，兩者之間會互相吸引。接觸後，兩者帶同種的電而互相排斥。",
+    "solution": "(A) 接觸前，兩者之間會互相吸引。接觸後，兩者帶同種的電而互相排斥。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
