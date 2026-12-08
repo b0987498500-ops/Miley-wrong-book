@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v611';
+const STORAGE_KEY = 'miley_wrong_questions_v612';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22755,6 +22755,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 一基本電荷的電量大小相當於 1.6×10⁻¹⁹ 庫侖",
     "explanation": "(A)(B) 一個電子或質子所帶的電量為 1.6×10⁻¹⁹ 庫侖，即一基本電荷；(C) 一庫侖的電量含有 6.25×10¹⁸ 基本電荷。",
     "solution": "(A)(B) 一個電子或質子所帶的電量為 1.6×10⁻¹⁹ 庫侖，即一基本電荷；(C) 一庫侖的電量含有 6.25×10¹⁸ 基本電荷。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_three_spheres_coulomb_superposition_660",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "計算粗心",
+    "concept": "自然／理化／九上／三電荷接觸平分與庫侖靜電力疊加",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【乙同時受甲、丙兩球同向排斥力要相加】：丙接觸甲後帶＋Q，移至正中央（距乙 d）時，甲與丙都在乙的同一側，對乙皆為排斥力，故兩力同向相加（0.5F＋2F＝2.5F）！",
+    "stem": "形狀、大小、質料均相同的甲、乙、丙三金屬球，甲、乙各帶 2Q 的正電荷，相距 2d 公分，則甲、乙的相互排斥力為 F，現將不帶電的丙與甲接觸後，移至甲、乙間的正中央，則乙所受的靜電力為何？\n\n○ (A) 2F 排斥力\n○ (B) 2F 吸引力\n○ (C) 2.5F 排斥力\n○ (D) 2.5F 吸引力。",
+    "answer": "(C) 2.5F 排斥力",
+    "explanation": "甲、乙排斥力 F＝(k·2Q·2Q)/(2d)²＝kQ²/d²；甲、丙接觸後，各帶 Q 的正電荷，乙所受靜電力＝(k·Q·2Q)/(2d)²＋(k·Q·2Q)/d²＝(5/2)·(kQ²/d²)＝(5/2)F（即 2.5F 排斥力）。",
+    "solution": "甲、乙排斥力 F＝(k·2Q·2Q)/(2d)²＝kQ²/d²；甲、丙接觸後，各帶 Q 的正電荷，乙所受靜電力＝(k·Q·2Q)/(2d)²＋(k·Q·2Q)/d²＝(5/2)·(kQ²/d²)＝(5/2)F（即 2.5F 排斥力）。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
