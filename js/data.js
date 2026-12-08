@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v604';
+const STORAGE_KEY = 'miley_wrong_questions_v605';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22546,6 +22546,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "(C) 不是 1.6×10⁻¹⁹ 的整數倍。",
     "solution": "(C) 不是 1.6×10⁻¹⁹ 的整數倍。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_coulomb_action_reaction_653",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／庫侖靜電力與作用力反作用力",
+    "uploadDate": "2026-12-08",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【庫侖力一定是作用力與反作用力】：不管兩電荷電量是否相等（例如＋2q 與＋q），彼此所受靜電力大小永遠相等（皆為 2F）、方向相反（同性相斥、異性相吸），絕不會出現一邊 2F、一邊 F 的情況！",
+    "stem": "兩電量均為＋q 的固定點電荷相距 r，其間庫侖靜電力大小為 F。當距離 r 不變時，下列各圖（請見附圖由上至下對應 (A)(B)(C)(D)）中每一點電荷所受靜電力之力圖何者正確？\n\n○ (A) 如附圖 (A)（＋2q 向左 2F、＋q 向右 F）\n○ (B) 如附圖 (B)（＋2q 向右 2F、－q 向左 F）\n○ (C) 如附圖 (C)（＋2q 向左 2F、＋q 向右 2F）\n○ (D) 如附圖 (D)（＋2q 向右 F、－q 向左 2F）",
+    "answer": "(C) 如附圖 (C)（＋2q 向左 2F、＋q 向右 2F）",
+    "explanation": "(C) 靜電力互為作用力及反作用力，兩力大小相等、方向相反、作用在一直線上。",
+    "solution": "(C) 靜電力互為作用力及反作用力，兩力大小相等、方向相反、作用在一直線上。",
+    "diagramUrl": "assets/questions/q_sci_phys_coulomb_action_reaction_653.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
