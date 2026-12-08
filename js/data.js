@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v610';
+const STORAGE_KEY = 'miley_wrong_questions_v611';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22725,6 +22725,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 8",
     "explanation": "接觸後再分開，各帶 9 庫侖的負電荷。庫侖定律：F 正比於 (Q₁Q₂)/r²，(18×36)/1² ： (9×9)/1²＝8：1。",
     "solution": "接觸後再分開，各帶 9 庫侖的負電荷。庫侖定律：F 正比於 (Q₁Q₂)/r²，(18×36)/1² ： (9×9)/1²＝8：1。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_charge_unit_coulomb_elementary_659",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "審題不清",
+    "concept": "自然／理化／九上／電量單位換算（基本電荷與庫侖）",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【看清楚單位是「庫侖」還是「基本電荷」】：1 個電子（或質子）＝1 個基本電荷＝1.6×10⁻¹⁹ 庫侖；反過來 1 庫侖＝6.25×10¹⁸ 個基本電荷，千萬別把單位寫反！",
+    "stem": "下列有關電量的敘述，何者正確？\n\n○ (A) 一個電子所帶的電量為 1.6×10⁻¹⁹ 基本電荷\n○ (B) 一個質子所帶的電量為 1.6×10⁻¹⁹ 基本電荷\n○ (C) 一庫侖的電量含有 1.6×10⁻¹⁹ 基本電荷\n○ (D) 一基本電荷的電量大小相當於 1.6×10⁻¹⁹ 庫侖。",
+    "answer": "(D) 一基本電荷的電量大小相當於 1.6×10⁻¹⁹ 庫侖",
+    "explanation": "(A)(B) 一個電子或質子所帶的電量為 1.6×10⁻¹⁹ 庫侖，即一基本電荷；(C) 一庫侖的電量含有 6.25×10¹⁸ 基本電荷。",
+    "solution": "(A)(B) 一個電子或質子所帶的電量為 1.6×10⁻¹⁹ 庫侖，即一基本電荷；(C) 一庫侖的電量含有 6.25×10¹⁸ 基本電荷。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
