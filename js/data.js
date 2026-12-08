@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v605';
+const STORAGE_KEY = 'miley_wrong_questions_v606';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22576,6 +22576,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "(C) 靜電力互為作用力及反作用力，兩力大小相等、方向相反、作用在一直線上。",
     "solution": "(C) 靜電力互為作用力及反作用力，兩力大小相等、方向相反、作用在一直線上。",
     "diagramUrl": "assets/questions/q_sci_phys_coulomb_action_reaction_653.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_triboelectric_insulator_conductor_654",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／摩擦起電：導體與絕緣體的電荷保留",
+    "uploadDate": "2026-12-08",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【摩擦起電要選絕緣體】：銅棒是導體，手握著摩擦時產生的電荷會立刻經人體導走（中和）；塑膠棒是絕緣體，電荷才能留在棒上吸引小紙片！",
+    "stem": "甲、乙兩人進行摩擦起電的實驗，甲拿銅棒，乙拿塑膠棒，分別以相同的毛布在銅棒和塑膠棒摩擦，若銅棒和塑膠棒的大小與形狀都相同，則下列敘述何者正確？\n\n○ (A) 甲比較容易吸引小紙片，因為銅棒的導電性較好，比較容易從毛布獲得電荷\n○ (B) 甲比較容易吸引小紙片，因為銅棒的導熱性較好，容易從毛布吸收熱量\n○ (C) 乙比較容易吸引小紙片，因為塑膠棒的導熱性不好，可以把熱量集中在摩擦處\n○ (D) 乙比較容易吸引小紙片，因為塑膠棒導電性不佳，摩擦所帶的電荷比較不易被中和。",
+    "answer": "(D) 乙比較容易吸引小紙片，因為塑膠棒導電性不佳，摩擦所帶的電荷比較不易被中和",
+    "explanation": "乙比較容易吸引小紙片，因為塑膠棒導電性不佳，摩擦所帶的電荷比較不易傳到人體及其他導體內。",
+    "solution": "乙比較容易吸引小紙片，因為塑膠棒導電性不佳，摩擦所帶的電荷比較不易傳到人體及其他導體內。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
