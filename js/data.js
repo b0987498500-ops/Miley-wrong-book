@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v617';
+const STORAGE_KEY = 'miley_wrong_questions_v618';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22937,6 +22937,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "原長 10 cm，圖(一)伸長 5 cm 需 600 gw（每 1 cm 需 120 gw）。圖(二)伸長 4 cm，故彈簧向右拉 4×120＝480 gw。靜止平衡：向左 600 gw＝向右 480 gw＋摩擦力，得摩擦力 120 gw、方向向右，選 (D)。",
     "solution": "原長 10 cm，圖(一)伸長 5 cm 需 600 gw（每 1 cm 需 120 gw）。圖(二)伸長 4 cm，故彈簧向右拉 4×120＝480 gw。靜止平衡：向左 600 gw＝向右 480 gw＋摩擦力，得摩擦力 120 gw、方向向右，選 (D)。",
     "diagramUrl": "assets/questions/q_sci_phys_spring_friction_equilibrium_cap106_665.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_container_filled_water_sink_cap107_666",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／浮力與平均密度：容器倒滿水後沉底（107年會考）",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【空心物體倒滿水＝只剩「材質(2.5)＋水(1.0)」，平均密度必＞1】：原來能浮是靠裡面裝空氣；一旦倒滿水，空氣沒了，系統平均密度介於 1.0 與 2.5 之間（必大於水），一定沉到杯底！",
+    "stem": "有一個以密度為 2.5 g/cm³ 的材質製成之容器甲，將其置入另一盛水容器中，容器甲會浮在水面上，如附圖最上方所示。若用手扶住容器甲，並在容器甲內倒滿水，釋放之，待靜止平衡後，容器甲的浮沉情形最可能為下列何者？（請見附圖由上至下對應 (A)(B)(C)(D)）【107 年會考】\n\n○ (A) 如附圖 (A)（容器甲浮出水面，內部滿水）\n○ (B) 如附圖 (B)（容器甲上緣與水面齊平）\n○ (C) 如附圖 (C)（容器甲懸浮於水中）\n○ (D) 如附圖 (D)（容器甲沉至杯底）",
+    "answer": "(D) 如附圖 (D)（容器甲沉至杯底）",
+    "explanation": "空容器能浮起是因內部有空氣。倒滿水後，空氣被水取代，整體僅剩密度 2.5 g/cm³ 的容器與密度 1.0 g/cm³ 的水，平均密度大於 1，故容器甲會沉入杯底，選 (D)。",
+    "solution": "空容器能浮起是因內部有空氣。倒滿水後，空氣被水取代，整體僅剩密度 2.5 g/cm³ 的容器與密度 1.0 g/cm³ 的水，平均密度大於 1，故容器甲會沉入杯底，選 (D)。",
+    "diagramUrl": "assets/questions/q_sci_phys_container_filled_water_sink_cap107_666.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
