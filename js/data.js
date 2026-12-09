@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v619';
+const STORAGE_KEY = 'miley_wrong_questions_v620';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22997,6 +22997,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "加油前後木塊皆為浮體，所受浮力＝木塊重量（不變）。油浮在水上且木塊浮於油面，液體密度由水(1.0)變為油(0.8)而變小，依 B＝V沒×D液，沒入體積變大，選 (B)。",
     "solution": "加油前後木塊皆為浮體，所受浮力＝木塊重量（不變）。油浮在水上且木塊浮於油面，液體密度由水(1.0)變為油(0.8)而變小，依 B＝V沒×D液，沒入體積變大，選 (B)。",
     "diagramUrl": "assets/questions/q_sci_phys_wood_oil_water_buoyancy_cap106_667.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_spring_scale_buoyancy_density_cap104_668",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "自然/理化",
+    "errorReason": "計算粗心",
+    "concept": "自然／理化／彈簧秤水下減輕重、浮力與密度比值（104年會考）",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【減輕的重量＝浮力＝物體體積×水密度(1)】：浸入純水後減輕的重量就是物體體積（cm³）！甲減輕 100 gw → V甲＝100；乙減輕 200 gw → V乙＝200，再用 D＝M/V 算密度比即可！",
+    "stem": "一個實驗裝置如圖所示，在兩個彈簧秤下方分別吊掛重物甲、乙，再將重物浸入純水中，待重物靜止後，兩個彈簧秤的讀數皆為 100 gw。已知甲、乙的質量分別為 200 g、300 g，若甲、乙的密度分別為 D甲、D乙，則 D甲：D乙 最接近下列何者？（兩彈簧秤均可測量至 500 gw）【104 年會考】\n\n○ (A) 1：1\n○ (B) 1：2\n○ (C) 2：3\n○ (D) 4：3",
+    "answer": "(D) 4：3",
+    "explanation": "200－100＝V甲×1 ⇒ V甲＝100 cm³，300－100＝V乙×1 ⇒ V乙＝200 cm³，∴ D甲：D乙＝(200/100)：(300/200)＝2：1.5＝4：3。故選 (D)。",
+    "solution": "200－100＝V甲×1 ⇒ V甲＝100 cm³，300－100＝V乙×1 ⇒ V乙＝200 cm³，∴ D甲：D乙＝(200/100)：(300/200)＝2：1.5＝4：3。故選 (D)。",
+    "diagramUrl": "assets/questions/q_sci_phys_spring_scale_buoyancy_density_cap104_668.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
