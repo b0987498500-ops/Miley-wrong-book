@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v616';
+const STORAGE_KEY = 'miley_wrong_questions_v617';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22907,6 +22907,36 @@ const INITIAL_SEED_DATA = [
     "solution": "設乙球的密度為 D、體積為 V，則甲球的體積為 V/4，又懸浮物的重量＝懸浮物所受的浮力，故兩球的重量＝兩球所受的浮力，可列式：3×(V/4)＋D×V＝1×(V/4)＋1×V，D＝0.5（g/cm³）。故選 (A)。",
     "diagramUrl": "assets/questions/q_sci_phys_buoyancy_two_balls_cap103_664.png",
     "videoUrl": "https://www.youtube.com/watch?v=erKlw9GsDRI",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_spring_friction_equilibrium_cap106_665",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／虎克定律與水平桌面摩擦力平衡（106年會考）",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【先算伸長量，再用合力＝0 找摩擦力方向】：彈簧全長 14 cm 要先扣掉原長 10 cm 得伸長量 4 cm（拉力 480 gw 向右），還差 120 gw 才能抵銷向左的 600 gw，所以摩擦力 120 gw 向右！",
+    "stem": "如圖 (一) 所示，在一原長為 10 cm 的彈簧下，吊掛一個重量為 600 gw 的金屬塊，靜止平衡時彈簧的全長為 15 cm。如圖 (二) 所示，改將此彈簧與金屬塊置於水平桌面上，彈簧一端連接牆壁，另一端連接金屬塊，對金屬塊施予一個大小為 600 gw，水平向左的拉力，靜止平衡時彈簧全長為 14 cm。已知彈簧在實驗後皆能恢復原長，若忽略彈簧質量的影響，則此金屬塊所受桌面摩擦力的大小及方向，應為下列何者？【106 年會考】\n\n○ (A) 40 gw，方向向左\n○ (B) 40 gw，方向向右\n○ (C) 120 gw，方向向左\n○ (D) 120 gw，方向向右",
+    "answer": "(D) 120 gw，方向向右",
+    "explanation": "原長 10 cm，圖(一)伸長 5 cm 需 600 gw（每 1 cm 需 120 gw）。圖(二)伸長 4 cm，故彈簧向右拉 4×120＝480 gw。靜止平衡：向左 600 gw＝向右 480 gw＋摩擦力，得摩擦力 120 gw、方向向右，選 (D)。",
+    "solution": "原長 10 cm，圖(一)伸長 5 cm 需 600 gw（每 1 cm 需 120 gw）。圖(二)伸長 4 cm，故彈簧向右拉 4×120＝480 gw。靜止平衡：向左 600 gw＝向右 480 gw＋摩擦力，得摩擦力 120 gw、方向向右，選 (D)。",
+    "diagramUrl": "assets/questions/q_sci_phys_spring_friction_equilibrium_cap106_665.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
