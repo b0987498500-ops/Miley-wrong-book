@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v615';
+const STORAGE_KEY = 'miley_wrong_questions_v616';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22876,6 +22876,37 @@ const INITIAL_SEED_DATA = [
     "explanation": "被水淹後仍靜止平衡，向上的「浮力」與「摩擦力」共同支撐向下的「重力」，故應為「浮力＋手腳與管壁間摩擦力＝重力」，而非浮力減去摩擦力。另平均密度 1.2＞1，放手會下沉，選 (D)。",
     "solution": "被水淹後仍靜止平衡，向上的「浮力」與「摩擦力」共同支撐向下的「重力」，故應為「浮力＋手腳與管壁間摩擦力＝重力」，而非浮力減去摩擦力。另平均密度 1.2＞1，放手會下沉，選 (D)。",
     "diagramUrl": "assets/questions/q_sci_phys_ninja_friction_buoyancy_663.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_buoyancy_two_balls_cap103_664",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／懸浮兩球平均密度與浮力平衡（103年會考）",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【兩球綁在一起懸浮＝平均密度等於水密度 1】：把甲、乙視為一個系統，總體積 5 份，故總質量＝5×1＝5；甲佔 1 份×3＝3，乙就佔 5－3＝2，密度＝2÷4＝0.5 g/cm³！影音詳解：https://www.youtube.com/watch?v=erKlw9GsDRI",
+    "stem": "如圖所示，將甲、乙兩球以細線連接後放入水中，待平衡後，發現兩球未浮出水面也未觸及杯底。已知甲球的密度為 3 g/cm³，乙球的體積為甲球的 4 倍，若細繩的質量與體積忽略不計，則乙球的密度應為多少？【103 年會考】\n\n○ (A) 0.5 g/cm³\n○ (B) 0.6 g/cm³\n○ (C) 0.8 g/cm³\n○ (D) 1.0 g/cm³",
+    "answer": "(A) 0.5 g/cm³",
+    "explanation": "設乙球的密度為 D、體積為 V，則甲球的體積為 V/4，又懸浮物的重量＝懸浮物所受的浮力，故兩球的重量＝兩球所受的浮力，可列式：3×(V/4)＋D×V＝1×(V/4)＋1×V，D＝0.5（g/cm³）。故選 (A)。",
+    "solution": "設乙球的密度為 D、體積為 V，則甲球的體積為 V/4，又懸浮物的重量＝懸浮物所受的浮力，故兩球的重量＝兩球所受的浮力，可列式：3×(V/4)＋D×V＝1×(V/4)＋1×V，D＝0.5（g/cm³）。故選 (A)。",
+    "diagramUrl": "assets/questions/q_sci_phys_buoyancy_two_balls_cap103_664.png",
+    "videoUrl": "https://www.youtube.com/watch?v=erKlw9GsDRI",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
