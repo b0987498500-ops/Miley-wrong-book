@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v612';
+const STORAGE_KEY = 'miley_wrong_questions_v613';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22786,6 +22786,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "甲、乙排斥力 F＝(k·2Q·2Q)/(2d)²＝kQ²/d²；甲、丙接觸後，各帶 Q 的正電荷，乙所受靜電力＝(k·Q·2Q)/(2d)²＋(k·Q·2Q)/d²＝(5/2)·(kQ²/d²)＝(5/2)F（即 2.5F 排斥力）。",
     "solution": "甲、乙排斥力 F＝(k·2Q·2Q)/(2d)²＝kQ²/d²；甲、丙接觸後，各帶 Q 的正電荷，乙所受靜電力＝(k·Q·2Q)/(2d)²＋(k·Q·2Q)/d²＝(5/2)·(kQ²/d²)＝(5/2)F（即 2.5F 排斥力）。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_hookes_law_elastic_limit_661",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／虎克定律、彈性限度與彈簧總長關係圖",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【彈性限度＋總長度不通過原點】：10～30 gw 每增加 10 gw 皆伸長 1.0 cm（在彈性限度內），40 gw 變成 4.2 cm 已超過彈性限度；且縱座標是「彈簧總長度」而非伸長量，圖形不通過原點！",
+    "stem": "在力的測定實驗中，彈簧下端懸掛不同重量的砝碼，測得彈簧伸長量與砝碼重量的關係如表，如以砝碼重量為橫座標，彈簧總長度為縱座標，作出實驗曲線，則下列敘述何者正確？\n\n○ (A) 此實驗曲線為通過原點的直線\n○ (B) 若彈簧伸長量為 10.0 公分時，可預測此時砝碼重量為 100 公克重\n○ (C) 由表可知，懸掛 30 公克重的砝碼時，彈簧仍在彈性限度內\n○ (D) 經實驗後，再使用此彈簧重新測定一次，可得相同的實驗數據。",
+    "answer": "(C) 由表可知，懸掛 30 公克重的砝碼時，彈簧仍在彈性限度內",
+    "explanation": "(A) 縱座標為「彈簧總長度」，不通過原點；(B) 40 公克重起已超過彈性限度，無法線性預測；(C) 10～30 公克重呈正比，仍在彈性限度內；(D) 已超過彈性限度產生永久變形，數據不同。選 (C)。",
+    "solution": "(A) 縱座標為「彈簧總長度」，不通過原點；(B) 40 公克重起已超過彈性限度，無法線性預測；(C) 10～30 公克重呈正比，仍在彈性限度內；(D) 已超過彈性限度產生永久變形，數據不同。選 (C)。",
+    "diagramUrl": "assets/questions/q_sci_phys_hookes_law_elastic_limit_661.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
