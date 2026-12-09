@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v613';
+const STORAGE_KEY = 'miley_wrong_questions_v614';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22816,6 +22816,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A) 縱座標為「彈簧總長度」，不通過原點；(B) 40 公克重起已超過彈性限度，無法線性預測；(C) 10～30 公克重呈正比，仍在彈性限度內；(D) 已超過彈性限度產生永久變形，數據不同。選 (C)。",
     "solution": "(A) 縱座標為「彈簧總長度」，不通過原點；(B) 40 公克重起已超過彈性限度，無法線性預測；(C) 10～30 公克重呈正比，仍在彈性限度內；(D) 已超過彈性限度產生永久變形，數據不同。選 (C)。",
     "diagramUrl": "assets/questions/q_sci_phys_hookes_law_elastic_limit_661.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_buoyancy_drowning_survival_662",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／浮力原理與平均密度應用（自救仰漂）",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【浮體看「平均密度」，不是靠放鬆增加排開水體積】：浮具或深吸氣的目的都是「降低整體平均密度」，讓身體更容易浮出水面；身體放鬆並不會增加人體體積！",
+    "stem": "假設發生溺水事件在海上，運用浮力原理解釋 4 招保命招式，下列敘述何者較正確？\n\n○ (A) 第二招運用漂浮物（脫下身上的衣物從頭後向前拋，讓衣物充滿空氣形成浮具）─增加排開水的體積，則浮力變大，使人不致下沉\n○ (B) 第 3 招、第 4 招均提到將身體放鬆，可判斷此方式可增加人體體積，即增加排開水的體積，增加浮力\n○ (C) 第 4 招仰漂─將頭後仰，則口鼻位置在人體最高點。吸飽氣則可將身體平均密度下降，浮出水面部分增加，可以儘量保持口鼻部分在水面之上，因此不至於溺水\n○ (D) 以上皆正確。",
+    "answer": "(C) 第 4 招仰漂─將頭後仰，則口鼻位置在人體最高點。吸飽氣則可將身體平均密度下降，浮出水面部分增加，可以儘量保持口鼻部分在水面之上，因此不至於溺水",
+    "explanation": "(A) 讓衣物形成浮具，與人體形成一個系統時，會使得整體密度再降低，可以更容易浮於水上；(B) 水母漂與仰漂重點並非身體放鬆，而是深吸一口氣，使得身體密度更小，更容易浮起；(C) 仰漂深吸一口氣，可以有助於身體平均密度下降，更容易浮起。",
+    "solution": "(A) 讓衣物形成浮具，與人體形成一個系統時，會使得整體密度再降低，可以更容易浮於水上；(B) 水母漂與仰漂重點並非身體放鬆，而是深吸一口氣，使得身體密度更小，更容易浮起；(C) 仰漂深吸一口氣，可以有助於身體平均密度下降，更容易浮起。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
