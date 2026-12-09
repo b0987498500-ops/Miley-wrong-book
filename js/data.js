@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v614';
+const STORAGE_KEY = 'miley_wrong_questions_v615';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22846,6 +22846,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A) 讓衣物形成浮具，與人體形成一個系統時，會使得整體密度再降低，可以更容易浮於水上；(B) 水母漂與仰漂重點並非身體放鬆，而是深吸一口氣，使得身體密度更小，更容易浮起；(C) 仰漂深吸一口氣，可以有助於身體平均密度下降，更容易浮起。",
     "solution": "(A) 讓衣物形成浮具，與人體形成一個系統時，會使得整體密度再降低，可以更容易浮於水上；(B) 水母漂與仰漂重點並非身體放鬆，而是深吸一口氣，使得身體密度更小，更容易浮起；(C) 仰漂深吸一口氣，可以有助於身體平均密度下降，更容易浮起。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_ninja_friction_buoyancy_663",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／摩擦力、浮力與靜力平衡",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【靜力平衡：向上的力總和＝向下的力總和】：水淹到腰部時，浮力向上、防滑摩擦力也向上，兩個向上的力要「相加」才會等於向下的重力！",
+    "stem": "忍者哈特佛從上方潛入一條垂直的地下水管之中，用他的手腳撐住管壁，慢慢等速度下滑後停住並觀察環境，如圖 (一)。突然水管中的水面開始上升，淹至哈特佛腰部，如圖 (二)。若假設哈特佛身體的平均密度是 1.2 g/cm³，則關於哈特佛的受力情形，下列敘述何者錯誤？\n\n○ (A) 慢慢下滑時所產生的摩擦力屬於動摩擦力，而停住時的摩擦力屬於靜摩擦力\n○ (B) 在被水淹之前，哈特佛手腳與管壁間摩擦力大小等於哈特佛所受的重力大小\n○ (C) 當被水淹至腰部後，若哈特佛同時放開手腳遠離管壁，則哈特佛會沉入水中\n○ (D) 被水淹之後，哈特佛所受的浮力減去手腳與管壁間摩擦力等於哈特佛的重力。",
+    "answer": "(D) 被水淹之後，哈特佛所受的浮力減去手腳與管壁間摩擦力等於哈特佛的重力",
+    "explanation": "被水淹後仍靜止平衡，向上的「浮力」與「摩擦力」共同支撐向下的「重力」，故應為「浮力＋手腳與管壁間摩擦力＝重力」，而非浮力減去摩擦力。另平均密度 1.2＞1，放手會下沉，選 (D)。",
+    "solution": "被水淹後仍靜止平衡，向上的「浮力」與「摩擦力」共同支撐向下的「重力」，故應為「浮力＋手腳與管壁間摩擦力＝重力」，而非浮力減去摩擦力。另平均密度 1.2＞1，放手會下沉，選 (D)。",
+    "diagramUrl": "assets/questions/q_sci_phys_ninja_friction_buoyancy_663.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
