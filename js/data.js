@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v618';
+const STORAGE_KEY = 'miley_wrong_questions_v619';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -22967,6 +22967,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "空容器能浮起是因內部有空氣。倒滿水後，空氣被水取代，整體僅剩密度 2.5 g/cm³ 的容器與密度 1.0 g/cm³ 的水，平均密度大於 1，故容器甲會沉入杯底，選 (D)。",
     "solution": "空容器能浮起是因內部有空氣。倒滿水後，空氣被水取代，整體僅剩密度 2.5 g/cm³ 的容器與密度 1.0 g/cm³ 的水，平均密度大於 1，故容器甲會沉入杯底，選 (D)。",
     "diagramUrl": "assets/questions/q_sci_phys_container_filled_water_sink_cap107_666.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_wood_oil_water_buoyancy_cap106_667",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／浮體浮力不變與液體密度變化（106年會考）",
+    "uploadDate": "2026-12-09",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【浮體永遠「浮力＝物重」，液體密度變小會沉更深】：木塊加油前後皆浮在液面，浮力不變；但液體密度由水(1.0)變為油(0.8)，排開液體體積必須變大才能撐住相同重量！",
+    "stem": "如圖所示，一正立方體木塊，密度為 0.6 g/cm³，置於裝有 500 mL 水的玻璃杯中，此時木塊靜止浮於水面，若在此玻璃杯中，再加入 500 mL 的油，發現液面上升，但木塊仍靜止浮於液面。已知油與水互不相溶，且油的密度為 0.8 g/cm³，則關於加入油前後的變化，下列敘述何者正確？【106 年會考】\n\n○ (A) 木塊沒入液體中的體積變小\n○ (B) 木塊沒入液體中的體積變大\n○ (C) 木塊在液體中所受的浮力變小\n○ (D) 木塊在液體中所受的浮力變大。",
+    "answer": "(B) 木塊沒入液體中的體積變大",
+    "explanation": "加油前後木塊皆為浮體，所受浮力＝木塊重量（不變）。油浮在水上且木塊浮於油面，液體密度由水(1.0)變為油(0.8)而變小，依 B＝V沒×D液，沒入體積變大，選 (B)。",
+    "solution": "加油前後木塊皆為浮體，所受浮力＝木塊重量（不變）。油浮在水上且木塊浮於油面，液體密度由水(1.0)變為油(0.8)而變小，依 B＝V沒×D液，沒入體積變大，選 (B)。",
+    "diagramUrl": "assets/questions/q_sci_phys_wood_oil_water_buoyancy_cap106_667.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
