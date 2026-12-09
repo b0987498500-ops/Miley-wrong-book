@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v620';
+const STORAGE_KEY = 'miley_wrong_questions_v621';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23008,12 +23008,12 @@ const INITIAL_SEED_DATA = [
     "reviewedMondays": []
   },
   {
-    "id": "q_sci_phys_spring_scale_buoyancy_density_cap104_668",
+    "id": "q_sci_phys_sky_lantern_air_buoyancy_669",
     "examPeriod": "一段",
     "curriculumScope": "review",
     "subject": "自然/理化",
-    "errorReason": "計算粗心",
-    "concept": "自然／理化／彈簧秤水下減輕重、浮力與密度比值（104年會考）",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／空氣浮力公式與密度溫度代換（天燈原理）",
     "uploadDate": "2026-12-09",
     "mondayDate": "2026-12-07",
     "mondayDates": [
@@ -23021,12 +23021,12 @@ const INITIAL_SEED_DATA = [
     ],
     "weekLabel": "2026-12-07 (最新週次)",
     "isGuessedOrUnstable": false,
-    "mistakeNote": "💡 易錯筆記【減輕的重量＝浮力＝物體體積×水密度(1)】：浸入純水後減輕的重量就是物體體積（cm³）！甲減輕 100 gw → V甲＝100；乙減輕 200 gw → V乙＝200，再用 D＝M/V 算密度比即可！",
-    "stem": "一個實驗裝置如圖所示，在兩個彈簧秤下方分別吊掛重物甲、乙，再將重物浸入純水中，待重物靜止後，兩個彈簧秤的讀數皆為 100 gw。已知甲、乙的質量分別為 200 g、300 g，若甲、乙的密度分別為 D甲、D乙，則 D甲：D乙 最接近下列何者？（兩彈簧秤均可測量至 500 gw）【104 年會考】\n\n○ (A) 1：1\n○ (B) 1：2\n○ (C) 2：3\n○ (D) 4：3",
-    "answer": "(D) 4：3",
-    "explanation": "200－100＝V甲×1 ⇒ V甲＝100 cm³，300－100＝V乙×1 ⇒ V乙＝200 cm³，∴ D甲：D乙＝(200/100)：(300/200)＝2：1.5＝4：3。故選 (D)。",
-    "solution": "200－100＝V甲×1 ⇒ V甲＝100 cm³，300－100＝V乙×1 ⇒ V乙＝200 cm³，∴ D甲：D乙＝(200/100)：(300/200)＝2：1.5＝4：3。故選 (D)。",
-    "diagramUrl": "assets/questions/q_sci_phys_spring_scale_buoyancy_density_cap104_668.png",
+    "mistakeNote": "💡 易錯筆記【浮力要乘「周圍」空氣密度 Do，不是內部密度 Di】：浮力＝V×D外，所以是 Do×V；再利用 Do＝Di×(Ti/To) 替換即可，千萬別誤選 Di×V！",
+    "stem": "若天燈周圍的空氣密度為 Do，溫度為 To，天燈內的空氣密度為 Di，溫度為 Ti，天燈質量為 M，天燈膨脹後體積為 V。為了方便計算，假設空氣密度只跟溫度有關，且空氣密度與溫度呈反比關係：Do/Di＝Ti/To，請選出可以表示為天燈所受浮力大小的選項。\n\n○ (A) Di×V\n○ (B) Do×M\n○ (C) Di×(To/Ti)×V\n○ (D) Di×(Ti/To)×V。",
+    "answer": "(D) Di×(Ti/To)×V",
+    "explanation": "天燈所受浮力＝排開周圍空氣重＝Do×V。由題意 Do/Di＝Ti/To 得 Do＝Di×(Ti/To)，代回即得浮力＝Di×(Ti/To)×V，選 (D)。",
+    "solution": "天燈所受浮力＝排開周圍空氣重＝Do×V。由題意 Do/Di＝Ti/To 得 Do＝Di×(Ti/To)，代回即得浮力＝Di×(Ti/To)×V，選 (D)。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
