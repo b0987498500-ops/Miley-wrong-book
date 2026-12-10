@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v623';
+const STORAGE_KEY = 'miley_wrong_questions_v624';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23086,6 +23086,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 元代 大都",
     "explanation": "元代對宗教採寬容政策，但政治與社會方面採種族歧視政策，將統治人民由高而低分為蒙古人、色目人、漢人、南人四級；此外，在金融方面則發行可流通全國的紙幣「至元寶鈔」。",
     "solution": "元代對宗教採寬容政策，但政治與社會方面採種族歧視政策，將統治人民由高而低分為蒙古人、色目人、漢人、南人四級；此外，在金融方面則發行可流通全國的紙幣「至元寶鈔」。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_six_dynasties_jiangnan_cap110_672",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／六朝江南開發與經濟重心南移（110年會考）",
+    "uploadDate": "2026-12-10",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【長江中下游開發】：漢代江南地廣人稀，直到魏晉南北朝（六朝）大量北方漢人南遷帶來勞力與農耕技術，江南才轉為富庶。",
+    "stem": "下列為兩本不同時代史書對中國長江中下游某地景觀的描述：\n史書一：「地廣人稀，以稻米為飯，以魚類為菜，採行火耕等原始的耕種方式。人們沒有積蓄，……既無挨餓受凍之人，也無千金富戶。」\n史書二：「水澤廣闊，良田廣茂，桑樹遍野，田地與溝渠綿延相望，村舍錯落，田間小路交織，好像美麗的刺繡。」\n上述轉變與下列何者的關係最為密切？【110 年會考】\n\n○ (A) 張騫通西域\n○ (B) 「六朝」的開發\n○ (C) 坊市制度的廢除\n○ (D) 「萬里長城」的修築。",
+    "answer": "(B) 「六朝」的開發",
+    "explanation": "史書一為漢代江南未開發，史書二為東晉南朝（六朝）北方人口與技術南移開發後的富庶景象。",
+    "solution": "史書一為漢代江南未開發，史書二為東晉南朝（六朝）北方人口與技術南移開發後的富庶景象。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
