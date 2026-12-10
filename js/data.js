@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v621';
+const STORAGE_KEY = 'miley_wrong_questions_v622';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23026,6 +23026,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) Di×(Ti/To)×V",
     "explanation": "天燈所受浮力＝排開周圍空氣重＝Do×V。由題意 Do/Di＝Ti/To 得 Do＝Di×(Ti/To)，代回即得浮力＝Di×(Ti/To)×V，選 (D)。",
     "solution": "天燈所受浮力＝排開周圍空氣重＝Do×V。由題意 Do/Di＝Ti/To 得 Do＝Di×(Ti/To)，代回即得浮力＝Di×(Ti/To)×V，選 (D)。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_song_champa_rice_vietnam_670",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／宋代占城稻引進（越南）",
+    "uploadDate": "2026-12-10",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【占城稻＝越南】：北宋自「占城」（今越南中南部）引進耐旱、早熟的占城稻，使江南得以一年二穫或三穫！",
+    "stem": "小真看到關於某種作物在宋代時傳入中國的記載：「皇帝下令將新品種散布在江、淮、浙三個地區種植，此一新品種與中國原本種植的品種相較之下，不耗地力、耐旱、生長期較短，使江南地區得以一年三穫，糧食產量遽增。」此一作物是從何處傳入中國？\n\n○ (A) 西夏\n○ (B) 朝鮮\n○ (C) 越南\n○ (D) 吐蕃。",
+    "answer": "(C) 越南",
+    "explanation": "北宋時從今日越南中南部（古稱占城）引進早熟稻品種，江南地區因此可以一年三穫。",
+    "solution": "北宋時從今日越南中南部（古稱占城）引進早熟稻品種，江南地區因此可以一年三穫。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
