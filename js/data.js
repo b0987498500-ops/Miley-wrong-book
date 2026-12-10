@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v622';
+const STORAGE_KEY = 'miley_wrong_questions_v623';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23056,6 +23056,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 越南",
     "explanation": "北宋時從今日越南中南部（古稱占城）引進早熟稻品種，江南地區因此可以一年三穫。",
     "solution": "北宋時從今日越南中南部（古稱占城）引進早熟稻品種，江南地區因此可以一年三穫。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_yuan_dadu_cap106_671",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／元代大都與紙幣、種族政策（106年會考）",
+    "uploadDate": "2026-12-10",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【元代關鍵字】：看到「色目人」任財政官員、全國紙幣「至元寶鈔」與宗教寬容（基督教、伊斯蘭教、佛教並存），即為「元代 大都」。",
+    "stem": "以下是中國某朝代首都的簡介：「這是一座依計畫興建的城市，城中可見基督教教堂、伊斯蘭教清真寺及佛教寺廟。朝廷聘用色目人擔任財政官員，並推行全國性紙幣政策，加上各地物資的集中，讓這座城市成為金融經濟中心。」上述城市最可能是指下列何者？【106年會考】\n\n○ (A) 東漢 洛陽\n○ (B) 唐代 長安\n○ (C) 北宋 汴京\n○ (D) 元代 大都",
+    "answer": "(D) 元代 大都",
+    "explanation": "元代對宗教採寬容政策，但政治與社會方面採種族歧視政策，將統治人民由高而低分為蒙古人、色目人、漢人、南人四級；此外，在金融方面則發行可流通全國的紙幣「至元寶鈔」。",
+    "solution": "元代對宗教採寬容政策，但政治與社會方面採種族歧視政策，將統治人民由高而低分為蒙古人、色目人、漢人、南人四級；此外，在金融方面則發行可流通全國的紙幣「至元寶鈔」。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
