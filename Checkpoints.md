@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.19] - 2026-12-11
+- **新增收錄數學科九上圓內接四邊形與對稱等腰考題 (Q675，總題數達到 778 題)**：
+  - **Q675**：由對稱軸 AB 得 BD＝BC 與 ∠CAB＝∠DAB，搭配圓內接四邊形外角 ∠DAB＝∠ECB 及同弧圓周角 ∠CEB＝∠CAB，推得 △BCE 為等腰三角形，故 BD＝BC＝BE＝9，歸類至 `2026-12-07`「九上」進度範圍。
+  - **數學極簡規範與附圖處理**：嚴格採用九年級課本圓形性質正規解法且解析控制在 100 字以內，裁切乾淨圓形幾何圖存檔至 `assets/questions/q_math_circle_symmetry_bd_675.png`。
+- **快取與版本更新**：`miley-pwa-cache-v5.88`、SW `v=399`、`STORAGE_KEY` 與腳本參數 `v627`。
+
 ## [v6.18] - 2026-12-11
 - **新增收錄數學科九上 SAS 相似三角形求邊長考題 (Q674，總題數達到 777 題)**：
   - **Q674**：△ABC 中 D 在 AC 上，先求 AC＝18，由共用 ∠A 且 AD：AB＝AB：AC＝2：3 判別 △ABD～△ACB（SAS 相似），進而求得 BD＝10，歸類至 `2026-12-07`「九上」進度範圍。

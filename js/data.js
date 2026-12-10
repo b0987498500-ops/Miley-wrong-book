@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v626';
+const STORAGE_KEY = 'miley_wrong_questions_v627';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23147,6 +23147,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "AC＝AD＋CD＝8＋10＝18。\n在 △ABD 與 △ACB 中，∠A＝∠A，且 AD：AB＝8：12＝2：3，AB：AC＝12：18＝2：3，\n∴ △ABD～△ACB（SAS 相似）。\n故 BD：CB＝2：3 ⇒ BD：15＝2：3，得 BD＝10。",
     "solution": "AC＝AD＋CD＝8＋10＝18。\n在 △ABD 與 △ACB 中，∠A＝∠A，且 AD：AB＝8：12＝2：3，AB：AC＝12：18＝2：3，\n∴ △ABD～△ACB（SAS 相似）。\n故 BD：CB＝2：3 ⇒ BD：15＝2：3，得 BD＝10。",
     "diagramUrl": "assets/questions/q_math_similar_triangle_sas_bd_674.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_circle_symmetry_bd_675",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／圓內接四邊形外角與圓周角（對稱＋等腰）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【圓內接四邊形外角性質】：AB 是對稱軸代表 BD＝BC 且 ∠DAB＝∠CAB；A、D、E 共線時，圓內接四邊形 ABCE 的外角 ∠DAB 等於內對角 ∠ECB，再配上同弧 BC 的圓周角 ∠CEB＝∠CAB，就能看出 △BCE 是等腰三角形！",
+    "stem": "如右圖，A、B、C、E 為圓上四點，AB 為 △ABC 和 △ABD 的對稱軸，若 A、D、E 三點共線，且 BE＝9，AC＝8，AB＝7，則 BD＝______。",
+    "answer": "9",
+    "explanation": "由對稱性得 BD＝BC 且 ∠CAB＝∠DAB。\n因 A、D、E 共線且 ABCE 四點共圓，外角 ∠DAB＝內對角 ∠ECB。\n又同弧 BC 所對圓周角 ∠CEB＝∠CAB＝∠ECB，\n故 △BCE 為等腰三角形，BD＝BC＝BE＝9。",
+    "solution": "由對稱性得 BD＝BC 且 ∠CAB＝∠DAB。\n因 A、D、E 共線且 ABCE 四點共圓，外角 ∠DAB＝內對角 ∠ECB。\n又同弧 BC 所對圓周角 ∠CEB＝∠CAB＝∠ECB，\n故 △BCE 為等腰三角形，BD＝BC＝BE＝9。",
+    "diagramUrl": "assets/questions/q_math_circle_symmetry_bd_675.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
