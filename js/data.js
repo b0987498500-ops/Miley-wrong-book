@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v624';
+const STORAGE_KEY = 'miley_wrong_questions_v625';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23116,6 +23116,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 「六朝」的開發",
     "explanation": "史書一為漢代江南未開發，史書二為東晉南朝（六朝）北方人口與技術南移開發後的富庶景象。",
     "solution": "史書一為漢代江南未開發，史書二為東晉南朝（六朝）北方人口與技術南移開發後的富庶景象。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_ming_zheng_he_cap107_673",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／明代鄭和下西洋與南倭北虜（107年會考）",
+    "uploadDate": "2026-12-10",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【明代「南倭北虜」】：遠達非洲東岸＝鄭和下西洋；東部沿海海盜＝倭寇；北方修長城防蒙古＝北虜，合稱明代中後期「南倭北虜」。",
+    "stem": "以下是中國某朝代對外關係的介紹：「此王朝中期以後，先前曾遠達非洲東岸的官方遠洋航行，早已因無法負荷龐大的支出而終止；東部沿海地區遭海盜劫掠，朝廷往往束手無策。幾任皇帝雖修整傾頹的長城，依然抵擋不住北方蒙古族的侵擾。」該朝代最可能是下列何者？【107 年會考】\n\n○ (A) 南宋\n○ (B) 元代\n○ (C) 明代\n○ (D) 清代。",
+    "answer": "(C) 明代",
+    "explanation": "遠達非洲東岸的官方遠洋航行即為鄭和下西洋，加以海盜與長城防線問題，得知為明代。",
+    "solution": "遠達非洲東岸的官方遠洋航行即為鄭和下西洋，加以海盜與長城防線問題，得知為明代。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
