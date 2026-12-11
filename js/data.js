@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v631';
+const STORAGE_KEY = 'miley_wrong_questions_v632';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23296,6 +23296,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 此條約嚴重侵犯中國的司法主權",
     "explanation": "鴉片戰爭，中國被迫陸續簽訂《南京條約》及其續約，文中內容為領事裁判權的敘述。",
     "solution": "鴉片戰爭，中國被迫陸續簽訂《南京條約》及其續約，文中內容為領事裁判權的敘述。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_france_vietnam_border_cap106_680",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／中法戰爭後法國殖民越南（106年會考）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【中南半島殖民地歸屬】：越南、寮國、柬埔寨（法屬印度支那）＝法國殖民；緬甸、馬來亞＝英國殖民；菲律賓＝美國殖民。",
+    "stem": "「二十世紀初，清廷與某國簽訂『中越交界禁止革命黨章程』，要求該國官員協助查辦在中越邊境活動的革命份子，若有人在越南境內傳播對清廷不利的言論，則依照該國的律例加以懲治。」上文中的「某國」最可能是下列何者？【106年會考】\n\n○ (A) 日本\n○ (B) 英國\n○ (C) 法國\n○ (D) 美國",
+    "answer": "(C) 法國",
+    "explanation": "1885年中法戰爭之後，越南成為法國殖民地，因此二十世紀初的「中越交界禁止革命黨章程」是清廷與法國簽訂。(A)日本殖民地是臺灣和朝鮮半島；(B)英國在中南半島殖民地是緬甸；(D)美國殖民地為菲律賓。",
+    "solution": "1885年中法戰爭之後，越南成為法國殖民地，因此二十世紀初的「中越交界禁止革命黨章程」是清廷與法國簽訂。(A)日本殖民地是臺灣和朝鮮半島；(B)英國在中南半島殖民地是緬甸；(D)美國殖民地為菲律賓。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
