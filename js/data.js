@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v634';
+const STORAGE_KEY = 'miley_wrong_questions_v635';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23386,6 +23386,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 學習軍事科技，強化抵抗侵略者的武力",
     "explanation": "本題是在講述自強運動(洋務運動)。洋務運動之主旨乃是學習西方之軍事科技以抵禦西方列強入侵，故選(B)。",
     "solution": "本題是在講述自強運動(洋務運動)。洋務運動之主旨乃是學習西方之軍事科技以抵禦西方列強入侵，故選(B)。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_gengzi_new_policy_abolish_keju_683",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／庚子新政與廢除科舉制度（1905年）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【戊戌變法「廢八股」、庚子新政「廢科舉」】：別搞混！戊戌變法僅改八股文為策論，真正「全面廢除科舉」是八國聯軍後 1905 年的庚子新政！",
+    "stem": "小豪在《搞笑清朝》書中讀到一段模擬歷史情境的對話，讓為了考試而煩惱的他，會心一笑。\n成績很爛的同學：「朝廷下旨，廢除科舉了！」\n成績很好的學霸：「我多年的苦讀，都白費了……。」\n請問，這段對話最有可能出現在哪一個篇章？\n\n○ (A) 學習西方器物，追求富國強兵\n○ (B) 改革政治制度，發動戊戌變法\n○ (C) 維護傳統政權，向全世界宣戰\n○ (D) 慘敗之後改革，推行庚子新政",
+    "answer": "(D) 慘敗之後改革，推行庚子新政",
+    "explanation": "八國聯軍慘敗後，慈禧太后推動「庚子新政」（1901～1905年），並於1905年正式廢除科舉制度。",
+    "solution": "八國聯軍慘敗後，慈禧太后推動「庚子新政」（1901～1905年），並於1905年正式廢除科舉制度。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
