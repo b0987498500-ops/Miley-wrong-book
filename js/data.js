@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v628';
+const STORAGE_KEY = 'miley_wrong_questions_v629';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23207,6 +23207,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "1840年為關鍵，因1840年代鴉片戰爭爆發，清廷戰敗，使其被迫開港通商，增加生絲出口量，故選(A)。",
     "solution": "1840年為關鍵，因1840年代鴉片戰爭爆發，清廷戰敗，使其被迫開港通商，增加生絲出口量，故選(A)。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_shanghai_concession_1890s_677",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／上海租界與清末開港通商（1890年代）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【上海租界起迄時間】：1842年《南京條約》後上海才陸續設立「英國租界」等各國租界，直到 1943年二戰期間英美才廢除在華租界；因此 1820、1950、1990 年代皆不可能有租界。",
+    "stem": "附圖是某時期上海報刊上所刊載的時事報導：（一名日本軍官在本地去世，送葬隊伍由百餘名日本軍人吹奏哀樂，引導運棺馬車緩緩而行，最後則是由海軍將領和日本領事隨行。隊伍經過英國租界，往墓地而去。）\n此一報導最可能是在描繪下列何時的情景？\n\n○ (A) 1820年代\n○ (B) 1890年代\n○ (C) 1950年代\n○ (D) 1990年代",
+    "answer": "(B) 1890年代",
+    "explanation": "1842年後上海才設英國租界，1943年列強廢除在華租界；故「英國租界」與「日本領事」並存於 1890 年代。",
+    "solution": "1842年後上海才設英國租界，1943年列強廢除在華租界；故「英國租界」與「日本領事」並存於 1890 年代。",
+    "diagramUrl": "assets/questions/q_soc_hist_shanghai_concession_1890s_677.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
