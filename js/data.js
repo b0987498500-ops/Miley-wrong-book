@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v638';
+const STORAGE_KEY = 'miley_wrong_questions_v639';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23566,6 +23566,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 日本東京",
     "explanation": "官方推行唐化運動是指古代日本推動的大化革新，故選(B)。",
     "solution": "官方推行唐化運動是指古代日本推動的大化革新，故選(B)。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_song_yuan_quanzhou_port_689",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／宋元海外貿易港口（泉州刺桐港）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【宋元世界級海港＝泉州（刺桐）】：臨安（南宋首都）、汴京（北宋首都）、北京（元大都）皆為都城而非海港；宋元設有「市舶司」的主要對外貿易大港為泉州、廣州。",
+    "stem": "2021 年七月，□□（古名「刺桐」）長達二十年的申遺路程終於圓滿畫下句點，以「宋元中國的世界海洋商貿中心」成為中國登錄在聯合國教科文組織的第 56 項世界遺產。\n請問文中的地名「□□」指的為以下何者？\n\n○ (A) 泉州\n○ (B) 臨安\n○ (C) 汴京\n○ (D) 北京。",
+    "answer": "(A) 泉州",
+    "explanation": "宋元時期的主要港口為泉州、廣州，故選(A)。",
+    "solution": "宋元時期的主要港口為泉州、廣州，故選(A)。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
