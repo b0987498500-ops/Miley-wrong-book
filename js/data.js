@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v637';
+const STORAGE_KEY = 'miley_wrong_questions_v638';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23477,6 +23477,96 @@ const INITIAL_SEED_DATA = [
     "explanation": "從秦長城防禦、漢開通絲路到唐天可汗，反映中國突破有形邊界，與周邊民族交流並建立廣大文化圈。",
     "solution": "從秦長城防禦、漢開通絲路到唐天可汗，反映中國突破有形邊界，與周邊民族交流並建立廣大文化圈。",
     "diagramUrl": "assets/questions/q_soc_hist_qin_han_tang_frontier_685.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_song_nanhai_one_arab_route_686",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／宋代海上絲路與阿拉伯貿易（南海一號）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【宋代海上貿易＝往阿拉伯】：看到「阿拉伯人常用的寬口大瓷碗」，路線必經麻六甲海峽、印度洋前往西亞阿拉伯半島（圖 (B)），而非往東亞日本（圖 (A)）。",
+    "stem": "1987 年，在海底發現可能為宋代的船隻——南海一號，船上載運多樣瓷器、銅錢等，其中瓷器的型態有中國較少見、似阿拉伯人常用的寬口大瓷碗，有可能為特別為外國人所製。請問根據上述，下列貿易路線何者最有可能？（對照附圖：上圖為 (A)、下圖為 (B)）\n\n○ (A) 如附圖上圖：由中國東南沿海往臺灣、日本方向航行\n○ (B) 如附圖下圖：由中國東南沿海經南海、印度洋往阿拉伯半島航行",
+    "answer": "(B) 如附圖下圖：由中國東南沿海經南海、印度洋往阿拉伯半島航行",
+    "explanation": "宋代海上貿易發達，船載似阿拉伯人用的瓷碗，應沿海上絲路經印度洋前往西亞阿拉伯地區，故選(B)。",
+    "solution": "宋代海上貿易發達，船載似阿拉伯人用的瓷碗，應沿海上絲路經印度洋前往西亞阿拉伯地區，故選(B)。",
+    "diagramUrl": "assets/questions/q_soc_hist_song_nanhai_one_arab_route_686.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_beijing_shanghai_1900_687",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／清末北京與上海「十里洋場」城市特徵（1900年）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【清末北京 vs. 上海】：1900年高大城牆城樓、低矮傳統房屋為「北京」（注意鴉片戰爭發生在東南沿海而非北京，故不選 (A)）；各國冒險家雲集、租界林立的「十里洋場」為「上海」。",
+    "stem": "英國外交官米特福德在 1900 年這樣描述中國一座城市：\n「城牆很高，有著一座座城垛，每隔一段就有高高聳起的城樓……，城門高大，城內街道寬闊，四周是低矮房子和樓房。」\n同時期的法國外交官列格則這樣描述另一座城市：\n「這個大都市的動物群落，有一些歐洲冒險家的奇妙標本，當然也有漂亮的女冒險家，從美洲或俄羅斯移居而來……。」\n關於這兩個城市，下列何者正確？\n\n○ (A) 第一個城市是北京，也是鴉片戰爭發生地\n○ (B) 第二個城市是上海，有「十里洋場」之稱\n○ (C) 第一個城市是上海，也是八國聯軍發生地\n○ (D) 第二個城市是北京，也是最現代化的城市。",
+    "answer": "(B) 第二個城市是上海，有「十里洋場」之稱",
+    "explanation": "第一個城市（高大城牆、傳統建築）為北京，第二個城市（外國冒險家聚集、洋化都會）為十里洋場上海，故選(B)。",
+    "solution": "第一個城市（高大城牆、傳統建築）為北京，第二個城市（外國冒險家聚集、洋化都會）為十里洋場上海，故選(B)。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_japan_taika_reforms_tokyo_688",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／日本大化革新與唐化運動",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【唐化運動＝日本大化革新】：七世紀中葉日本孝德天皇推行「大化革新」，全面學習唐朝典章制度（唐化運動），也是「日本」國號與「天皇」稱號的確立時期。",
+    "stem": "有好幾間海外博物館希望有機會能與洛陽博物館進行館藏交流，最終洛陽博物館決定與古代曾由官方推行唐化運動的國家合作，請問最終雀屏中選的博物館有可能位於何處？\n\n○ (A) 韓國首爾\n○ (B) 日本東京\n○ (C) 朝鮮平壤\n○ (D) 越南胡志明市。",
+    "answer": "(B) 日本東京",
+    "explanation": "官方推行唐化運動是指古代日本推動的大化革新，故選(B)。",
+    "solution": "官方推行唐化運動是指古代日本推動的大化革新，故選(B)。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
