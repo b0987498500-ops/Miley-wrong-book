@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v627';
+const STORAGE_KEY = 'miley_wrong_questions_v628';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23177,6 +23177,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "由對稱性得 BD＝BC 且 ∠CAB＝∠DAB。\n因 A、D、E 共線且 ABCE 四點共圓，外角 ∠DAB＝內對角 ∠ECB。\n又同弧 BC 所對圓周角 ∠CEB＝∠CAB＝∠ECB，\n故 △BCE 為等腰三角形，BD＝BC＝BE＝9。",
     "solution": "由對稱性得 BD＝BC 且 ∠CAB＝∠DAB。\n因 A、D、E 共線且 ABCE 四點共圓，外角 ∠DAB＝內對角 ∠ECB。\n又同弧 BC 所對圓周角 ∠CEB＝∠CAB＝∠ECB，\n故 △BCE 為等腰三角形，BD＝BC＝BE＝9。",
     "diagramUrl": "assets/questions/q_math_circle_symmetry_bd_675.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_opium_war_shanghai_silk_676",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／鴉片戰爭與五口通商（上海生絲出口）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【1840年鴉片戰爭＝五口通商】：《南京條約》開放廣州、廈門、福州、寧波、上海五口通商，打破過去僅限廣州一口通商的限制，使上海生絲出口大增。",
+    "stem": "根據清朝官方統計資料，上海在 1840 年之前並無任何生絲出口。但在 1840 年代後期，生絲的出口量卻高達一萬多包，其中的變化應與下列何者的關係最密切？\n\n○ (A) 鴉片戰爭\n○ (B) 英法聯軍\n○ (C) 自強運動\n○ (D) 八國聯軍",
+    "answer": "(A) 鴉片戰爭",
+    "explanation": "1840年為關鍵，因1840年代鴉片戰爭爆發，清廷戰敗，使其被迫開港通商，增加生絲出口量，故選(A)。",
+    "solution": "1840年為關鍵，因1840年代鴉片戰爭爆發，清廷戰敗，使其被迫開港通商，增加生絲出口量，故選(A)。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
