@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v633';
+const STORAGE_KEY = 'miley_wrong_questions_v634';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23356,6 +23356,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 義和團燒毀天主教堂、美國傳教團體的房舍，以及海關外國雇員的住所",
     "explanation": "晚清慈禧太后縱容義和團破壞教堂、殺害外國公使與教民，引發英、俄、法、德等國攻入北京，即八國聯軍。",
     "solution": "晚清慈禧太后縱容義和團破壞教堂、殺害外國公使與教民，引發英、俄、法、德等國攻入北京，即八國聯軍。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_self_strengthening_movement_682",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／英法聯軍與自強運動（器物改革）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【自強運動只改「器物」、不改「政治制度」】：英法聯軍火燒圓明園後，清廷推動自強運動（師夷長技以制夷），只學習西方軍事科技（器物層面），尚未觸及政治改革（(C) 政治改革為戊戌變法）。",
+    "stem": "清末之時，曾經遭到西方人入侵首都，導致皇帝花園被焚毀劫掠的動亂。事後，有人主張「師夷長技以制夷」，促成當時的朝廷推動改革。請問：這次改革的主軸是？\n\n○ (A) 開放通商口岸，鼓勵西方製造業來投資\n○ (B) 學習軍事科技，強化抵抗侵略者的武力\n○ (C) 發動政治改革，以富國強兵為主要目標\n○ (D) 宣揚中國傳統文化，質疑西方科學知識",
+    "answer": "(B) 學習軍事科技，強化抵抗侵略者的武力",
+    "explanation": "本題是在講述自強運動(洋務運動)。洋務運動之主旨乃是學習西方之軍事科技以抵禦西方列強入侵，故選(B)。",
+    "solution": "本題是在講述自強運動(洋務運動)。洋務運動之主旨乃是學習西方之軍事科技以抵禦西方列強入侵，故選(B)。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
