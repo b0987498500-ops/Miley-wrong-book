@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v632';
+const STORAGE_KEY = 'miley_wrong_questions_v633';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23326,6 +23326,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 法國",
     "explanation": "1885年中法戰爭之後，越南成為法國殖民地，因此二十世紀初的「中越交界禁止革命黨章程」是清廷與法國簽訂。(A)日本殖民地是臺灣和朝鮮半島；(B)英國在中南半島殖民地是緬甸；(D)美國殖民地為菲律賓。",
     "solution": "1885年中法戰爭之後，越南成為法國殖民地，因此二十世紀初的「中越交界禁止革命黨章程」是清廷與法國簽訂。(A)日本殖民地是臺灣和朝鮮半島；(B)英國在中南半島殖民地是緬甸；(D)美國殖民地為菲律賓。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_eight_nation_boxer_681",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／義和團事變與八國聯軍（1900年）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【八國聯軍導火線＝義和團】：看到「英、俄、法、德」多國部隊攻入北京（天壇、頤和園、天文臺），即為 1900 年八國聯軍；各選項對應：(A) 甲午戰爭、(B) 五四運動、(C) 義和團事變（八國聯軍導火線）、(D) 武昌起義（辛亥革命）。",
+    "stem": "小民蒐集中國近代某一歷史事件的四份相關資料，如下表所示。表中的「資料一」最可能是下列何者？\n• 資料一：？\n• 資料二：英國人派來攻打中國的上萬名士兵，在北京天壇紮營。他們的馬，蹂躪著一切。\n• 資料三：俄國人洗劫北京頤和園的行動已經完成，所有珍貴物品都已經包裝好並貼上標籤。\n• 資料四：法、德兩國把北京天文臺的珍貴儀器據為己有，儀器將被送往巴黎和柏林。\n\n○ (A) 在半島上，日本陸軍戰勝清軍，在黃海上，日本海軍也擊潰清國海軍\n○ (B) 大學生罷課、結隊在全城遊行，並聚集至親日官員住宅抗議\n○ (C) 義和團燒毀天主教堂、美國傳教團體的房舍，以及海關外國雇員的住所\n○ (D) 武昌已經宣布成立共和政權，革命軍隊準備和來自北方的清朝軍隊作戰。",
+    "answer": "(C) 義和團燒毀天主教堂、美國傳教團體的房舍，以及海關外國雇員的住所",
+    "explanation": "晚清慈禧太后縱容義和團破壞教堂、殺害外國公使與教民，引發英、俄、法、德等國攻入北京，即八國聯軍。",
+    "solution": "晚清慈禧太后縱容義和團破壞教堂、殺害外國公使與教民，引發英、俄、法、德等國攻入北京，即八國聯軍。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
