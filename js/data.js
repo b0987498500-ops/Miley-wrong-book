@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v636';
+const STORAGE_KEY = 'miley_wrong_questions_v637';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23447,6 +23447,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "乙為1842年《南京條約》，甲為1895年《馬關條約》，丙為1901年《辛丑條約》，先後順序為乙甲丙。",
     "solution": "乙為1842年《南京條約》，甲為1895年《馬關條約》，丙為1901年《辛丑條約》，先後順序為乙甲丙。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_qin_han_tang_frontier_685",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／秦漢唐邊疆交流與中國文化圈擴張",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【從防禦到交流融合】：秦築長城是消極防禦，漢開絲路打通中西交流，唐太宗任「天可汗」吸納北方民族，呈現文化傳播突破長城藩籬、建立廣大中國文化圈的演變。",
+    "stem": "以下三張圖，圖(一)是戰國後期，秦築長城以對抗北邊草原民族匈奴，圖(二)是漢武帝為打敗匈奴，而無意間開通的絲路，圖(三)則是唐太宗擊滅東突厥，西北各族歸順，受封「天可汗」，從其中疆域的變化和影響範圍，可以反映出北方草原民族與中國農業民族的何種變化？\n\n○ (A) 中國國力越來越強大，沒有城牆保護也讓四方歸順\n○ (B) 文化傳播突破有形藩離，建立起廣大的中國文化圈\n○ (C) 游牧民族入侵中原一再失敗，影響力因此漸漸消失\n○ (D) 純粹就是歷朝歷代的政策不同，沒有什麼變化可言。",
+    "answer": "(B) 文化傳播突破有形藩離，建立起廣大的中國文化圈",
+    "explanation": "從秦長城防禦、漢開通絲路到唐天可汗，反映中國突破有形邊界，與周邊民族交流並建立廣大文化圈。",
+    "solution": "從秦長城防禦、漢開通絲路到唐天可汗，反映中國突破有形邊界，與周邊民族交流並建立廣大文化圈。",
+    "diagramUrl": "assets/questions/q_soc_hist_qin_han_tang_frontier_685.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
