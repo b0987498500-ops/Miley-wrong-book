@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v629';
+const STORAGE_KEY = 'miley_wrong_questions_v630';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23237,6 +23237,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "1842年後上海才設英國租界，1943年列強廢除在華租界；故「英國租界」與「日本領事」並存於 1890 年代。",
     "solution": "1842年後上海才設英國租界，1943年列強廢除在華租界；故「英國租界」與「日本領事」並存於 1890 年代。",
     "diagramUrl": "assets/questions/q_soc_hist_shanghai_concession_1890s_677.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_single_port_guangzhou_678",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／清代一口通商與廣州位置判讀（103年特招）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【一口通商＝廣州】：1840年鴉片戰爭前，清廷規定西方商人只能到「廣州（丁，珠江口）」貿易（公行制度）；甲是天津、乙是上海、丙是廈門，別選錯位置！",
+    "stem": "閱讀下列選文，回答問題：\n英商怡和洋行原名渣甸洋行，1832年成立於當時中國唯一允許西方貿易的通商口岸，至香港割讓給英國後，將其總行遷入香港，改名怡和洋行，之後分行遍布中國各地與臺灣，經營鐵路修建、船運、金融等事業。怡和洋行曾試圖在通商口岸設立工廠，但屢屢遭受中國官方反對，直到《馬關條約》簽訂後，終於可以開始合法在通商口岸設廠。【103年特招】\n根據上文，怡和洋行的前身渣甸洋行應成立於附圖中甲、乙、丙、丁何處？\n\n○ (A) 甲\n○ (B) 乙\n○ (C) 丙\n○ (D) 丁。",
+    "answer": "(D) 丁",
+    "explanation": "1832年鴉片戰爭前清廷採一口通商，僅開放廣州貿易；附圖中甲為天津、乙為上海、丙為廈門、丁為廣州。",
+    "solution": "1832年鴉片戰爭前清廷採一口通商，僅開放廣州貿易；附圖中甲為天津、乙為上海、丙為廈門、丁為廣州。",
+    "diagramUrl": "assets/questions/q_soc_hist_single_port_guangzhou_678.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
