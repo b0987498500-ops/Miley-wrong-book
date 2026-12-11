@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v641';
+const STORAGE_KEY = 'miley_wrong_questions_v642';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23657,6 +23657,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "自強運動設立「總理各國事務衙門」統籌外交，故選(C)；(A)(B)為戊戌變法，(D)缺乏通盤規劃且中央地方配合不佳。",
     "solution": "自強運動設立「總理各國事務衙門」統籌外交，故選(C)；(A)(B)為戊戌變法，(D)缺乏通盤規劃且中央地方配合不佳。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_parallelogram_area_proof_692",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／幾何證明：平行線等底等高面積轉換（平行四邊形）",
+    "uploadDate": "2026-12-12",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【夾在平行線間＝等底等高】：看到 EF // AC，立刻連接 AF、CE 造出梯形 AEFC，就能把 △ADE 與 △CDF 透過「等底等高」同時轉接到 △ACE 與 △CAF 上比較！",
+    "stem": "如右圖，在平行四邊形 ABCD 中，AC 為對角線，E、F 兩點分別在 AB、BC 上，EF // AC，求證 △ADE 面積＝△CDF 面積。",
+    "answer": "連接 AF、CE，利用平行線等底等高得 △ADE＝△ACE＝△CAF＝△CDF",
+    "explanation": "連接 AF、CE。\n∵ EF // AC，∴ △ACE 面積＝△CAF 面積（等底等高）。\n∵ AB // CD，∴ △ADE 面積＝△ACE 面積（等底等高）。\n∵ AD // BC，∴ △CDF 面積＝△CAF 面積（等底等高）。\n故 △ADE 面積＝△CDF 面積。",
+    "solution": "連接 AF、CE。\n∵ EF // AC，∴ △ACE 面積＝△CAF 面積（等底等高）。\n∵ AB // CD，∴ △ADE 面積＝△ACE 面積（等底等高）。\n∵ AD // BC，∴ △CDF 面積＝△CAF 面積（等底等高）。\n故 △ADE 面積＝△CDF 面積。",
+    "diagramUrl": "assets/questions/q_math_parallelogram_area_proof_692.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
