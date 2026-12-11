@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v630';
+const STORAGE_KEY = 'miley_wrong_questions_v631';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23267,6 +23267,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "1832年鴉片戰爭前清廷採一口通商，僅開放廣州貿易；附圖中甲為天津、乙為上海、丙為廈門、丁為廣州。",
     "solution": "1832年鴉片戰爭前清廷採一口通商，僅開放廣州貿易；附圖中甲為天津、乙為上海、丙為廈門、丁為廣州。",
     "diagramUrl": "assets/questions/q_soc_hist_single_port_guangzhou_678.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_consular_jurisdiction_nanjing_679",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／領事裁判權與司法主權（南京條約續約）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【領事裁判權＝侵犯司法主權】：看到「交英國管事官（領事）依情處罪」，即為領事裁判權；另 (A) 通商口岸設廠是 1895 年《馬關條約》才取得。",
+    "stem": "下列為 19 世紀英國與清帝國簽訂的某條約部分內容。根據內容判斷，下列關於此條約的敘述，何者正確？\n廣州等五港口英商或常川居住，或不時來往，均不可妄到鄉間任意遊行，更不可遠入內地貿易……倘有英人違背此條禁約，擅到內地遠遊者，不論系何品級，即聽該地方民人捉拿，交英國管事官依情處罪……。\n\n○ (A) 洋人可在通商口岸設廠製造\n○ (B) 此條約的簽訂與八國聯軍有關\n○ (C) 此條約嚴重侵犯中國的司法主權\n○ (D) 法國藉此掀起清法戰爭奪取越南。",
+    "answer": "(C) 此條約嚴重侵犯中國的司法主權",
+    "explanation": "鴉片戰爭，中國被迫陸續簽訂《南京條約》及其續約，文中內容為領事裁判權的敘述。",
+    "solution": "鴉片戰爭，中國被迫陸續簽訂《南京條約》及其續約，文中內容為領事裁判權的敘述。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
