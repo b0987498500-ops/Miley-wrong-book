@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v639';
+const STORAGE_KEY = 'miley_wrong_questions_v640';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23596,6 +23596,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 泉州",
     "explanation": "宋元時期的主要港口為泉州、廣州，故選(A)。",
     "solution": "宋元時期的主要港口為泉州、廣州，故選(A)。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_yuan_merchant_shibosi_690",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／元代商業與市舶司、紙鈔政策",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【宋元商業特徵】：市舶司（唐設、宋元盛行）負責海關課稅；宋代已取消宵禁與坊市分離；元代全國通行紙鈔「至元寶鈔」，白銀成為主要貨幣要到明代中後期！",
+    "stem": "以下是某劇本中的元代商人的臺詞，請問誰的說法最符合史實？\n\n○ (A) 想要做跨國貿易，找那些天主教商人就對了！\n○ (B) 這批貨現在還在市舶司等著課稅，下週再來吧！\n○ (C) 客官！我們這裡不收銅錢，只收白銀的！\n○ (D) 咱們日落就閉店啦！晚上有宵禁，做不了生意。",
+    "answer": "(B) 這批貨現在還在市舶司等著課稅，下週再來吧！",
+    "explanation": "(A)天主教商人要到明代中後期才較多，此時期的外國商人多是信仰伊斯蘭教的阿拉伯人(C)元代的主要支付工具為紙鈔(D)宋代時已取消宵禁。",
+    "solution": "(A)天主教商人要到明代中後期才較多，此時期的外國商人多是信仰伊斯蘭教的阿拉伯人(C)元代的主要支付工具為紙鈔(D)宋代時已取消宵禁。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
