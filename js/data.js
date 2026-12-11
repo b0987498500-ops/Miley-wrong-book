@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v640';
+const STORAGE_KEY = 'miley_wrong_questions_v641';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23626,6 +23626,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 這批貨現在還在市舶司等著課稅，下週再來吧！",
     "explanation": "(A)天主教商人要到明代中後期才較多，此時期的外國商人多是信仰伊斯蘭教的阿拉伯人(C)元代的主要支付工具為紙鈔(D)宋代時已取消宵禁。",
     "solution": "(A)天主教商人要到明代中後期才較多，此時期的外國商人多是信仰伊斯蘭教的阿拉伯人(C)元代的主要支付工具為紙鈔(D)宋代時已取消宵禁。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_self_strengthening_zongli_yamen_691",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／自強運動設立總理各國事務衙門",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【總理各國事務衙門 vs. 京師大學堂】：自強運動設立「總理各國事務衙門」統籌外交，且由地方督撫主導、缺乏通盤規劃；(A) 模仿日本明治維新、(B) 僅保留京師大學堂皆為 1898 年「戊戌變法」。",
+    "stem": "英法聯軍後，清朝展開自強運動，關於自強運動的說明以下何者正確？\n\n○ (A) 參考、模仿日本明治維新的西化經驗\n○ (B) 最終改革失敗，只保留了京師大學堂\n○ (C) 組建相關政府機構來統籌外交的事務\n○ (D) 中央、地方配合頗佳，培養眾多人才。",
+    "answer": "(C) 組建相關政府機構來統籌外交的事務",
+    "explanation": "自強運動設立「總理各國事務衙門」統籌外交，故選(C)；(A)(B)為戊戌變法，(D)缺乏通盤規劃且中央地方配合不佳。",
+    "solution": "自強運動設立「總理各國事務衙門」統籌外交，故選(C)；(A)(B)為戊戌變法，(D)缺乏通盤規劃且中央地方配合不佳。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
