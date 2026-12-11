@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v635';
+const STORAGE_KEY = 'miley_wrong_questions_v636';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23416,6 +23416,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 慘敗之後改革，推行庚子新政",
     "explanation": "八國聯軍慘敗後，慈禧太后推動「庚子新政」（1901～1905年），並於1905年正式廢除科舉制度。",
     "solution": "八國聯軍慘敗後，慈禧太后推動「庚子新政」（1901～1905年），並於1905年正式廢除科舉制度。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_treaties_order_nanjing_maguan_xinchou_684",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／清末不平等條約先後順序（南京→馬關→辛丑）",
+    "uploadDate": "2026-12-11",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【清末三大條約關鍵字】：五口通商割香港＝1842《南京條約》（乙）；割臺澎口岸設廠＝1895《馬關條約》（甲）；首都駐軍護使館＝1901《辛丑條約》（丙）。",
+    "stem": "19世紀後期西方力量再度侵入東亞，讓原本的霸主大清帝國慘遭侵略。以下是當時大清帝國簽訂的不平等條約的內容：\n甲：允許朝鮮獨立，割讓臺灣、澎湖；外國人可在通商口岸設立工廠。\n乙：承認五口通商、割讓香港，結束閉關鎖國的體制。\n丙：被迫接受各國派遣軍隊駐防在首都，以保護各國的使館。\n請問：這三項不平等條約，簽訂的先後順序應該是？\n\n○ (A) 甲乙丙\n○ (B) 乙甲丙\n○ (C) 甲丙乙\n○ (D) 乙丙甲",
+    "answer": "(B) 乙甲丙",
+    "explanation": "乙為1842年《南京條約》，甲為1895年《馬關條約》，丙為1901年《辛丑條約》，先後順序為乙甲丙。",
+    "solution": "乙為1842年《南京條約》，甲為1895年《馬關條約》，丙為1901年《辛丑條約》，先後順序為乙甲丙。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
