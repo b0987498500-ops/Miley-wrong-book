@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.36] - 2026-12-12
+- **新增收錄數學科九上 2 題幾何證明考題 (Q694～Q695，總題數達到 798 題)**：
+  - **Q694**：兩條等寬紙帶重疊證菱形，由對邊平行與面積 `AB×h＝AD×h` 證得四邊相等，已清除原圖中的 AC、CE、CF 虛線輔助線及 E、F 提示字母，還原乾淨原圖存檔至 `assets/questions/q_math_two_ribbons_rhombus_proof_694.png`。
+  - **Q695**：長方形紙片對摺展開後摺入 B 點至中線 MN 上的 E 點，由 SAS 全等 `△AME≅△BME` 與摺疊等長證得 `△ABE` 為正三角形，裁切乾淨幾何圖存檔至 `assets/questions/q_math_fold_rectangle_equilateral_proof_695.png`。
+- **快取與版本更新**：`miley-pwa-cache-v6.05`、SW `v=416`、`STORAGE_KEY` 與腳本參數 `v644`。
+
 ## [v6.35] - 2026-12-12
 - **新增收錄數學科九上平行四邊形與正三角形 SAS 全等求角度考題 (Q693，總題數達到 796 題)**：
   - **Q693**：平行四邊形 ABCD 外接正 △BCE 與正 △CDF，由兩組 SAS 全等證得 △AEF 為正三角形，進而由 ∠AEB＝145° 扣去 60°＋60° 求得 ∠CEF＝25°，歸類至 `2026-12-07`「九上」進度範圍。

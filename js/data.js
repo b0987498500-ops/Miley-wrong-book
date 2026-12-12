@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v643';
+const STORAGE_KEY = 'miley_wrong_questions_v644';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23717,6 +23717,66 @@ const INITIAL_SEED_DATA = [
     "explanation": "由正三角形與平行四邊形得 AB＝FC、BE＝CE、∠ABE＝∠FCE＝15°，故 △ABE≅△FCE（SAS），得 AE＝FE；同理 △ABE≅△FDA，得 AE＝AF，故 △AEF 為正三角形。\n∠BAE＝80°－60°＝20°，△ABE 中 ∠AEB＝180°－20°－15°＝145°。\n故 ∠CEF＝145°－60°－60°＝25°。",
     "solution": "由正三角形與平行四邊形得 AB＝FC、BE＝CE、∠ABE＝∠FCE＝15°，故 △ABE≅△FCE（SAS），得 AE＝FE；同理 △ABE≅△FDA，得 AE＝AF，故 △AEF 為正三角形。\n∠BAE＝80°－60°＝20°，△ABE 中 ∠AEB＝180°－20°－15°＝145°。\n故 ∠CEF＝145°－60°－60°＝25°。",
     "diagramUrl": "assets/questions/q_math_parallelogram_equilateral_angle_cef_693.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_two_ribbons_rhombus_proof_694",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／幾何證明：等寬紙帶重疊證菱形",
+    "uploadDate": "2026-12-12",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【兩條等寬紙帶重疊＝菱形】：紙帶對邊平行直接確定 ABCD 是平行四邊形；關鍵一步是利用「面積＝底×高」：AB×h＝AD×h，立刻得出鄰邊 AB＝AD，即為菱形！",
+    "stem": "如右圖，兩條相同寬度的紙帶，將其重疊部分形成四邊形 ABCD，求證四邊形 ABCD 為菱形。",
+    "answer": "兩紙帶對邊平行故為平行四邊形，再由等寬面積 AB×h＝AD×h 得 AB＝AD，故四邊形 ABCD 為菱形",
+    "explanation": "∵ 兩紙帶對邊平行，∴ 四邊形 ABCD 為平行四邊形。\n設兩紙帶寬皆為 h，則 ABCD 面積＝AB×h＝AD×h，得 AB＝AD。\n又平行四邊形對邊相等，∴ AB＝BC＝CD＝AD，故四邊形 ABCD 為菱形。",
+    "solution": "∵ 兩紙帶對邊平行，∴ 四邊形 ABCD 為平行四邊形。\n設兩紙帶寬皆為 h，則 ABCD 面積＝AB×h＝AD×h，得 AB＝AD。\n又平行四邊形對邊相等，∴ AB＝BC＝CD＝AD，故四邊形 ABCD 為菱形。",
+    "diagramUrl": "assets/questions/q_math_two_ribbons_rhombus_proof_694.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_fold_rectangle_equilateral_proof_695",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／幾何證明：長方形摺紙與 SAS 全等證正三角形",
+    "uploadDate": "2026-12-12",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【摺痕是中垂線】：對摺展開得摺痕 MN 垂直平分 AB，故用 SAS 全等證得 AE＝BE；再加上摺疊後長度不變 AE＝AB，就能證出三邊相等（正三角形）！",
+    "stem": "如右圖，長方形紙片 ABCD 中，將紙片對摺後展開得到摺痕 MN，其中 M、N 分別為 AB、CD 的中點，再將 B 點向內摺到 MN 上的一點 E，求證 △ABE 為正三角形。",
+    "answer": "由 △AME≅△BME（SAS 全等）得 AE＝BE，又摺疊性質知 AE＝AB，故 AB＝AE＝BE，△ABE 為正三角形",
+    "explanation": "在 △AME 與 △BME 中：\n∵ M 為 AB 中點，∴ AM＝BM，且 ∠AME＝∠BME＝90°，ME＝ME。\n∴ △AME≅△BME（SAS 全等），得 AE＝BE。\n又摺疊知 AE＝AB，故 AB＝AE＝BE，△ABE 為正三角形。",
+    "solution": "在 △AME 與 △BME 中：\n∵ M 為 AB 中點，∴ AM＝BM，且 ∠AME＝∠BME＝90°，ME＝ME。\n∴ △AME≅△BME（SAS 全等），得 AE＝BE。\n又摺疊知 AE＝AB，故 AB＝AE＝BE，△ABE 為正三角形。",
+    "diagramUrl": "assets/questions/q_math_fold_rectangle_equilateral_proof_695.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
