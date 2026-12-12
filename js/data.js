@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v644';
+const STORAGE_KEY = 'miley_wrong_questions_v645';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23777,6 +23777,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "在 △AME 與 △BME 中：\n∵ M 為 AB 中點，∴ AM＝BM，且 ∠AME＝∠BME＝90°，ME＝ME。\n∴ △AME≅△BME（SAS 全等），得 AE＝BE。\n又摺疊知 AE＝AB，故 AB＝AE＝BE，△ABE 為正三角形。",
     "solution": "在 △AME 與 △BME 中：\n∵ M 為 AB 中點，∴ AM＝BM，且 ∠AME＝∠BME＝90°，ME＝ME。\n∴ △AME≅△BME（SAS 全等），得 AE＝BE。\n又摺疊知 AE＝AB，故 AB＝AE＝BE，△ABE 為正三角形。",
     "diagramUrl": "assets/questions/q_math_fold_rectangle_equilateral_proof_695.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_algebra_parity_square_diff_696",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／代數推理：平方差與奇偶性判別",
+    "uploadDate": "2026-12-12",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【一奇一偶不限定誰奇誰偶】：a²－b²＝(a＋b)(a－b) 為奇數，只能確定 a、b「一奇一偶」，但 a 可以是偶數、b 是奇數（如 2²－1²＝3），所以 (甲)(乙) 不一定成立！",
+    "stem": "已知 a、b 均為整數，且 a²－b² 為奇數，則下列敘述哪些正確？\n(甲) a 必為奇數\n(乙) b 必為偶數\n(丙) a＋b 為奇數\n(丁) a－b 為奇數\n(戊) ab 為偶數",
+    "answer": "(丙)(丁)(戊)",
+    "explanation": "∵ a²－b²＝(a＋b)(a－b) 為奇數，\n∴ a＋b、a－b 必為奇數，\n⇒ a、b 必為一奇數、一偶數，\n⇒ ab 為偶數。故 (丙)(丁)(戊) 正確。",
+    "solution": "∵ a²－b²＝(a＋b)(a－b) 為奇數，\n∴ a＋b、a－b 必為奇數，\n⇒ a、b 必為一奇數、一偶數，\n⇒ ab 為偶數。故 (丙)(丁)(戊) 正確。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
