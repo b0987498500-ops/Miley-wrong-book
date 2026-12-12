@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.35] - 2026-12-12
+- **新增收錄數學科九上平行四邊形與正三角形 SAS 全等求角度考題 (Q693，總題數達到 796 題)**：
+  - **Q693**：平行四邊形 ABCD 外接正 △BCE 與正 △CDF，由兩組 SAS 全等證得 △AEF 為正三角形，進而由 ∠AEB＝145° 扣去 60°＋60° 求得 ∠CEF＝25°，歸類至 `2026-12-07`「九上」進度範圍。
+  - **數學極簡規範與附圖處理**：嚴格採用九年級課本正規 SAS 全等解法，裁切乾淨幾何圖存檔至 `assets/questions/q_math_parallelogram_equilateral_angle_cef_693.png`。
+- **快取與版本更新**：`miley-pwa-cache-v6.04`、SW `v=415`、`STORAGE_KEY` 與腳本參數 `v643`。
+
 ## [v6.34] - 2026-12-12
 - **新增收錄數學科九上平行四邊形等底等高面積幾何證明題 (Q692，總題數達到 795 題)**：
   - **Q692**：平行四邊形 ABCD 中 EF // AC，連接輔助線 AF、CE，利用平行線等底等高性質證得 △ADE＝△ACE＝△CAF＝△CDF，歸類至 `2026-12-07`「九上」進度範圍。
