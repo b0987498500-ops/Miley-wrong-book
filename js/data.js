@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v663';
+const STORAGE_KEY = 'miley_wrong_questions_v664';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24347,6 +24347,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A)乙為非歐姆式導體；(B)甲電流為 3A 時，電壓為 6V，乙電流為 3A 時，電壓為 2V，總電壓應為 8V；(C)甲電壓為 4V 時，電流為 2A，乙電壓為 4V 時，電流為 15A，總電流為 17A。",
     "solution": "(A)乙為非歐姆式導體；(B)甲電流為 3A 時，電壓為 6V，乙電流為 3A 時，電壓為 2V，總電壓應為 8V；(C)甲電壓為 4V 時，電流為 2A，乙電壓為 4V 時，電流為 15A，總電流為 17A。",
     "diagramUrl": "assets/questions/q_sci_phys_ohmic_nonohmic_iv_curve_714.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_variable_resistor_fuel_gauge_715",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／可變電阻與槓桿油量表應用",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【看清楚電線從哪一端接進 R！】：電源線從可變電阻 R 的「下端」接入，所以接觸點越往「上移」，電流經過的電阻線長度越長 → 電阻越大 → 電流減少！同時槓桿左端浮標往「下」掉（油面降低）。",
+    "stem": "如圖是汽車上一種自動測定油箱內油面高低的裝置。R 是滑動式電阻器，指針與 R 接觸點不同，電阻值就不一樣，它的金屬滑片是槓桿的一端，從油量表（由電流計改裝而成）指針所示的刻度，就可以知道油箱內油面的高度，則當滑動式電阻器的 R 接觸點上移時（如圖虛線所示），下列變化何者正確？\n\n○ (A) 電路中的電流減少，油箱油面降低\n○ (B) 電路中的電流增加，油箱油面降低\n○ (C) 電路中的電流減少，油箱油面上升\n○ (D) 電路中的電流增加，油箱油面上升",
+    "answer": "(A) 電路中的電流減少，油箱油面降低",
+    "explanation": "油料減少時浮標下降，所以滑動式電阻器的金屬滑片上移，電阻值增加，電路電流減少。故選(A)。",
+    "solution": "油料減少時浮標下降，所以滑動式電阻器的金屬滑片上移，電阻值增加，電路電流減少。故選(A)。",
+    "diagramUrl": "assets/questions/q_sci_phys_variable_resistor_fuel_gauge_715.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
