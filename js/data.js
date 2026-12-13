@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v657';
+const STORAGE_KEY = 'miley_wrong_questions_v658';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24167,6 +24167,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "並聯時各燈泡電壓與總電壓相同，根據公式 V／I＝R，6／I＝2，I＝3 安培。",
     "solution": "並聯時各燈泡電壓與總電壓相同，根據公式 V／I＝R，6／I＝2，I＝3 安培。",
     "diagramUrl": "assets/questions/q_sci_phys_parallel_ohms_law_2ohm_708.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_battery_series_current_resistance_709",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／電池串聯對電流與燈泡電阻的影響",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【電池串聯增加電壓與電流，不改變燈泡電阻】：燈泡相同代表電阻相同（R₁＝R₂）；右圖串聯 3 顆電池電壓是左圖的 3 倍，故電流 I₂＞I₁，但電阻不隨電壓改變。",
+    "stem": "如圖所示，電路中每個燈泡、電池皆相同，則兩電路的電流大小 I₁、I₂，以及所測得的燈泡電阻 R₁、R₂ 的關係為何？\n\n○ (A) I₁＝I₂，R₁＝R₂\n○ (B) I₁＜I₂，R₁＜R₂\n○ (C) I₁＝I₂，R₁＜R₂\n○ (D) I₁＜I₂，R₁＝R₂。",
+    "answer": "(D) I₁＜I₂，R₁＝R₂",
+    "explanation": "設每個電池皆為 1 V，每個燈泡皆為 1Ω，則 I₁＝1 A，I₂＝3 A，I₁＜I₂，R₁＝R₂＝1Ω。",
+    "solution": "設每個電池皆為 1 V，每個燈泡皆為 1Ω，則 I₁＝1 A，I₂＝3 A，I₁＜I₂，R₁＝R₂＝1Ω。",
+    "diagramUrl": "assets/questions/q_sci_phys_battery_series_current_resistance_709.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
