@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v649';
+const STORAGE_KEY = 'miley_wrong_questions_v650';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23927,6 +23927,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "2 顆電池串聯總電壓 Vac＝3.0 V，故單顆電池 Vab＝1.5 V。\n3 顆相同燈泡串聯平分總電壓，每顆燈泡電壓 Vfe＝Ved＝3.0÷3＝1.0 V；Vfc＝總電壓＝3.0 V，故選(C)。",
     "solution": "2 顆電池串聯總電壓 Vac＝3.0 V，故單顆電池 Vab＝1.5 V。\n3 顆相同燈泡串聯平分總電壓，每顆燈泡電壓 Vfe＝Ved＝3.0÷3＝1.0 V；Vfc＝總電壓＝3.0 V，故選(C)。",
     "diagramUrl": "assets/questions/q_sci_phys_series_voltage_bulbs_700.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_voltmeter_bulb_connection_701",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／伏特計並聯與燈泡兩極正確接法",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【燈泡兩極＋伏特計並聯】：燈泡必須一條接「側邊螺紋金屬殼」、一條接「底部金屬接點」才算接通；(A) 兩條線都接在底部接點形成短路不亮！伏特計則須「並聯」燈泡且「＋」接正極、「－」接負極。",
+    "stem": "一燈泡與電池相連接，欲以伏特計測量燈泡兩端的電壓時，下列哪一種接法是正確的？（對照附圖：上圖為 (A)、下圖為 (B)）\n\n○ (A) 如附圖上圖：兩條導線皆接於燈泡底部接點\n○ (B) 如附圖下圖：導線分別接於燈泡底部與側邊金屬殼，伏特計並聯且正負極相符",
+    "answer": "(B) 如附圖下圖：導線分別接於燈泡底部與側邊金屬殼，伏特計並聯且正負極相符",
+    "explanation": "燈泡須一條線接側邊螺紋金屬殼、另一條接底部金屬接點才能形成通路發亮；且伏特計須與燈泡並聯、正極接電池正極、負極接電池負極，(A) 兩條線皆接底部接點未形成正確通路，故選(B)。",
+    "solution": "燈泡須一條線接側邊螺紋金屬殼、另一條接底部金屬接點才能形成通路發亮；且伏特計須與燈泡並聯、正極接電池正極、負極接電池負極，(A) 兩條線皆接底部接點未形成正確通路，故選(B)。",
+    "diagramUrl": "assets/questions/q_sci_phys_voltmeter_bulb_connection_701.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
