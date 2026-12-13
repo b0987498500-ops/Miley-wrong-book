@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v654';
+const STORAGE_KEY = 'miley_wrong_questions_v655';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24076,6 +24076,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 導線所接的電壓",
     "explanation": "在固定溫度下，金屬導線的電阻大小只與「材質、長度、截面積」有關（越長電阻越大、越粗截面積越大電阻越小），與外加的電壓、電流大小無關（歐姆定律 V/I＝定值），故選(D)。",
     "solution": "在固定溫度下，金屬導線的電阻大小只與「材質、長度、截面積」有關（越長電阻越大、越粗截面積越大電阻越小），與外加的電壓、電流大小無關（歐姆定律 V/I＝定值），故選(D)。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_resistance_definition_ratio_706",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／電阻的科學定義（R＝V/I）",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【電阻的定量定義＝V/I】：口語上常把電阻形容成「對電流的阻力」，但在理化科學定義中，電阻 R 明確定義為「電壓 V 與電流 I 的比值」（R＝V/I，單位：歐姆 Ω）。",
+    "stem": "下列何者是電阻的最佳定義？\n\n○ (A) 電阻就是電路中電流阻力的大小\n○ (B) 電阻就是電路中電壓與電流的比值\n○ (C) 電阻就是電路中燈泡明暗程度的表現\n○ (D) 電阻就是電路中燈泡對電流阻力的大小。",
+    "answer": "(B) 電阻就是電路中電壓與電流的比值",
+    "explanation": "電阻定義為電路中電壓與電流的比值。",
+    "solution": "電阻定義為電路中電壓與電流的比值。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
