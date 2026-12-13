@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v665';
+const STORAGE_KEY = 'miley_wrong_questions_v666';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24407,6 +24407,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "兩電鈴須採並聯，且各自與「對方的開關 S」串聯成獨立迴路：\n(C) 圖中，藥局開關 S 與賭場電鈴串聯、賭場開關 S 與藥局電鈴串聯，兩迴路並聯電源，按下任一方開關皆只讓對方電鈴響起，故選(C)。",
     "solution": "兩電鈴須採並聯，且各自與「對方的開關 S」串聯成獨立迴路：\n(C) 圖中，藥局開關 S 與賭場電鈴串聯、賭場開關 S 與藥局電鈴串聯，兩迴路並聯電源，按下任一方開關皆只讓對方電鈴響起，故選(C)。",
     "diagramUrl": "assets/questions/q_sci_phys_two_way_bell_circuit_716.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_light_sound_series_switches_717",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／光控與聲控開關串聯邏輯電路設計",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【兩個條件「同時成立」才亮＝串聯！】：只有「晚上」且「有聲音」同時成立才亮，兩個開關必須串聯；並聯則是「只要其中一個成立」就亮（例如白天有聲音也會亮）。",
+    "stem": "夜間的校門口通常僅有少數人經過，若整晚亮著燈則浪費電能。為了節約能源，阿傑老師利用光控開關及聲控開關組合成一個電路，使燈的明滅滿足附圖的要求。其中光控開關電路在晚上才成通路，則下列選項中哪一個電路可以達成此一任務？（對照附圖上方條件與下方四圖：(A) 左上、(B) 右上、(C) 左下、(D) 右下）\n\n○ (A) 如附圖左上 (A)\n○ (B) 如附圖右上 (B)\n○ (C) 如附圖左下 (C)\n○ (D) 如附圖右下 (D)",
+    "answer": "(B) 如附圖右上 (B)",
+    "explanation": "附圖要求「晚上（光控通路）」與「有聲音（聲控通路）」必須同時成立燈才亮，故光控開關、聲控開關與電燈三者須採「串聯」接法。(B) 中三者串聯，(C) 兩開關並聯只要任一成立就亮，(A)(D) 閉合任一開關將造成電源短路，故選(B)。",
+    "solution": "附圖要求「晚上（光控通路）」與「有聲音（聲控通路）」必須同時成立燈才亮，故光控開關、聲控開關與電燈三者須採「串聯」接法。(B) 中三者串聯，(C) 兩開關並聯只要任一成立就亮，(A)(D) 閉合任一開關將造成電源短路，故選(B)。",
+    "diagramUrl": "assets/questions/q_sci_phys_light_sound_series_switches_717.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
