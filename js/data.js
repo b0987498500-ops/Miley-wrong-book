@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v661';
+const STORAGE_KEY = 'miley_wrong_questions_v662';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24287,6 +24287,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "電阻與導體長度成正比，金屬條長度剪掉一半，電阻 R 變為原來的 1/2。\n因為電壓 V 不變，由 I＝V/R 知電流與電阻成反比，故電流變為原來的 2 倍：0.2×2＝0.4 安培，選(D)。",
     "solution": "電阻與導體長度成正比，金屬條長度剪掉一半，電阻 R 變為原來的 1/2。\n因為電壓 V 不變，由 I＝V/R 知電流與電阻成反比，故電流變為原來的 2 倍：0.2×2＝0.4 安培，選(D)。",
     "diagramUrl": "assets/questions/q_sci_phys_metal_rod_half_length_current_712.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_nichrome_length_resistance_table_713",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "計算粗心",
+    "concept": "自然／理化／九上／鎳鉻絲電阻與長度成正比及歐姆定律（94年基測II）",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【先用已知的「乙」算出電阻與長度的比例】：乙的 R＝2.7÷0.3＝9 Ω，對應 15 cm（每 5 cm 就是 3 Ω）！知道比例後，丙（6 Ω → 10 cm）和甲（5 cm → 3 Ω → Y＝3.6÷3＝1.2 A）就能直接秒算。",
+    "stem": "坤舜做電學實驗，將結果驗算後，確定甲、乙及丙三條粗細相同的鎳鉻絲之電阻與其長度成正比。三天後，坤舜撰寫報告時，發現遺漏了 X、Y 兩個數據，如表所示，則下列哪一組數據是 X、Y 最合理的數值？〔94.基測 II〕\n\n○ (A) X＝2.5 cm，Y＝0.4 A\n○ (B) X＝10 cm，Y＝1.2 A\n○ (C) X＝30 cm，Y＝0.6 A\n○ (D) X＝40 cm，Y＝0.8 A。",
+    "answer": "(B) X＝10 cm，Y＝1.2 A",
+    "explanation": "由乙求電阻 R乙＝2.7÷0.3＝9 Ω（15 cm 對應 9 Ω，即每 5 cm 為 3 Ω）。\n丙：R丙＝3.0÷0.5＝6 Ω，故長度 X＝10 cm。\n甲：5 cm 對應 R甲＝3 Ω，故電流 Y＝3.6÷3＝1.2 A，選(B)。",
+    "solution": "由乙求電阻 R乙＝2.7÷0.3＝9 Ω（15 cm 對應 9 Ω，即每 5 cm 為 3 Ω）。\n丙：R丙＝3.0÷0.5＝6 Ω，故長度 X＝10 cm。\n甲：5 cm 對應 R甲＝3 Ω，故電流 Y＝3.6÷3＝1.2 A，選(B)。",
+    "diagramUrl": "assets/questions/q_sci_phys_nichrome_length_resistance_table_713.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
