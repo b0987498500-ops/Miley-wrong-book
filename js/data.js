@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v648';
+const STORAGE_KEY = 'miley_wrong_questions_v649';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23897,6 +23897,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "金屬導線中只有負電自由電子（⊖）能移動，正電粒子（⊕）固定不動。圖中電池負極在右（短粗線），電子由負極流出經 B 向上往 A 移動，故選(B)。",
     "solution": "金屬導線中只有負電自由電子（⊖）能移動，正電粒子（⊕）固定不動。圖中電池負極在右（短粗線），電子由負極流出經 B 向上往 A 移動，故選(B)。",
     "diagramUrl": "assets/questions/q_sci_phys_electron_flow_wire_699.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_series_voltage_bulbs_700",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／串聯電路電池與燈泡電壓分配",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【串聯電壓＝各部分相加】：2 顆相同電池串聯（3.0 V）每顆 1.5 V；3 顆相同燈泡串聯則平分總電壓，每顆 3.0÷3＝1.0 V，而非 1.5 V！另 f 與 a 同導線、c 與最右端同導線，故 Vfc＝Vac＝3.0 V。",
+    "stem": "如附圖，電路中每個電池、每個燈泡皆相同，若已知 Vac＝3.0V，則下列各兩點間的電壓何者錯誤？\n\n○ (A) Vab＝1.5V\n○ (B) Vfe＝1.0V\n○ (C) Ved＝1.5V\n○ (D) Vfc＝3.0V。",
+    "answer": "(C) Ved＝1.5V",
+    "explanation": "2 顆電池串聯總電壓 Vac＝3.0 V，故單顆電池 Vab＝1.5 V。\n3 顆相同燈泡串聯平分總電壓，每顆燈泡電壓 Vfe＝Ved＝3.0÷3＝1.0 V；Vfc＝總電壓＝3.0 V，故選(C)。",
+    "solution": "2 顆電池串聯總電壓 Vac＝3.0 V，故單顆電池 Vab＝1.5 V。\n3 顆相同燈泡串聯平分總電壓，每顆燈泡電壓 Vfe＝Ved＝3.0÷3＝1.0 V；Vfc＝總電壓＝3.0 V，故選(C)。",
+    "diagramUrl": "assets/questions/q_sci_phys_series_voltage_bulbs_700.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,

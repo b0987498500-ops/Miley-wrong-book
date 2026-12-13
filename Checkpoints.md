@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.42] - 2026-12-13
+- **新增收錄自然/理化科九上串聯電路電池與燈泡電壓分配考題 (Q700，總題數達到 803 題)**：
+  - **Q700**：2 顆相同電池串聯總電壓 `Vac＝3.0 V`（單顆 1.5 V），3 顆相同燈泡串聯平分總電壓，每顆燈泡 `Vfe＝Ved＝1.0 V`，故 `(C) Ved＝1.5V` 錯誤，歸類至 `2026-12-14`「九上」進度範圍。
+  - **自然科極簡規範與附圖處理**：解析嚴格控制在 96 字，裁切乾淨電路示意圖存檔至 `assets/questions/q_sci_phys_series_voltage_bulbs_700.png`。
+- **快取與版本更新**：`miley-pwa-cache-v6.11`、SW `v=422`、`STORAGE_KEY` 與腳本參數 `v649`。
+
 ## [v6.41] - 2026-12-13
 - **修復草稿區畫筆第一筆消失且誤觸顯示解答問題**：
   - **根因修復**：在 `#main-flashcard` 點擊事件中明確排除 `scratchpad-active` 狀態與 `#scratchpad-canvas` 畫布點擊，並在畫布 `click`／`mousedown`／`touchstart`／`mouseup`／`touchend` 事件加上 `e.stopPropagation()`，徹底防止畫畫後冒泡觸發 `revealAnswer()` 展開解答而導致畫布高度重排或第一筆消失。
