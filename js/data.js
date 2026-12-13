@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v646';
+const STORAGE_KEY = 'miley_wrong_questions_v647';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23837,6 +23837,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "c 僅能測到通過電器的電流，b、d 僅能測到另一電器的電流。",
     "solution": "c 僅能測到通過電器的電流，b、d 僅能測到另一電器的電流。",
     "diagramUrl": "assets/questions/q_sci_phys_ammeter_total_current_697.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_ammeter_reading_50ma_698",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／安培計接線柱與刻度讀數換算",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【負接頭決定滿刻度上限】：接 50 mA 柱時，面板最大數字「5」就代表 50 mA（放大 10 倍），因此指針指在 3 就是 30 mA；千萬別直接看成 3 mA 或 3 A！",
+    "stem": "如圖(一)，a 接點接在 50 mA 柱，b 接點接在「＋」柱，此時指針偏轉如圖(二)，則流過燈泡的電流大小為何？\n\n○ (A) 3 mA\n○ (B) 30 mA\n○ (C) 300 mA\n○ (D) 3 A。",
+    "answer": "(B) 30 mA",
+    "explanation": "接在 50 mA 柱代表滿刻度（面板 5 的位置）為 50 mA，故面板刻度 1 格＝10 mA。指針指在 3，電流為 3×10＝30 mA，故選(B)。",
+    "solution": "接在 50 mA 柱代表滿刻度（面板 5 的位置）為 50 mA，故面板刻度 1 格＝10 mA。指針指在 3，電流為 3×10＝30 mA，故選(B)。",
+    "diagramUrl": "assets/questions/q_sci_phys_ammeter_reading_50ma_698.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
