@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v651';
+const STORAGE_KEY = 'miley_wrong_questions_v652';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23987,6 +23987,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A)導電時，導線內的電子是由低電位流向高電位。",
     "solution": "(A)導電時，導線內的電子是由低電位流向高電位。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_series_voltage_ac_18v_703",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／串聯電路分壓與總電壓計算",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【串聯每顆相同燈泡平分電壓】：ac 間共有 2 顆相同燈泡（18 V），故每顆燈泡分得 9 V（ab＝bc＝ce＝9 V）；電源 de 間共串聯 3 顆燈泡的總電壓＝9×3＝27 V！",
+    "stem": "如圖所示的電路圖，每個燈泡及電池皆相同，若圖中 ac 間的電壓為 18 V，請問下列何者正確？\n\n○ (A) ab 間的電壓為 4.5 V\n○ (B) bc 間的電壓為 18 V\n○ (C) de 間的電壓為 9 V\n○ (D) ce 間的電壓為 9 V。",
+    "answer": "(D) ce 間的電壓為 9 V",
+    "explanation": "(A) ab 間的電壓為 9 V；(B) bc 間的電壓為 9 V；(C) de 間的電壓為 27 V。",
+    "solution": "(A) ab 間的電壓為 9 V；(B) bc 間的電壓為 9 V；(C) de 間的電壓為 27 V。",
+    "diagramUrl": "assets/questions/q_sci_phys_series_voltage_ac_18v_703.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
