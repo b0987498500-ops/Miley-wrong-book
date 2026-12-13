@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v659';
+const STORAGE_KEY = 'miley_wrong_questions_v660';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24227,6 +24227,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "Q 點在主幹道，故總電流 I₂＝3 A；P 點在甲分支，故 I甲＝I₁＝2 A。\n因此流經乙的電流 I乙＝3－2＝1 A。\n甲、乙並聯電壓皆為 6 V，故 R甲＝6÷2＝3 Ω，R乙＝6÷1＝6 Ω，R甲：R乙＝3：6＝1：2，選(A)。",
     "solution": "Q 點在主幹道，故總電流 I₂＝3 A；P 點在甲分支，故 I甲＝I₁＝2 A。\n因此流經乙的電流 I乙＝3－2＝1 A。\n甲、乙並聯電壓皆為 6 V，故 R甲＝6÷2＝3 Ω，R乙＝6÷1＝6 Ω，R甲：R乙＝3：6＝1：2，選(A)。",
     "diagramUrl": "assets/questions/q_sci_phys_parallel_current_ratio_cap103_710.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_parallel_three_resistors_current_ratio_711",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "計算粗心",
+    "concept": "自然／理化／九上／並聯電阻反比求電流連比",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【三項反比要取倒數比，不是直接倒過來寫！】：1：2：3 的反比是 1/1：1/2：1/3＝6：3：2，千萬別直接寫成 3：2：1！",
+    "stem": "將電阻比為 1：2：3 之三根電阻並聯後，接於電池兩極時，流經每根電阻線電流比為何？\n\n○ (A) 1：2：3\n○ (B) 3：2：1\n○ (C) 6：3：2\n○ (D) 2：3：6",
+    "answer": "(C) 6：3：2",
+    "explanation": "並聯電壓相同，依照 V＝IR，I、R 成反比，電阻比為 1：2：3，則電流比為 6：3：2。",
+    "solution": "並聯電壓相同，依照 V＝IR，I、R 成反比，電阻比為 1：2：3，則電流比為 6：3：2。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
