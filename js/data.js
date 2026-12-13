@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v662';
+const STORAGE_KEY = 'miley_wrong_questions_v663';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24317,6 +24317,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "由乙求電阻 R乙＝2.7÷0.3＝9 Ω（15 cm 對應 9 Ω，即每 5 cm 為 3 Ω）。\n丙：R丙＝3.0÷0.5＝6 Ω，故長度 X＝10 cm。\n甲：5 cm 對應 R甲＝3 Ω，故電流 Y＝3.6÷3＝1.2 A，選(B)。",
     "solution": "由乙求電阻 R乙＝2.7÷0.3＝9 Ω（15 cm 對應 9 Ω，即每 5 cm 為 3 Ω）。\n丙：R丙＝3.0÷0.5＝6 Ω，故長度 X＝10 cm。\n甲：5 cm 對應 R甲＝3 Ω，故電流 Y＝3.6÷3＝1.2 A，選(B)。",
     "diagramUrl": "assets/questions/q_sci_phys_nichrome_length_resistance_table_713.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_ohmic_nonohmic_iv_curve_714",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／歐姆式與非歐姆式導體 I-V 曲線及串並聯判讀",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【非歐姆式導體直接查曲線圖！】：圖(二)乙是曲線（非歐姆式導體），不能套用固定電阻值！串聯看「相同電流 I」把兩者電壓相加；並聯看「相同電壓 V」把兩者電流相加。",
+    "stem": "附圖(一)、(二)是甲、乙兩電阻的電壓電流關係曲線圖，則下列敘述何者正確？\n\n○ (A) 乙遵守歐姆定律\n○ (B) 圖(三)中，安培計讀數為 3A，則電池之電壓為 6V\n○ (C) 圖(四)中，電池電壓為 4V，則安培計讀數為 17A\n○ (D) 圖(四)中，安培計的接法錯誤",
+    "answer": "(C) 圖(四)中，電池電壓為 4V，則安培計讀數為 17A",
+    "explanation": "(A)乙為非歐姆式導體；(B)甲電流為 3A 時，電壓為 6V，乙電流為 3A 時，電壓為 2V，總電壓應為 8V；(C)甲電壓為 4V 時，電流為 2A，乙電壓為 4V 時，電流為 15A，總電流為 17A。",
+    "solution": "(A)乙為非歐姆式導體；(B)甲電流為 3A 時，電壓為 6V，乙電流為 3A 時，電壓為 2V，總電壓應為 8V；(C)甲電壓為 4V 時，電流為 2A，乙電壓為 4V 時，電流為 15A，總電流為 17A。",
+    "diagramUrl": "assets/questions/q_sci_phys_ohmic_nonohmic_iv_curve_714.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
