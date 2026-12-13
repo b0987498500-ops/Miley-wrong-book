@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.41] - 2026-12-13
+- **修復草稿區畫筆第一筆消失且誤觸顯示解答問題**：
+  - **根因修復**：在 `#main-flashcard` 點擊事件中明確排除 `scratchpad-active` 狀態與 `#scratchpad-canvas` 畫布點擊，並在畫布 `click`／`mousedown`／`touchstart`／`mouseup`／`touchend` 事件加上 `e.stopPropagation()`，徹底防止畫畫後冒泡觸發 `revealAnswer()` 展開解答而導致畫布高度重排或第一筆消失。
+  - **輕點記號強化**：在 `startDraw` 落下起點時立即繪製極微圓點並確認畫布尺寸就緒，確保單純輕點做記號或第一筆畫線都能完整保留在題目上。
+- **快取與版本更新**：`miley-pwa-cache-v6.10`、SW `v=421`、`review.js?v=228`。
+
 ## [v6.40] - 2026-12-13
 - **開啟新週次 `2026-12-14` 並同步調整今日題目歸屬 (Q697～Q699，總題數達到 802 題)**：
   - **週次遷移**：依使用者指示將今日（2026-12-13）收錄的 Q697、Q698 調整至下週 `2026-12-14` 資料夾。

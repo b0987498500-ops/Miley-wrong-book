@@ -160,7 +160,9 @@ window.ReviewModule = {
     const mainCard = document.getElementById('main-flashcard');
     if (mainCard) {
       mainCard.addEventListener('click', (e) => {
-        if (e.target.closest('#fc-diagram-container') || 
+        if (mainCard.classList.contains('scratchpad-active') ||
+            e.target.closest('#scratchpad-canvas') ||
+            e.target.closest('#fc-diagram-container') || 
             e.target.closest('.fc-interactive-options') || 
             e.target.closest('.fc-option-card') || 
             e.target.closest('.card-action-bar') || 
@@ -2280,15 +2282,25 @@ window.ReviewModule = {
       // Allow 2-finger touch scroll or non-primary touches
       if (e.touches && e.touches.length > 1) return;
       if (e.cancelable) e.preventDefault();
+      e.stopPropagation();
+      if (canvas.width === 0 || canvas.height === 0) {
+        self.resizeCanvas();
+      }
       drawing = true;
       self.saveScratchState();
       const pos = getCanvasCoords(e);
       applyDrawStyle();
       self.scratchCtx.beginPath();
       self.scratchCtx.moveTo(pos.x, pos.y);
+      // Render a dot immediately so single taps/short marks always stay visible
+      self.scratchCtx.lineTo(pos.x + 0.01, pos.y + 0.01);
+      self.scratchCtx.stroke();
+      self.scratchCtx.beginPath();
+      self.scratchCtx.moveTo(pos.x, pos.y);
     };
 
     const stopDraw = (e) => {
+      if (e) e.stopPropagation();
       if (drawing) {
         drawing = false;
         self.scratchCtx.beginPath();
@@ -2300,6 +2312,7 @@ window.ReviewModule = {
       if (!drawing) return;
       if (e.touches && e.touches.length > 1) return;
       if (e.cancelable) e.preventDefault();
+      e.stopPropagation();
       const pos = getCanvasCoords(e);
 
       applyDrawStyle();
@@ -2310,6 +2323,10 @@ window.ReviewModule = {
       self.scratchCtx.moveTo(pos.x, pos.y);
     };
 
+    canvas.onclick = (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+    };
     canvas.onmousedown = startDraw;
     canvas.onmouseup = stopDraw;
     canvas.onmousemove = draw;
