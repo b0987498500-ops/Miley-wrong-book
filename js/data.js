@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v660';
+const STORAGE_KEY = 'miley_wrong_questions_v661';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24257,6 +24257,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "並聯電壓相同，依照 V＝IR，I、R 成反比，電阻比為 1：2：3，則電流比為 6：3：2。",
     "solution": "並聯電壓相同，依照 V＝IR，I、R 成反比，電阻比為 1：2：3，則電流比為 6：3：2。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_metal_rod_half_length_current_712",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／導線長度減半對電阻與電流的影響",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【長度減半 → 電阻減半 → 電流加倍】：同一材質、粗細相同的金屬條，電阻 R 與長度成正比；長度剪掉一半，R 變成 1/2。在相同電壓 V 下，I＝V/R，故電流變為原來的 2 倍！",
+    "stem": "取金屬棒連接電路如附圖所示，已知電池電壓 3 V，安培計讀數為 0.2 安培，且導線無電阻，若將金屬條長度剪掉一半再接回，安培計讀數應為何？\n\n○ (A) 0.1 安培\n○ (B) 0.2 安培\n○ (C) 0.3 安培\n○ (D) 0.4 安培。",
+    "answer": "(D) 0.4 安培",
+    "explanation": "電阻與導體長度成正比，金屬條長度剪掉一半，電阻 R 變為原來的 1/2。\n因為電壓 V 不變，由 I＝V/R 知電流與電阻成反比，故電流變為原來的 2 倍：0.2×2＝0.4 安培，選(D)。",
+    "solution": "電阻與導體長度成正比，金屬條長度剪掉一半，電阻 R 變為原來的 1/2。\n因為電壓 V 不變，由 I＝V/R 知電流與電阻成反比，故電流變為原來的 2 倍：0.2×2＝0.4 安培，選(D)。",
+    "diagramUrl": "assets/questions/q_sci_phys_metal_rod_half_length_current_712.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
