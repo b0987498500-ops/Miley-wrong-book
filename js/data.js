@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v650';
+const STORAGE_KEY = 'miley_wrong_questions_v651';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23957,6 +23957,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "燈泡須一條線接側邊螺紋金屬殼、另一條接底部金屬接點才能形成通路發亮；且伏特計須與燈泡並聯、正極接電池正極、負極接電池負極，(A) 兩條線皆接底部接點未形成正確通路，故選(B)。",
     "solution": "燈泡須一條線接側邊螺紋金屬殼、另一條接底部金屬接點才能形成通路發亮；且伏特計須與燈泡並聯、正極接電池正極、負極接電池負極，(A) 兩條線皆接底部接點未形成正確通路，故選(B)。",
     "diagramUrl": "assets/questions/q_sci_phys_voltmeter_bulb_connection_701.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_voltage_current_electron_potential_702",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／電子流與電流高低電位方向比較",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【電流：高→低；電子流：低→高】：正極是高電位、負極是低電位！電流由正極流向負極（高電位→低電位）；帶負電的電子流則相反，由負極流向正極（低電位→高電位）。",
+    "stem": "關於電壓及電流的敘述，下列何者錯誤？\n\n○ (A) 導電時，導線內的電子是由高電位處流到低電位處\n○ (B) 測量電壓大小時，使用伏特計，且與欲測的線路並聯\n○ (C) 測量電流大小時，使用安培計，且與欲測的線路串聯\n○ (D) 導電時，導線內的電子是由電池的負極端流向電池的正極端。",
+    "answer": "(A) 導電時，導線內的電子是由高電位處流到低電位處",
+    "explanation": "(A)導電時，導線內的電子是由低電位流向高電位。",
+    "solution": "(A)導電時，導線內的電子是由低電位流向高電位。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
