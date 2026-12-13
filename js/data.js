@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v653';
+const STORAGE_KEY = 'miley_wrong_questions_v654';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24047,6 +24047,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "按下所有開關（K₁～K₄ 皆接通）時，左半部 K₁ 接通使 L₁、L₂、L₃ 全部短路；右半部 K₄ 接通使 L₄ 短路。電流全走無電阻導線（電源直接短路），故無任何燈泡發光，選(D)。",
     "solution": "按下所有開關（K₁～K₄ 皆接通）時，左半部 K₁ 接通使 L₁、L₂、L₃ 全部短路；右半部 K₄ 接通使 L₄ 短路。電流全走無電阻導線（電源直接短路），故無任何燈泡發光，選(D)。",
     "diagramUrl": "assets/questions/q_sci_phys_short_circuit_switches_704.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_resistance_factors_voltage_705",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／影響金屬導線電阻大小的因素",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【電阻是導線本身的屬性】：R＝V/I 只是計算方式，並不代表電阻會隨電壓變大而變大！定溫下歐姆導體電阻只看「材質、長度、截面積」，與電壓、電流無關。",
+    "stem": "若金屬導線的溫度維持在某一固定溫度，則此金屬導線之電阻大小和下列何者無關？\n\n○ (A) 導線的材質\n○ (B) 導線的截面積\n○ (C) 導線的長短\n○ (D) 導線所接的電壓。",
+    "answer": "(D) 導線所接的電壓",
+    "explanation": "在固定溫度下，金屬導線的電阻大小只與「材質、長度、截面積」有關（越長電阻越大、越粗截面積越大電阻越小），與外加的電壓、電流大小無關（歐姆定律 V/I＝定值），故選(D)。",
+    "solution": "在固定溫度下，金屬導線的電阻大小只與「材質、長度、截面積」有關（越長電阻越大、越粗截面積越大電阻越小），與外加的電壓、電流大小無關（歐姆定律 V/I＝定值），故選(D)。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
