@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v656';
+const STORAGE_KEY = 'miley_wrong_questions_v657';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24137,6 +24137,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "串聯電路只有一條路徑，故處處電流相等（I＝I₁＝I₂）；電源總電壓則由各電器分擔相加（V＝V₁＋V₂）。",
     "solution": "串聯電路只有一條路徑，故處處電流相等（I＝I₁＝I₂）；電源總電壓則由各電器分擔相加（V＝V₁＋V₂）。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_parallel_ohms_law_2ohm_708",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／並聯電路電壓與歐姆定律計算",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【並聯直接用總電壓算】：並聯時每個分支兩端電壓都等於電源電壓（6 V），不需要先求總電阻！直接用 I＝V/R＝6÷2＝3 安培即可秒殺！",
+    "stem": "符合歐姆定律的兩燈泡，以並聯方式連接成附圖的電路，則流經 2Ω 燈泡的電流大小為何？\n\n○ (A) 3 安培\n○ (B) 6 安培\n○ (C) 9 安培\n○ (D) 12 安培。",
+    "answer": "(A) 3 安培",
+    "explanation": "並聯時各燈泡電壓與總電壓相同，根據公式 V／I＝R，6／I＝2，I＝3 安培。",
+    "solution": "並聯時各燈泡電壓與總電壓相同，根據公式 V／I＝R，6／I＝2，I＝3 安培。",
+    "diagramUrl": "assets/questions/q_sci_phys_parallel_ohms_law_2ohm_708.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
