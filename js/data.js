@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v652';
+const STORAGE_KEY = 'miley_wrong_questions_v653';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24017,6 +24017,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A) ab 間的電壓為 9 V；(B) bc 間的電壓為 9 V；(C) de 間的電壓為 27 V。",
     "solution": "(A) ab 間的電壓為 9 V；(B) bc 間的電壓為 9 V；(C) de 間的電壓為 27 V。",
     "diagramUrl": "assets/questions/q_sci_phys_series_voltage_ac_18v_703.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_short_circuit_switches_704",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／開關接通與電路短路判斷",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【電流優先走零電阻空導線（短路）】：按下所有開關時，左半部與 L₁、L₂、L₃ 並聯的 K₁ 導線電阻為零，右半部與 L₄ 並聯的 K₄ 導線電阻也為零，電流全部繞過燈泡走空導線，四顆燈泡全都不會亮！",
+    "stem": "小翰做電學實驗，設計的電路如下圖所示。假設導線的電阻為零，若按下所有開關時，電路中哪些燈泡會亮？\n\n○ (A) L₁、L₄\n○ (B) L₄\n○ (C) L₁、L₂、L₃\n○ (D) 無任何燈泡發光",
+    "answer": "(D) 無任何燈泡發光",
+    "explanation": "按下所有開關（K₁～K₄ 皆接通）時，左半部 K₁ 接通使 L₁、L₂、L₃ 全部短路；右半部 K₄ 接通使 L₄ 短路。電流全走無電阻導線（電源直接短路），故無任何燈泡發光，選(D)。",
+    "solution": "按下所有開關（K₁～K₄ 皆接通）時，左半部 K₁ 接通使 L₁、L₂、L₃ 全部短路；右半部 K₄ 接通使 L₄ 短路。電流全走無電阻導線（電源直接短路），故無任何燈泡發光，選(D)。",
+    "diagramUrl": "assets/questions/q_sci_phys_short_circuit_switches_704.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
