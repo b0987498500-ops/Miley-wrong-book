@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v645';
+const STORAGE_KEY = 'miley_wrong_questions_v646';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23807,6 +23807,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "∵ a²－b²＝(a＋b)(a－b) 為奇數，\n∴ a＋b、a－b 必為奇數，\n⇒ a、b 必為一奇數、一偶數，\n⇒ ab 為偶數。故 (丙)(丁)(戊) 正確。",
     "solution": "∵ a²－b²＝(a＋b)(a－b) 為奇數，\n∴ a＋b、a－b 必為奇數，\n⇒ a、b 必為一奇數、一偶數，\n⇒ ab 為偶數。故 (丙)(丁)(戊) 正確。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-07",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_ammeter_total_current_697",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／安培計測量並聯電路總電流",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-07",
+    "mondayDates": [
+      "2026-12-07"
+    ],
+    "weekLabel": "2026-12-07 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【總電流＝主幹道】：測量並聯電路的總電流，安培計必須串接在「與電池相連的主幹道（分支前／匯合後）」位置 a；b、c、d 都位於分支上，只能測單一電器的分電流。",
+    "stem": "修明想測量附圖裝置的總電流，應將安培計接於圖中哪個位置才正確？\n\n○ (A) a\n○ (B) b\n○ (C) c\n○ (D) d。",
+    "answer": "(A) a",
+    "explanation": "c 僅能測到通過電器的電流，b、d 僅能測到另一電器的電流。",
+    "solution": "c 僅能測到通過電器的電流，b、d 僅能測到另一電器的電流。",
+    "diagramUrl": "assets/questions/q_sci_phys_ammeter_total_current_697.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
