@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v655';
+const STORAGE_KEY = 'miley_wrong_questions_v656';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24106,6 +24106,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 電阻就是電路中電壓與電流的比值",
     "explanation": "電阻定義為電路中電壓與電流的比值。",
     "solution": "電阻定義為電路中電壓與電流的比值。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_series_current_voltage_law_707",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／串聯電路的電流相等與電壓相加規律",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【串聯 vs. 並聯口訣】：串聯「電流處處相等、電壓相加」；並聯「電壓處處相等、電流相加」，千萬別背反了！",
+    "stem": "串聯電路中，流經各電器的 ______ 皆相等，所有電器的 ______ 之和等於電源的總 ______。（皆填電流、電壓或電阻）",
+    "answer": "電流；電壓；電壓",
+    "explanation": "串聯電路只有一條路徑，故處處電流相等（I＝I₁＝I₂）；電源總電壓則由各電器分擔相加（V＝V₁＋V₂）。",
+    "solution": "串聯電路只有一條路徑，故處處電流相等（I＝I₁＝I₂）；電源總電壓則由各電器分擔相加（V＝V₁＋V₂）。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
