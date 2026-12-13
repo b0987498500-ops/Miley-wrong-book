@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v658';
+const STORAGE_KEY = 'miley_wrong_questions_v659';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24197,6 +24197,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "設每個電池皆為 1 V，每個燈泡皆為 1Ω，則 I₁＝1 A，I₂＝3 A，I₁＜I₂，R₁＝R₂＝1Ω。",
     "solution": "設每個電池皆為 1 V，每個燈泡皆為 1Ω，則 I₁＝1 A，I₂＝3 A，I₁＜I₂，R₁＝R₂＝1Ω。",
     "diagramUrl": "assets/questions/q_sci_phys_battery_series_current_resistance_709.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_parallel_current_ratio_cap103_710",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／並聯主幹道與分支電流分配求電阻比（103年會考）",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【看清楚 Q 點在主幹道，不是乙分支！】：Q 點測得的是「總電流 3 A」，P 點測得的是甲的電流 2 A，所以流經乙的電流＝3－2＝1 A！並聯電壓相同時，電阻與電流成反比：R甲：R乙＝1：2。",
+    "stem": "一電路裝置如圖所示，電池的電壓為 6 V，電阻器甲與電阻器乙並聯，此時流經 P 點之電流 I₁ 為 2 A，流經 Q 點之電流 I₂ 為 3 A。若不計導線的電阻與電池內電阻，且電阻器皆符合歐姆定律，則甲、乙電阻值的比為下列何者？〔103.會考〕\n\n○ (A) 1：2\n○ (B) 2：1\n○ (C) 2：3\n○ (D) 3：2。",
+    "answer": "(A) 1：2",
+    "explanation": "Q 點在主幹道，故總電流 I₂＝3 A；P 點在甲分支，故 I甲＝I₁＝2 A。\n因此流經乙的電流 I乙＝3－2＝1 A。\n甲、乙並聯電壓皆為 6 V，故 R甲＝6÷2＝3 Ω，R乙＝6÷1＝6 Ω，R甲：R乙＝3：6＝1：2，選(A)。",
+    "solution": "Q 點在主幹道，故總電流 I₂＝3 A；P 點在甲分支，故 I甲＝I₁＝2 A。\n因此流經乙的電流 I乙＝3－2＝1 A。\n甲、乙並聯電壓皆為 6 V，故 R甲＝6÷2＝3 Ω，R乙＝6÷1＝6 Ω，R甲：R乙＝3：6＝1：2，選(A)。",
+    "diagramUrl": "assets/questions/q_sci_phys_parallel_current_ratio_cap103_710.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
