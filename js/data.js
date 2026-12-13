@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v647';
+const STORAGE_KEY = 'miley_wrong_questions_v648';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -23825,11 +23825,11 @@ const INITIAL_SEED_DATA = [
     "errorReason": "觀念不懂",
     "concept": "自然／理化／九上／安培計測量並聯電路總電流",
     "uploadDate": "2026-12-13",
-    "mondayDate": "2026-12-07",
+    "mondayDate": "2026-12-14",
     "mondayDates": [
-      "2026-12-07"
+      "2026-12-14"
     ],
-    "weekLabel": "2026-12-07 (最新週次)",
+    "weekLabel": "2026-12-14 (最新週次)",
     "isGuessedOrUnstable": false,
     "mistakeNote": "💡 易錯筆記【總電流＝主幹道】：測量並聯電路的總電流，安培計必須串接在「與電池相連的主幹道（分支前／匯合後）」位置 a；b、c、d 都位於分支上，只能測單一電器的分電流。",
     "stem": "修明想測量附圖裝置的總電流，應將安培計接於圖中哪個位置才正確？\n\n○ (A) a\n○ (B) b\n○ (C) c\n○ (D) d。",
@@ -23841,7 +23841,7 @@ const INITIAL_SEED_DATA = [
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
     "isArchived": false,
-    "nextReviewDate": "2026-12-07",
+    "nextReviewDate": "2026-12-14",
     "isReviewed": false,
     "reviewStatus": "unreviewed",
     "lastReviewDecision": null,
@@ -23855,11 +23855,11 @@ const INITIAL_SEED_DATA = [
     "errorReason": "觀念不懂",
     "concept": "自然／理化／九上／安培計接線柱與刻度讀數換算",
     "uploadDate": "2026-12-13",
-    "mondayDate": "2026-12-07",
+    "mondayDate": "2026-12-14",
     "mondayDates": [
-      "2026-12-07"
+      "2026-12-14"
     ],
-    "weekLabel": "2026-12-07 (最新週次)",
+    "weekLabel": "2026-12-14 (最新週次)",
     "isGuessedOrUnstable": false,
     "mistakeNote": "💡 易錯筆記【負接頭決定滿刻度上限】：接 50 mA 柱時，面板最大數字「5」就代表 50 mA（放大 10 倍），因此指針指在 3 就是 30 mA；千萬別直接看成 3 mA 或 3 A！",
     "stem": "如圖(一)，a 接點接在 50 mA 柱，b 接點接在「＋」柱，此時指針偏轉如圖(二)，則流過燈泡的電流大小為何？\n\n○ (A) 3 mA\n○ (B) 30 mA\n○ (C) 300 mA\n○ (D) 3 A。",
@@ -23871,7 +23871,37 @@ const INITIAL_SEED_DATA = [
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
     "isArchived": false,
-    "nextReviewDate": "2026-12-07",
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_electron_flow_wire_699",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／導線中自由電子流方向與帶正電粒子運動",
+    "uploadDate": "2026-12-13",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【只有自由電子會動】：金屬導線中帶正電的原子核（⊕）固定不動！帶負電的自由電子（⊖）則從電池負極（短粗線）出發，經由 B 向上流向 A 再回到正極（長線）。",
+    "stem": "附圖為電路及導線放大之示意圖。在燈泡發光期間，有關導線中帶電粒子的運動情形，下列何者正確？（⊕表示帶正電的粒子，⊖表示帶負電的自由電子）\n\n○ (A) ⊖不動，⊕向下\n○ (B) ⊖向上，⊕不動\n○ (C) ⊖向下，⊕不動\n○ (D) ⊖向上，⊕向下。",
+    "answer": "(B) ⊖向上，⊕不動",
+    "explanation": "金屬導線中只有負電自由電子（⊖）能移動，正電粒子（⊕）固定不動。圖中電池負極在右（短粗線），電子由負極流出經 B 向上往 A 移動，故選(B)。",
+    "solution": "金屬導線中只有負電自由電子（⊖）能移動，正電粒子（⊕）固定不動。圖中電池負極在右（短粗線），電子由負極流出經 B 向上往 A 移動，故選(B)。",
+    "diagramUrl": "assets/questions/q_sci_phys_electron_flow_wire_699.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
     "isReviewed": false,
     "reviewStatus": "unreviewed",
     "lastReviewDecision": null,
