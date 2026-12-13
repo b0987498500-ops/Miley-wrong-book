@@ -1,4 +1,4 @@
-const CACHE_NAME = 'miley-pwa-cache-v6.26';
+const CACHE_NAME = 'miley-pwa-cache-v6.27';
 
 const ASSETS_TO_CACHE = [
   './',

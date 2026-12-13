@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v664';
+const STORAGE_KEY = 'miley_wrong_questions_v665';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24377,6 +24377,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "油料減少時浮標下降，所以滑動式電阻器的金屬滑片上移，電阻值增加，電路電流減少。故選(A)。",
     "solution": "油料減少時浮標下降，所以滑動式電阻器的金屬滑片上移，電阻值增加，電路電流減少。故選(A)。",
     "diagramUrl": "assets/questions/q_sci_phys_variable_resistor_fuel_gauge_715.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_two_way_bell_circuit_716",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "自然/理化",
+    "errorReason": "觀念不懂",
+    "concept": "自然／理化／九上／雙向互傳電鈴並聯開關電路設計",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【各自控制對方的電鈴＝開關與對方電鈴串聯】：想讓賭場按 S 只響藥局鈴，就要把賭場 S 與藥局鈴串聯；藥局 S 與賭場鈴串聯，兩組再並聯電池（(C) 圖）；(D) 兩個 S 都在主幹道/同迴路會互相卡住。",
+    "stem": "警方破獲「假藥局、真賭場」的案件，歹徒為了掩飾所開設的賭場，在入口開設一家藥局，為了互相傳呼方便，在兩處各裝了一個電鈴。若要使兩處的任何一方按下開關都能使對方的電鈴發出聲響而互通訊息，請問下列哪一個電路圖可以達到此目的？（對照附圖：(A) 左上、(B) 右上、(C) 左下、(D) 右下）\n\n○ (A) 如附圖左上 (A)\n○ (B) 如附圖右上 (B)\n○ (C) 如附圖左下 (C)\n○ (D) 如附圖右下 (D)",
+    "answer": "(C) 如附圖左下 (C)",
+    "explanation": "兩電鈴須採並聯，且各自與「對方的開關 S」串聯成獨立迴路：\n(C) 圖中，藥局開關 S 與賭場電鈴串聯、賭場開關 S 與藥局電鈴串聯，兩迴路並聯電源，按下任一方開關皆只讓對方電鈴響起，故選(C)。",
+    "solution": "兩電鈴須採並聯，且各自與「對方的開關 S」串聯成獨立迴路：\n(C) 圖中，藥局開關 S 與賭場電鈴串聯、賭場開關 S 與藥局電鈴串聯，兩迴路並聯電源，按下任一方開關皆只讓對方電鈴響起，故選(C)。",
+    "diagramUrl": "assets/questions/q_sci_phys_two_way_bell_circuit_716.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
