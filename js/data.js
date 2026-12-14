@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v668';
+const STORAGE_KEY = 'miley_wrong_questions_v669';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24496,6 +24496,36 @@ const INITIAL_SEED_DATA = [
     "answer": "設 P＝2k＋1，得 P²－1＝4k(k＋1)；因 k(k＋1) 為連續整數乘積必為偶數，故 P²－1 必為 8 的倍數",
     "explanation": "設 P＝2k＋1（k 為整數，k≥0）。\nP²－1＝(2k＋1)²－1＝4k²＋4k＝4k(k＋1)。\n∵ k(k＋1) 為連續整數乘積，必為偶數，\n∴ 4k(k＋1) 必為 8 的倍數。",
     "solution": "設 P＝2k＋1（k 為整數，k≥0）。\nP²－1＝(2k＋1)²－1＝4k²＋4k＝4k(k＋1)。\n∵ k(k＋1) 為連續整數乘積，必為偶數，\n∴ 4k(k＋1) 必為 8 的倍數。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_algebra_proof_multiple_of_4_720",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "計算粗心",
+    "concept": "數學／九上／代數推理：正奇數代入多項式證 4 的倍數",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【負號分配律要細心】：展開 －2(2k＋1) 時別忘了變號成 －4k－2，剛好與前面的 ＋4k 抵消，常數項 1－2＋9＝8，提出公因數 4 即得證！",
+    "stem": "設 n 為一正奇數，求證 n²－2n＋9 為 4 的倍數。",
+    "answer": "設 n＝2k＋1，代入化簡得 n²－2n＋9＝4(k²＋2)，故為 4 的倍數",
+    "explanation": "設 n＝2k＋1（k 為整數，k≥0）。\nn²－2n＋9＝(2k＋1)²－2(2k＋1)＋9\n＝4k²＋4k＋1－4k－2＋9\n＝4k²＋8＝4(k²＋2)，故為 4 的倍數。",
+    "solution": "設 n＝2k＋1（k 為整數，k≥0）。\nn²－2n＋9＝(2k＋1)²－2(2k＋1)＋9\n＝4k²＋4k＋1－4k－2＋9\n＝4k²＋8＝4(k²＋2)，故為 4 的倍數。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
