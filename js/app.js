@@ -8,6 +8,12 @@ class App {
 
   init() {
     try {
+      this.importPendingNoteMistakes();
+    } catch (e) {
+      console.warn('Import pending note mistakes warning:', e);
+    }
+
+    try {
       this.lastCheckedDate = window.dataManager ? window.dataManager.getTodayDateStr() : '';
       this.currentMondayFilter = null;
 
@@ -44,6 +50,74 @@ class App {
     } catch (e) {
       console.error(e);
     }
+  }
+
+  importPendingNoteMistakes() {
+    if (!window.dataManager) return 0;
+    const PENDING_KEY = 'miley_notes_pending_mistakes_v1';
+    const itemsToImport = [];
+
+    // 1. 讀取同源 localStorage 佇列
+    try {
+      const raw = localStorage.getItem(PENDING_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) {
+          parsed.forEach(item => { if (item && item.stem) itemsToImport.push(item); });
+        }
+        localStorage.removeItem(PENDING_KEY);
+      }
+    } catch (e) {
+      console.warn('讀取待匯入筆記錯題失敗:', e);
+    }
+
+    // 2. 讀取 URL 參數 ?importNoteQuiz=
+    try {
+      const urlParams = new URLSearchParams(window.location.search);
+      const encoded = urlParams.get('importNoteQuiz');
+      if (encoded) {
+        const item = JSON.parse(encoded);
+        if (item && item.stem) {
+          itemsToImport.push(item);
+        }
+        urlParams.delete('importNoteQuiz');
+        const cleanQuery = urlParams.toString();
+        const cleanUrl = window.location.pathname + (cleanQuery ? '?' + cleanQuery : '') + window.location.hash;
+        window.history.replaceState({}, document.title, cleanUrl);
+      }
+    } catch (e) {
+      console.warn('解析 URL 匯入錯題失敗:', e);
+    }
+
+    if (itemsToImport.length === 0) return 0;
+
+    let addedCount = 0;
+    const existingList = window.dataManager.getAll ? window.dataManager.getAll() : (window.dataManager.questions || []);
+
+    itemsToImport.forEach(item => {
+      const dup = item.sourceNoteQuizId
+        ? existingList.some(q => q && q.sourceNoteQuizId === item.sourceNoteQuizId)
+        : existingList.some(q => q && q.stem === item.stem);
+      if (!dup) {
+        const created = window.dataManager.addQuestion({
+          subject: item.subject || '社會',
+          examPeriod: item.examPeriod || '筆記測驗',
+          errorReason: item.errorReason || '觀念不懂',
+          concept: item.concept || '筆記測驗',
+          stem: item.stem || '',
+          answer: item.answer || '',
+          solution: item.solution || '',
+          mistakeNote: item.mistakeNote || ''
+        });
+        if (created && item.sourceNoteQuizId) {
+          created.sourceNoteQuizId = item.sourceNoteQuizId;
+          window.dataManager.save();
+        }
+        addedCount++;
+      }
+    });
+
+    return addedCount;
   }
 
   startDailyUpdateTimer() {
