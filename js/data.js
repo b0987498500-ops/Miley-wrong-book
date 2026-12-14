@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v672';
+const STORAGE_KEY = 'miley_wrong_questions_v673';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24617,6 +24617,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "在 △DAP 與 △EAP 中，\n∵ AD＝AE（同圓半徑），DP＝EP（同半徑畫弧），AP＝AP（共用邊），\n∴ △DAP≅△EAP（SSS 全等性質），故 ∠BAP＝∠CAP，選(D)。",
     "solution": "在 △DAP 與 △EAP 中，\n∵ AD＝AE（同圓半徑），DP＝EP（同半徑畫弧），AP＝AP（共用邊），\n∴ △DAP≅△EAP（SSS 全等性質），故 ∠BAP＝∠CAP，選(D)。",
     "diagramUrl": "assets/questions/q_math_compass_angle_bisector_sss_723.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_yuan_shikai_hongxian_bc94_724",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／民初袁世凱洪憲帝制（94年第二次基測）",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【大總統自稱要改「君主立憲」＝袁世凱洪憲帝制】：孫中山為臨時大總統但反對帝制；張勳是軍閥直接擁立溥儀復辟（無大總統說詞）；袁世凱則以大總統身分透過籌安會與國民代表大會改行君主立憲（洪憲帝制），引發護國軍起義。",
+    "stem": "民國初年，有位政治人物說：「民國主權，本於國民全體，既經國民代表大會全體表決，改用君主立憲，本大總統自無討論餘地。」引起當時輿論猛烈批評。這段話出現的背景，與下列哪一件史實有關？【94 年第 2 次基測】\n\n○ (A) 孫中山就任臨時大總統\n○ (B) 袁世凱謀畫「洪憲帝制」\n○ (C) 張勳擁立溥儀復辟\n○ (D) 蔣中正率軍北伐。",
+    "answer": "(B) 袁世凱謀畫「洪憲帝制」",
+    "explanation": "(B)民國4年，袁世凱唆使楊度等人發起籌安會，鼓吹帝制，後由國民代表大會表決通過，成立君主立憲制，擁護袁世凱為中華帝國皇帝。",
+    "solution": "(B)民國4年，袁世凱唆使楊度等人發起籌安會，鼓吹帝制，後由國民代表大會表決通過，成立君主立憲制，擁護袁世凱為中華帝國皇帝。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
