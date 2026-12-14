@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.65] - 2026-12-14
+- **新增收錄數學科九上尺規作圖角平分線與 SSS 全等性質考題 (Q723，總題數達到 826 題)**：
+  - **Q723**：依作圖痕跡得 `AD＝AE`、`DP＝EP` 及共用邊 `AP＝AP`，故利用 SSS 全等性質證得 `△DAP≅△EAP` 進而得 `∠BAP＝∠CAP`（選 (D)），歸類至 `2026-12-14`「九上」進度範圍。
+  - **數學極簡規範與附圖處理**：解析嚴格控制在 79 字，裁切乾淨作圖幾何圖存檔至 `assets/questions/q_math_compass_angle_bisector_sss_723.png`。
+- **快取與版本更新**：`miley-pwa-cache-v6.34`、SW `v=445`、`STORAGE_KEY` 與腳本參數 `v672`。
+
 ## [v6.64] - 2026-12-14
 - **新增收錄數學科九上直角與等腰三角形外角性質求角度考題 (Q722，總題數達到 825 題)**：
   - **Q722**：由 `AC＝AE`、`BC＝BD` 與外角定理得 `∠ACE＋∠BCD＝1/2 (∠CAB＋∠ABC)＝45°`，故 `∠DCE＝90°＋45°＝135°`（選 (D)），歸類至 `2026-12-14`「九上」進度範圍。

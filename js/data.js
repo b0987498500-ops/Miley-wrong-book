@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v671';
+const STORAGE_KEY = 'miley_wrong_questions_v672';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24587,6 +24587,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "∵ AC＝AE，∴ ∠E＝∠ACE＝1/2 ∠CAB（外角定理）。\n∵ BC＝BD，∴ ∠D＝∠BCD＝1/2 ∠ABC（外角定理）。\n又 ∠BCA＝90°，故 ∠CAB＋∠ABC＝90°。\n∴ ∠ACE＋∠BCD＝1/2 (90°)＝45°，\n故 ∠DCE＝90°＋45°＝135°，選(D)。",
     "solution": "∵ AC＝AE，∴ ∠E＝∠ACE＝1/2 ∠CAB（外角定理）。\n∵ BC＝BD，∴ ∠D＝∠BCD＝1/2 ∠ABC（外角定理）。\n又 ∠BCA＝90°，故 ∠CAB＋∠ABC＝90°。\n∴ ∠ACE＋∠BCD＝1/2 (90°)＝45°，\n故 ∠DCE＝90°＋45°＝135°，選(D)。",
     "diagramUrl": "assets/questions/q_math_right_isosceles_exterior_angle_722.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_compass_angle_bisector_sss_723",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／幾何推理：尺規作圖角平分線與 SSS 全等性質",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【圓規畫弧＝等長邊】：尺規作圖只有圓規，沒有量角器！以 A 為圓心畫弧得 AD＝AE，再分別以 D、E 為圓心同半徑畫弧得 DP＝EP，加上共用邊 AP＝AP，三組都是邊相等，故必為 SSS 全等！",
+    "stem": "右圖是小華利用尺規作圖作 ∠BAC 角平分線的作圖痕跡，則依作圖痕跡可利用下列何者全等性質來證明 ∠BAP＝∠CAP？\n\n○ (A) SAS\n○ (B) ASA\n○ (C) AAS\n○ (D) SSS",
+    "answer": "(D) SSS",
+    "explanation": "在 △DAP 與 △EAP 中，\n∵ AD＝AE（同圓半徑），DP＝EP（同半徑畫弧），AP＝AP（共用邊），\n∴ △DAP≅△EAP（SSS 全等性質），故 ∠BAP＝∠CAP，選(D)。",
+    "solution": "在 △DAP 與 △EAP 中，\n∵ AD＝AE（同圓半徑），DP＝EP（同半徑畫弧），AP＝AP（共用邊），\n∴ △DAP≅△EAP（SSS 全等性質），故 ∠BAP＝∠CAP，選(D)。",
+    "diagramUrl": "assets/questions/q_math_compass_angle_bisector_sss_723.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
