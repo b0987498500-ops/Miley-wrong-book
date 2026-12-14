@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v676';
+const STORAGE_KEY = 'miley_wrong_questions_v677';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24737,6 +24737,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "1911年「皇族內閣」令立憲派轉而支持革命，隨後爆發武昌起義，各省代表選出臨時大總統。",
     "solution": "1911年「皇族內閣」令立憲派轉而支持革命，隨後爆發武昌起義，各省代表選出臨時大總統。",
     "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_new_culture_movement_728",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／新文化運動的內涵（白話文、民主科學、批孔）",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【新文化運動 vs. 五四運動】：新文化運動（1915《新青年》起）是「思想文化」革新：白話文（胡適）、民主與科學（陳獨秀）、打倒孔家店、女性解放；五四運動（1919）則是反對山東問題的「愛國學生示威」事件。",
+    "stem": "附圖為歷史老師在黑板上所寫的重點（提倡白話文，推動國民文學；傳播民主、科學精神；追求人的獨立自主，提倡女性解放；批判儒家學說），依內容推斷，下列何者最可能是她講述的主題？\n\n○ (A) 立憲運動的本質\n○ (B) 戊戌變法的特色\n○ (C) 新文化運動的內涵\n○ (D) 五四運動的學生訴求",
+    "answer": "(C) 新文化運動的內涵",
+    "explanation": "「提倡白話文、民主與科學（德先生、賽先生）、批判儒家」為民初「新文化運動」核心內涵，故選(C)。",
+    "solution": "「提倡白話文、民主與科學（德先生、賽先生）、批判儒家」為民初「新文化運動」核心內涵，故選(C)。",
+    "diagramUrl": "assets/questions/q_soc_hist_new_culture_movement_728.png",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
