@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v694';
+const STORAGE_KEY = 'miley_wrong_questions_v695';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25169,6 +25169,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 古寧頭的戰役是國共內戰的一環",
     "explanation": "(B)對金門進行密集的炮轟是八二三炮戰的戰況；(C)臺灣光復是指二戰後日本放棄臺灣治權交由中國接管；(D)古寧頭戰役發生於民國38年，民國47年發生的是八二三炮戰。",
     "mistakeNote": "「古寧頭戰役」＝民國 38 年（國共內戰）；「八二三炮戰」＝民國 47 年（密集炮轟）；「臺灣光復」＝民國 34 年（二戰後日本交出治權）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_us_aid_military_village_food_746",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "戰後臺灣社會與文化／美援物資與眷村麵食文化（川味牛肉麵）",
+    "errorReason": "觀念不懂",
+    "question": "某節目介紹臺灣美食，訪問餐廳老闆後有以下敘述：「我的祖父母在西元 1949 年跟著政府過來，他們跟著軍隊討生活，政府將我們安置在眷村裡，剛好美國援助時提供了一些物資，懷念家鄉味的奶奶用這些物資變化食物，後續才有這間餐廳的發展。」根據餐廳老闆的敘述，這間餐廳可能販售的是哪一項食物？\n\n○ (A) 珍珠奶茶\n○ (B) 越式河粉\n○ (C) 月亮蝦餅\n○ (D) 川味牛肉麵",
+    "answer": "(D) 川味牛肉麵",
+    "explanation": "美援提供的大量麵粉、奶粉等相關物資，透過配給，促使臺灣烘焙、麵食類飲食發展，故選(D)。",
+    "mistakeNote": "1950 年代「美援」物資（麵粉、奶粉等）結合眷村飲食文化，帶動麵食（如川味牛肉麵）與烘焙業發展；(B)(C) 屬東南亞新住民飲食，(A) 為臺灣本土手搖飲。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",

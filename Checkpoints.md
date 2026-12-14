@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.88] - 2026-12-14
+- **題庫擴充**：收錄「社會（歷史）」科【戰後臺灣社會與文化／美援物資與眷村麵食文化（川味牛肉麵）】純文字複習題（Q746），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 849 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v695`，`index.html` 同步更新 `sw.js?v=468` 與 `js/data.js?v=695`，`sw.js` 升級為 `miley-pwa-cache-v6.57`。
+
 ## [v6.87] - 2026-12-14
 - **題庫擴充**：收錄「社會（歷史）」科【戰後臺灣與國共對峙／臺灣光復、古寧頭大捷與八二三炮戰比較】純文字複習題（Q745），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 848 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v694`，`index.html` 同步更新 `sw.js?v=467` 與 `js/data.js?v=694`，`sw.js` 升級為 `miley-pwa-cache-v6.56`。
