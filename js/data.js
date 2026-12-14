@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v667';
+const STORAGE_KEY = 'miley_wrong_questions_v668';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24466,6 +24466,36 @@ const INITIAL_SEED_DATA = [
     "answer": "因 a、√a 均為正數，且 a²－a＝a(a－1)＜0，故 a²＜a，即 a＜√a",
     "explanation": "∵ 0＜a＜1，∴ a＞0，a－1＜0。\n又 a、√a 均為正數，兩邊平方後相減：\na²－a＝a(a－1)＜0，\n∴ a²＜a，即 a＜√a。",
     "solution": "∵ 0＜a＜1，∴ a＞0，a－1＜0。\n又 a、√a 均為正數，兩邊平方後相減：\na²－a＝a(a－1)＜0，\n∴ a²＜a，即 a＜√a。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_algebra_proof_odd_square_minus_one_719",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／代數推理：正奇數平方減 1 必為 8 的倍數",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【連續兩整數乘積必為偶數】：把奇數設為 2k＋1 展開化簡出 4k(k＋1) 之後，關鍵一步是指出「k 與 k＋1 為連續整數，其中必有一偶數」，乘上外面的 4 就是 8 的倍數！",
+    "stem": "設 P 為一正奇數，求證 P²－1 必為 8 的倍數。",
+    "answer": "設 P＝2k＋1，得 P²－1＝4k(k＋1)；因 k(k＋1) 為連續整數乘積必為偶數，故 P²－1 必為 8 的倍數",
+    "explanation": "設 P＝2k＋1（k 為整數，k≥0）。\nP²－1＝(2k＋1)²－1＝4k²＋4k＝4k(k＋1)。\n∵ k(k＋1) 為連續整數乘積，必為偶數，\n∴ 4k(k＋1) 必為 8 的倍數。",
+    "solution": "設 P＝2k＋1（k 為整數，k≥0）。\nP²－1＝(2k＋1)²－1＝4k²＋4k＝4k(k＋1)。\n∵ k(k＋1) 為連續整數乘積，必為偶數，\n∴ 4k(k＋1) 必為 8 的倍數。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
