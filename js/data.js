@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v691';
+const STORAGE_KEY = 'miley_wrong_questions_v692';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25103,6 +25103,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 最高行政長官的命令無需呈請中央即可直接發布施行",
     "explanation": "六三法由日本議會公布，授權臺灣總督可公布等同法律效力的命令，且無需經過中央主管機關核可。",
     "mistakeNote": "《六三法》（1896 年）由日本帝國議會通過，授權臺灣總督頒布「律令」（等同法律效力），非臺灣民主國或陳儀時期（二戰後）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_takasago_volunteers_743",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "皇民化運動與二戰動員／高砂義勇隊（史尼育唔／中村輝夫）",
+    "errorReason": "觀念不懂",
+    "question": "珍珠港事變後，國內青壯年男子已達動員極限，加上戰線擴大至南洋一帶，日本政府急需大量的人力入伍。當時的陸軍司令長官更在指揮菲律賓作戰時，想起臺灣有一群可以赤足奔跑在山林間，又能在黑夜中敏銳觀察環境的族群，認為他們是投入叢林戰的最佳人選。請問：下列哪一位最有可能是文中所指的徵召對象？\n\n○ (A) 因在課堂上說臺語而被老師處罰的許一郎\n○ (B) 在理蕃政策下，改名為「中村輝夫」的史尼育唔\n○ (C) 在皇民化運動時期，改名為「小林繼勇」的林繼勇\n○ (D) 跟隨政府政策，從沖繩到高雄公部門機關入職的佐藤宗男",
+    "answer": "(B) 在理蕃政策下，改名為「中村輝夫」的史尼育唔",
+    "explanation": "二次大戰後期，日本徵召擅長叢林戰的原住民入伍，組成高砂義勇隊遠赴南洋作戰，選項(B)的史尼育唔正是該組織最具代表性的人物。",
+    "mistakeNote": "「高砂義勇隊」專門徵召擅長山林作戰的「臺灣原住民」（如史尼育唔／中村輝夫）；(A)(C) 為漢人，(D) 為日本人。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
