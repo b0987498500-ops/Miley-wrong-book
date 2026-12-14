@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v687';
+const STORAGE_KEY = 'miley_wrong_questions_v688';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25016,6 +25016,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "梯形兩對角線中點連線長 ＝ (下底 − 上底) ÷ 2\nEF ＝ (12 − 8) ÷ 2 ＝ 4 ÷ 2 ＝ 2，故選 (B)。",
     "mistakeNote": "「兩腰中點連線」是 (上底＋下底)÷2；「兩對角線中點連線」才是 (下底−上底)÷2，別搞混公式！",
     "diagramUrl": "assets/questions/q_math_trapezoid_diagonal_midpoints_738.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_trapezoid_midline_right_tri_739",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "梯形兩腰中點連線長與平移一腰作直角三角形",
+    "errorReason": "輔助線沒畫出",
+    "question": "如圖，梯形 ABCD 中，已知 BC // AD 且 ∠A＋∠D＝90°，M、N 分別為 AB、CD 之中點，若 AB＝BC＝6，CD＝8，則 MN＝？\n\n○ (A) 7\n○ (B) 9\n○ (C) 10\n○ (D) 11。",
+    "answer": "(D) 11",
+    "explanation": "過 C 作 CE//AB 交 AD 於 E：\n平行四邊形得 AE＝BC＝6、CE＝AB＝6；因 ∠A＋∠D＝90°，△CED 為直角三角形，ED＝√(6²＋8²)＝10 → AD＝16。\n故 MN＝(6＋16)÷2＝11，選 (D)。",
+    "mistakeNote": "看到梯形兩底角和＝90°，就「平移一腰」造直角三角形（常見 6-8-10 畢氏數），再代梯形中線公式！",
+    "diagramUrl": "assets/questions/q_math_trapezoid_midline_right_tri_739.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
