@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v680';
+const STORAGE_KEY = 'miley_wrong_questions_v681';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24865,6 +24865,28 @@ const INITIAL_SEED_DATA = [
     "isReviewed": false,
     "reviewStatus": "unreviewed",
     "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_puyi_restoration_peking_univ_732",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "民初政局與新文化運動（張勳復辟、五四運動、蔡元培與《新青年》）",
+    "errorReason": "觀念混淆",
+    "question": "王富家住廣東，他於民國 5 年到北京大學求學，下列何者最可能是他在北京求學階段內的遭遇？\n\n○ (A) 將領張勳藉機擁立清帝溥儀復辟，宣統年號再現\n○ (B) 在《新青年》雜誌中著文推崇傳統文化抨擊西方\n○ (C) 參與護法運動，抗議巴黎和會處理遼東問題不公\n○ (D) 陳獨秀在他擔任北京大學校長時，提倡自由學風。",
+    "answer": "(A) 將領張勳藉機擁立清帝溥儀復辟，宣統年號再現",
+    "explanation": "(A)民國6年，張勳藉調停黎元洪與段祺瑞紛爭時，擁立清遜帝溥儀復辟。(B)《新青年》雜誌引進西方思潮，批判傳統文化；(C)參與五四運動，抗議巴黎和會處理山東問題不公；(D)蔡元培在民國6年擔任北京大學校長。",
+    "mistakeNote": "蔡元培（非陳獨秀）任北大校長；五四運動抗議「山東問題」（非遼東問題、非護法運動）；《新青年》批判傳統（非推崇）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
     "reviewedMondays": []
   }
 ];
