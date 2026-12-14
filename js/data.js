@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v682';
+const STORAGE_KEY = 'miley_wrong_questions_v683';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24906,6 +24906,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "圖為國民革命軍北伐路線圖，於北伐期間發生的相關事件有清黨、寧漢分裂、濟南慘案（五三慘案）等。(C)五四運動為民國 8 年的愛國運動。",
     "mistakeNote": "看到廣州向北推進至武漢、南京、北京（直系、奉系）即為民國 15～17 年「北伐」；五四運動發生於民國 8 年（早於北伐）。",
     "diagramUrl": "assets/questions/q_soc_hist_northern_expedition_map_733.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_long_march_map_734",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "十年建設與中共長征路線（瑞金至延安）",
+    "errorReason": "歷史地圖判讀",
+    "question": "附圖是某場軍事行動的行進路線，根據圖中內容判斷，下列有關此軍事行動的敘述何者正確？\n\n○ (A) 發生於十年建設期間\n○ (B) 為國民政府抗戰遷都過程\n○ (C) 途中曾召開開羅會議協商\n○ (D) 結束於張學良歸順中央政府。",
+    "answer": "(A) 發生於十年建設期間",
+    "explanation": "圖為中共自瑞金撤至陝北吳起鎮的長征路線（民國23～24年），屬十年建設期間。",
+    "mistakeNote": "看到「瑞金→遵義→吳起鎮（延安）」即為中共長征；抗戰遷都是「南京→武漢→重慶」。",
+    "diagramUrl": "assets/questions/q_soc_hist_long_march_map_734.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
