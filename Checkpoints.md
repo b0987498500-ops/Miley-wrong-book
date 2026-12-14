@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.79] - 2026-12-14
+- **題庫擴充**：收錄「數學」科【平行四邊形對角線中點坐標與到 x 軸距離】幾何圖表題（Q737），裁切保存純淨坐標幾何圖至 `assets/questions/q_math_parallelogram_coord_perp_sum_737.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 840 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v686`，`index.html` 同步更新 `sw.js?v=459` 與 `js/data.js?v=686`，`sw.js` 升級為 `miley-pwa-cache-v6.48`。
+
 ## [v6.78] - 2026-12-14
 - **題庫擴充**：收錄「數學」科【平行四邊形內部一點面積分割性質】幾何圖表題（Q736），裁切保存純淨幾何圖至 `assets/questions/q_math_parallelogram_interior_point_area_736.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 839 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v685`，`index.html` 同步更新 `sw.js?v=458` 與 `js/data.js?v=685`，`sw.js` 升級為 `miley-pwa-cache-v6.47`。

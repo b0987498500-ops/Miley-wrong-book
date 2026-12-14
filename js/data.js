@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v685';
+const STORAGE_KEY = 'miley_wrong_questions_v686';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24972,6 +24972,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "平行四邊形內部一點 P，兩組對角三角形面積和相等（各為總面積一半）：\n△PAB＋△PCD ＝ △PAD＋△PBC\n21＋24 ＝ 28＋△PBC → △PBC＝17，故選 (A)。",
     "mistakeNote": "注意配對的是「相對」的兩個三角形（△PAB 配 △PCD，△PAD 配 △PBC），別加錯相鄰的！",
     "diagramUrl": "assets/questions/q_math_parallelogram_interior_point_area_736.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_parallelogram_coord_perp_sum_737",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "平行四邊形對角線中點坐標與到 x 軸距離",
+    "errorReason": "觀念不懂",
+    "question": "如圖，平行四邊形 ABCD 中，M 為 AC、BD 的交點，線段 BB'、CC'、DD' 分別垂直 x 軸於 B'、C'、D' 點，若 A(0, 12)、M(2, 7)，則 BB'＋CC'＋DD'＝？\n\n○ (A) 13\n○ (B) 14\n○ (C) 15\n○ (D) 16",
+    "answer": "(D) 16",
+    "explanation": "到 x 軸距離即為各點 y 坐標，M 為對角線中點：\n(1) 12＋CC' ＝ 2×7 → CC' ＝ 2\n(2) BB'＋DD' ＝ 2×7 ＝ 14\n故所求 ＝ 14＋2 ＝ 16，選 (D)。",
+    "mistakeNote": "對角線中點性質：兩端點 y 坐標和＝2 倍中點 y 坐標，不用求出 B、D 個別坐標！",
+    "diagramUrl": "assets/questions/q_math_parallelogram_coord_perp_sum_737.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
