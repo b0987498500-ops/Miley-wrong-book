@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v681';
+const STORAGE_KEY = 'miley_wrong_questions_v682';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24884,6 +24884,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A)民國6年，張勳藉調停黎元洪與段祺瑞紛爭時，擁立清遜帝溥儀復辟。(B)《新青年》雜誌引進西方思潮，批判傳統文化；(C)參與五四運動，抗議巴黎和會處理山東問題不公；(D)蔡元培在民國6年擔任北京大學校長。",
     "mistakeNote": "蔡元培（非陳獨秀）任北大校長；五四運動抗議「山東問題」（非遼東問題、非護法運動）；《新青年》批判傳統（非推崇）。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_northern_expedition_map_733",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "國民革命軍北伐路線與期間事件（清黨、寧漢分裂、五三慘案）",
+    "errorReason": "時代背景判斷",
+    "question": "附圖是橘老師在課堂上放置的中國某一時期地圖，並請同學們說出與地圖上的相關歷史事件。下列哪一答案錯誤？\n\n○ (A) 清黨\n○ (B) 寧漢分裂\n○ (C) 五四運動\n○ (D) 五三慘案。",
+    "answer": "(C) 五四運動",
+    "explanation": "圖為國民革命軍北伐路線圖，於北伐期間發生的相關事件有清黨、寧漢分裂、濟南慘案（五三慘案）等。(C)五四運動為民國 8 年的愛國運動。",
+    "mistakeNote": "看到廣州向北推進至武漢、南京、北京（直系、奉系）即為民國 15～17 年「北伐」；五四運動發生於民國 8 年（早於北伐）。",
+    "diagramUrl": "assets/questions/q_soc_hist_northern_expedition_map_733.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,

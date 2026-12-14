@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.75] - 2026-12-14
+- **題庫擴充**：收錄「社會（歷史）」科【國民革命軍北伐路線與期間事件】地圖題（Q733），裁切保存純淨北伐路線圖至 `assets/questions/q_soc_hist_northern_expedition_map_733.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 836 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v682`，`index.html` 同步更新 `sw.js?v=455` 與 `js/data.js?v=682`，`sw.js` 升級為 `miley-pwa-cache-v6.44`。
+
 ## [v6.74] - 2026-12-14
 - **題庫擴充**：收錄「社會（歷史）」科【民初政局與新文化運動（張勳復辟、五四運動、蔡元培與《新青年》）】純文字複習題（Q732），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 835 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v681`，`index.html` 同步更新 `sw.js?v=454` 與 `js/data.js?v=681`，`sw.js` 升級為 `miley-pwa-cache-v6.43`。
