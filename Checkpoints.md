@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.82] - 2026-12-14
+- **題庫擴充**：收錄「數學」科【梯形分割平行四邊形與三角形同高面積比】幾何圖表題（Q740），裁切保存純淨幾何圖至 `assets/questions/q_math_trapezoid_equal_area_ratio_740.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 843 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v689`，`index.html` 同步更新 `sw.js?v=462` 與 `js/data.js?v=689`，`sw.js` 升級為 `miley-pwa-cache-v6.51`。
+
 ## [v6.81] - 2026-12-14
 - **題庫擴充**：收錄「數學」科【梯形兩腰中點連線長與平移一腰作直角三角形】幾何圖表題（Q739），裁切保存純淨幾何圖至 `assets/questions/q_math_trapezoid_midline_right_tri_739.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 842 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v688`，`index.html` 同步更新 `sw.js?v=461` 與 `js/data.js?v=688`，`sw.js` 升級為 `miley-pwa-cache-v6.50`。

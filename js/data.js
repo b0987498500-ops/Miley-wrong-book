@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v688';
+const STORAGE_KEY = 'miley_wrong_questions_v689';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25038,6 +25038,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "過 C 作 CE//AB 交 AD 於 E：\n平行四邊形得 AE＝BC＝6、CE＝AB＝6；因 ∠A＋∠D＝90°，△CED 為直角三角形，ED＝√(6²＋8²)＝10 → AD＝16。\n故 MN＝(6＋16)÷2＝11，選 (D)。",
     "mistakeNote": "看到梯形兩底角和＝90°，就「平移一腰」造直角三角形（常見 6-8-10 畢氏數），再代梯形中線公式！",
     "diagramUrl": "assets/questions/q_math_trapezoid_midline_right_tri_739.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_trapezoid_equal_area_ratio_740",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "梯形分割平行四邊形與三角形同高面積比",
+    "errorReason": "觀念不懂",
+    "question": "如圖，在梯形 ABCD 中，AD // BC，過 D 點作 AB 的平行線交 BC 於 E 點，若四邊形 ABED 的面積與 △DEC 的面積相等，則 AD：BC＝？\n\n○ (A) 1：1\n○ (B) 1：2\n○ (C) 2：3\n○ (D) 1：3。",
+    "answer": "(D) 1：3",
+    "explanation": "ABED 與 △DEC 同高，面積相等：\nBE×高 ＝ (EC×高)÷2 → EC ＝ 2×BE。\n又 AD＝BE，BC＝BE＋EC＝3×BE，故 AD：BC ＝ 1：3，選 (D)。",
+    "mistakeNote": "三角形面積要「÷2」，平行四邊形不用！同高且面積相等時，三角形的底會是平行四邊形底的 2 倍。",
+    "diagramUrl": "assets/questions/q_math_trapezoid_equal_area_ratio_740.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
