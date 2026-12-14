@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v673';
+const STORAGE_KEY = 'miley_wrong_questions_v674';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24646,6 +24646,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 袁世凱謀畫「洪憲帝制」",
     "explanation": "(B)民國4年，袁世凱唆使楊度等人發起籌安會，鼓吹帝制，後由國民代表大會表決通過，成立君主立憲制，擁護袁世凱為中華帝國皇帝。",
     "solution": "(B)民國4年，袁世凱唆使楊度等人發起籌安會，鼓吹帝制，後由國民代表大會表決通過，成立君主立憲制，擁護袁世凱為中華帝國皇帝。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_warlord_era_constitution_protection_725",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／民初軍閥割據與南北護法對立（府院之爭、張勳復辟）",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【袁世凱死後 → 軍閥割據亂政】：段祺瑞與黎元洪「府院之爭」、張勳復辟、段祺瑞拒恢復《臨時約法》引發孫中山「護法運動」，加上張作霖、馮國璋割據，全都是袁世凱死後的「民初軍閥混戰亂象」（不要誤選 (B)，洪憲帝制結束於袁世凱死前）。",
+    "stem": "「當時，先是段祺瑞與黎元洪彼此意見不合，繼而張勳藉機推動復辟。段祺瑞驅逐張勳後，卻拒絕恢復國會與約法，引發孫中山在南方號召護法。其他還有張作霖、馮國璋等占據地盤，中國動盪不安。」這是描述下列哪一時期的政治情勢？\n\n○ (A) 清末革命黨與立憲派對峙\n○ (B) 洪憲帝制實施之後的紛擾\n○ (C) 民初爆發軍閥混戰的亂象\n○ (D) 民初保皇派與革命黨對抗",
+    "answer": "(C) 民初爆發軍閥混戰的亂象",
+    "explanation": "袁世凱稱帝失敗死後，中國陷入軍閥割據亂政的局面，北方形成北洋軍閥自立為王的局面，南方則有力圖中國統一的孫中山，號召討伐無意恢復臨時約法的段祺瑞。",
+    "solution": "袁世凱稱帝失敗死後，中國陷入軍閥割據亂政的局面，北方形成北洋軍閥自立為王的局面，南方則有力圖中國統一的孫中山，號召討伐無意恢復臨時約法的段祺瑞。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
