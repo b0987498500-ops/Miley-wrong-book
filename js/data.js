@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v689';
+const STORAGE_KEY = 'miley_wrong_questions_v690';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25060,6 +25060,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "ABED 與 △DEC 同高，面積相等：\nBE×高 ＝ (EC×高)÷2 → EC ＝ 2×BE。\n又 AD＝BE，BC＝BE＋EC＝3×BE，故 AD：BC ＝ 1：3，選 (D)。",
     "mistakeNote": "三角形面積要「÷2」，平行四邊形不用！同高且面積相等時，三角形的底會是平行四邊形底的 2 倍。",
     "diagramUrl": "assets/questions/q_math_trapezoid_equal_area_ratio_740.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_isosceles_trapezoid_diagonal_741",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "等腰梯形面積求高與畢氏定理求對角線長",
+    "errorReason": "輔助線與計算",
+    "question": "如附圖，等腰梯形 ABCD 中，AD // BC，若 AD＝6，BC＝12，梯形 ABCD 面積為 72，則對角線 AC 的長度為何？\n\n○ (A) √117\n○ (B) √145\n○ (C) √185\n○ (D) 15。",
+    "answer": "(B) √145",
+    "explanation": "(1) 面積求高：(6＋12)×高÷2＝72 → 高＝8。\n(2) 等腰梯形作高 AE⊥BC：BE＝(12−6)÷2＝3 → EC＝9。\n(3) AC＝√(8²＋9²)＝√145，選 (B)。",
+    "mistakeNote": "等腰梯形作雙高後，下底多出來的部分左右平分（各 (12−6)÷2＝3），別忘了減掉左邊的 3 才是 EC＝9！",
+    "diagramUrl": "assets/questions/q_math_isosceles_trapezoid_diagonal_741.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
