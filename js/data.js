@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v674';
+const STORAGE_KEY = 'miley_wrong_questions_v675';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24676,6 +24676,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 民初爆發軍閥混戰的亂象",
     "explanation": "袁世凱稱帝失敗死後，中國陷入軍閥割據亂政的局面，北方形成北洋軍閥自立為王的局面，南方則有力圖中國統一的孫中山，號召討伐無意恢復臨時約法的段祺瑞。",
     "solution": "袁世凱稱帝失敗死後，中國陷入軍閥割據亂政的局面，北方形成北洋軍閥自立為王的局面，南方則有力圖中國統一的孫中山，號召討伐無意恢復臨時約法的段祺瑞。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_hongxian_restoration_democracy_726",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／洪憲帝制與張勳復辟失敗的意義（民主共和思想普及）",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【兩次復辟帝制皆迅速失敗＝民主共和已深入人心】：袁世凱洪憲帝制（83天）與張勳復辟（12天）都因社會各界反對而迅速垮台，證明「民主思想日漸普及」，君主專制已無立足之地！",
+    "stem": "民國初年，袁世凱推動的「洪憲帝制」與張勳推動的「復辟事件」最後皆歸失敗。這種結果顯現出下列何種意義？\n\n○ (A) 列強控制中國政局\n○ (B) 軍閥政治逐漸衰微\n○ (C) 民主思想日漸普及\n○ (D) 國民革命成功落實。",
+    "answer": "(C) 民主思想日漸普及",
+    "explanation": "「洪憲帝制」和「復辟事件」是袁世凱及張勳期望建立君主國體所推動的政治措施，但皆因不獲人民及社會各界的支持，終告失敗。這說明民主潮流已普及人心，無可抵擋。",
+    "solution": "「洪憲帝制」和「復辟事件」是袁世凱及張勳期望建立君主國體所推動的政治措施，但皆因不獲人民及社會各界的支持，終告失敗。這說明民主潮流已普及人心，無可抵擋。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
