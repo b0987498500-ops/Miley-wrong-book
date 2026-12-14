@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v666';
+const STORAGE_KEY = 'miley_wrong_questions_v667';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24437,6 +24437,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "附圖要求「晚上（光控通路）」與「有聲音（聲控通路）」必須同時成立燈才亮，故光控開關、聲控開關與電燈三者須採「串聯」接法。(B) 中三者串聯，(C) 兩開關並聯只要任一成立就亮，(A)(D) 閉合任一開關將造成電源短路，故選(B)。",
     "solution": "附圖要求「晚上（光控通路）」與「有聲音（聲控通路）」必須同時成立燈才亮，故光控開關、聲控開關與電燈三者須採「串聯」接法。(B) 中三者串聯，(C) 兩開關並聯只要任一成立就亮，(A)(D) 閉合任一開關將造成電源短路，故選(B)。",
     "diagramUrl": "assets/questions/q_sci_phys_light_sound_series_switches_717.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_algebra_proof_a_lt_sqrt_a_718",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／代數推理：0＜a＜1 平方比大小證明",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【比大小標準招：兩正數平方後相減】：遇到根號比大小，只要先確認兩數「均為正數」，就可以兩邊平方後相減看正負！因 a＞0 且 a－1＜0，一正一負相乘必小於 0。",
+    "stem": "已知 0＜a＜1，求證 a＜√a。",
+    "answer": "因 a、√a 均為正數，且 a²－a＝a(a－1)＜0，故 a²＜a，即 a＜√a",
+    "explanation": "∵ 0＜a＜1，∴ a＞0，a－1＜0。\n又 a、√a 均為正數，兩邊平方後相減：\na²－a＝a(a－1)＜0，\n∴ a²＜a，即 a＜√a。",
+    "solution": "∵ 0＜a＜1，∴ a＞0，a－1＜0。\n又 a、√a 均為正數，兩邊平方後相減：\na²－a＝a(a－1)＜0，\n∴ a²＜a，即 a＜√a。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
