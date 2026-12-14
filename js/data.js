@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v690';
+const STORAGE_KEY = 'miley_wrong_questions_v691';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25082,6 +25082,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "(1) 面積求高：(6＋12)×高÷2＝72 → 高＝8。\n(2) 等腰梯形作高 AE⊥BC：BE＝(12−6)÷2＝3 → EC＝9。\n(3) AC＝√(8²＋9²)＝√145，選 (B)。",
     "mistakeNote": "等腰梯形作雙高後，下底多出來的部分左右平分（各 (12−6)÷2＝3），別忘了減掉左邊的 3 才是 EC＝9！",
     "diagramUrl": "assets/questions/q_math_isosceles_trapezoid_diagonal_741.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_law_63_1896_742",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "日治前期統治制度／六三法（特別立法權與總督專制）",
+    "errorReason": "觀念不懂",
+    "question": "西元 1896 年，政府頒布一部名為「有關應施行於臺灣之法令」的法律，使臺灣最高行政長官獲得了在臺灣地區的「特別立法權」，能夠集行政、立法、軍事權力於一身，如同臺灣的「土皇帝」一般，引起社會譁然。請問：下列關於此一法律的敘述，何者正確？\n\n○ (A) 本法由臺灣民主國所頒布施行\n○ (B) 時任臺灣最高行政長官為陳儀\n○ (C) 法律頒布施行之後臺灣全島正式進入戒嚴時期\n○ (D) 最高行政長官的命令無需呈請中央即可直接發布施行",
+    "answer": "(D) 最高行政長官的命令無需呈請中央即可直接發布施行",
+    "explanation": "六三法由日本議會公布，授權臺灣總督可公布等同法律效力的命令，且無需經過中央主管機關核可。",
+    "mistakeNote": "《六三法》（1896 年）由日本帝國議會通過，授權臺灣總督頒布「律令」（等同法律效力），非臺灣民主國或陳儀時期（二戰後）。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,

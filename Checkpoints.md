@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.84] - 2026-12-14
+- **題庫擴充**：收錄「社會（歷史）」科【日治前期統治制度／六三法（特別立法權與總督專制）】純文字複習題（Q742），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 845 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v691`，`index.html` 同步更新 `sw.js?v=464` 與 `js/data.js?v=691`，`sw.js` 升級為 `miley-pwa-cache-v6.53`。
+
 ## [v6.83] - 2026-12-14
 - **題庫擴充**：收錄「數學」科【等腰梯形面積求高與畢氏定理求對角線長】幾何圖表題（Q741），裁切保存純淨幾何圖至 `assets/questions/q_math_isosceles_trapezoid_diagonal_741.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 844 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v690`，`index.html` 同步更新 `sw.js?v=463` 與 `js/data.js?v=690`，`sw.js` 升級為 `miley-pwa-cache-v6.52`。
