@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v686';
+const STORAGE_KEY = 'miley_wrong_questions_v687';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24994,6 +24994,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "到 x 軸距離即為各點 y 坐標，M 為對角線中點：\n(1) 12＋CC' ＝ 2×7 → CC' ＝ 2\n(2) BB'＋DD' ＝ 2×7 ＝ 14\n故所求 ＝ 14＋2 ＝ 16，選 (D)。",
     "mistakeNote": "對角線中點性質：兩端點 y 坐標和＝2 倍中點 y 坐標，不用求出 B、D 個別坐標！",
     "diagramUrl": "assets/questions/q_math_parallelogram_coord_perp_sum_737.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_trapezoid_diagonal_midpoints_738",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "梯形兩對角線中點連線段長性質",
+    "errorReason": "公式混淆",
+    "question": "如圖，梯形 ABCD 中，線段 EF 為 BD 和 AC 的中點連線，則 EF＝？\n\n○ (A) 1\n○ (B) 2\n○ (C) 3\n○ (D) 4。",
+    "answer": "(B) 2",
+    "explanation": "梯形兩對角線中點連線長 ＝ (下底 − 上底) ÷ 2\nEF ＝ (12 − 8) ÷ 2 ＝ 4 ÷ 2 ＝ 2，故選 (B)。",
+    "mistakeNote": "「兩腰中點連線」是 (上底＋下底)÷2；「兩對角線中點連線」才是 (下底−上底)÷2，別搞混公式！",
+    "diagramUrl": "assets/questions/q_math_trapezoid_diagonal_midpoints_738.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
