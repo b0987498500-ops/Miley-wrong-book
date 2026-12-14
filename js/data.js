@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v675';
+const STORAGE_KEY = 'miley_wrong_questions_v676';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24706,6 +24706,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 民主思想日漸普及",
     "explanation": "「洪憲帝制」和「復辟事件」是袁世凱及張勳期望建立君主國體所推動的政治措施，但皆因不獲人民及社會各界的支持，終告失敗。這說明民主潮流已普及人心，無可抵擋。",
     "solution": "「洪憲帝制」和「復辟事件」是袁世凱及張勳期望建立君主國體所推動的政治措施，但皆因不獲人民及社會各界的支持，終告失敗。這說明民主潮流已普及人心，無可抵擋。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_royal_cabinet_wuchang_uprising_727",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／皇族內閣與武昌起義（辛亥革命）",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【清末立憲騙局 → 革命爆發】：1911年5月清廷組成「皇族內閣」讓立憲派徹底失望；同年10月10日革命黨發動「武昌起義」（辛亥革命），各省獨立後選出孫中山為中華民國臨時大總統。",
+    "stem": "土豪在周末欣賞一部歷史影集，他看到如下場景：\n• 場景一：配角：「聽說朝廷要立憲？」主角：「那只不過是皇族內閣」\n• 場景二：？\n• 場景三：路人：「出大事了！」「各省代表選出臨時大總統了」\n若以歷史發展脈絡判斷，「場景二」最有可能是關於哪一事件的情節？\n\n○ (A) 八國聯軍時列強進入北京\n○ (B) 蔣中正進行北伐聲討軍閥\n○ (C) 革命黨人將發起武裝政變\n○ (D) 袁世凱宣布撤銷洪憲帝制",
+    "answer": "(C) 革命黨人將發起武裝政變",
+    "explanation": "1911年「皇族內閣」令立憲派轉而支持革命，隨後爆發武昌起義，各省代表選出臨時大總統。",
+    "solution": "1911年「皇族內閣」令立憲派轉而支持革命，隨後爆發武昌起義，各省代表選出臨時大總統。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
