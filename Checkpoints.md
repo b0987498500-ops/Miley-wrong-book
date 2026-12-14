@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.90] - 2026-12-14
+- **題庫擴充**：收錄「社會（歷史）」科【盛唐氣象與國際都會／長安城坊市分離與東亞文化圈】純文字複習題（Q748），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 851 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v697`，`index.html` 同步更新 `sw.js?v=470` 與 `js/data.js?v=697`，`sw.js` 升級為 `miley-pwa-cache-v6.59`。
+
 ## [v6.89] - 2026-12-14
 - **題庫擴充**：收錄「社會（歷史）」科【魏晉南北朝選才制度／九品官人法與東晉世族政治（東床快婿）】純文字複習題（Q747），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 850 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v696`，`index.html` 同步更新 `sw.js?v=469` 與 `js/data.js?v=696`，`sw.js` 升級為 `miley-pwa-cache-v6.58`。

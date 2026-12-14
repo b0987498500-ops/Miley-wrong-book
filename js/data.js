@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v696';
+const STORAGE_KEY = 'miley_wrong_questions_v697';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25213,6 +25213,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 故事的女婿可能生活在東晉時期",
     "explanation": "題目敘述關鍵為「門當戶對」、「名門望族獲得官銜」來判斷，應是魏晉南北朝的政治發展與選才制度，故選項(B)應是世族；(C)應是九品官人之法；(D)為上品無寒門，下品無世族。",
     "mistakeNote": "東晉「九品官人法」（九品中正制）造成「上品無寒門，下品無世族」；察舉制度＝漢代，科舉制度＝隋唐以後（唐宋盛行）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_tang_changan_metropolis_748",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "盛唐氣象與國際都會／長安城坊市分離與東亞文化圈",
+    "errorReason": "審題不清",
+    "question": "唐代的長安城，布局對稱，城內有官府、里坊民居，外郭城有東市、西市，坊市分離有固定的營業時間、地點，居住人口將近一百萬，排名世界第一。來自西域的外國人口占城中三分之一，甚至有人在朝任官。此外，東亞文化圈出現於唐代，形成多元、兼容並蓄的唐代文化向外傳播，對周邊國家影響頗深，呈現出唐代的影響力。請問：上述文字內容若要給予適當的標題，可以選擇下列何者？\n\n○ (A) 日韓強勢拓展的東亞文化圈\n○ (B) 世界級國際大都會的長安城\n○ (C) 和親政策發展的天可汗體系\n○ (D) 東西交流與絲綢之路的成形",
+    "answer": "(B) 世界級國際大都會的長安城",
+    "explanation": "(A)唐代文化影響日韓形成東亞文化圈；(C)本文敘述與和親政策及天可汗體系未有直接相關；(D)絲綢之路成形於漢代。",
+    "mistakeNote": "唐代長安城為「坊市分離」、外國人口眾多之國際大都會；「東亞文化圈」是以「唐代文化」向外影響日韓越，非日韓強勢拓展。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
