@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v669';
+const STORAGE_KEY = 'miley_wrong_questions_v670';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24526,6 +24526,36 @@ const INITIAL_SEED_DATA = [
     "answer": "設 n＝2k＋1，代入化簡得 n²－2n＋9＝4(k²＋2)，故為 4 的倍數",
     "explanation": "設 n＝2k＋1（k 為整數，k≥0）。\nn²－2n＋9＝(2k＋1)²－2(2k＋1)＋9\n＝4k²＋4k＋1－4k－2＋9\n＝4k²＋8＝4(k²＋2)，故為 4 的倍數。",
     "solution": "設 n＝2k＋1（k 為整數，k≥0）。\nn²－2n＋9＝(2k＋1)²－2(2k＋1)＋9\n＝4k²＋4k＋1－4k－2＋9\n＝4k²＋8＝4(k²＋2)，故為 4 的倍數。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_algebra_proof_7p_minus_2p_mult5_721",
+    "examPeriod": "一段",
+    "curriculumScope": "9a",
+    "subject": "數學",
+    "errorReason": "觀念不懂",
+    "concept": "數學／九上／代數推理：指數拆項配出公因數 5 證明",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【拆項湊出已知條件 (7^P－2^P)】：把 －2×2^P 拆寫成「－7×2^P＋5×2^P」，就能把前兩項提出 7 湊出已知的 7^P－2^P＝5k，剩下的 ＋5×2^P 本身也有因數 5，輕鬆提公因數 5 得證！",
+    "stem": "已知 P 為一正整數，且 7^P－2^P 為 5 的倍數，求證 7^(P＋1)－2^(P＋1) 亦為 5 的倍數。",
+    "answer": "設 7^P－2^P＝5k，將 7^(P＋1)－2^(P＋1) 拆項化簡為 5(7k＋2^P)，故為 5 的倍數",
+    "explanation": "設 7^P－2^P＝5k（k 為正整數）。\n7^(P＋1)－2^(P＋1)＝7×7^P－2×2^P\n＝7×7^P－7×2^P＋5×2^P\n＝7(7^P－2^P)＋5×2^P\n＝7×5k＋5×2^P＝5(7k＋2^P)，故為 5 的倍數。",
+    "solution": "設 7^P－2^P＝5k（k 為正整數）。\n7^(P＋1)－2^(P＋1)＝7×7^P－2×2^P\n＝7×7^P－7×2^P＋5×2^P\n＝7(7^P－2^P)＋5×2^P\n＝7×5k＋5×2^P＝5(7k＋2^P)，故為 5 的倍數。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
