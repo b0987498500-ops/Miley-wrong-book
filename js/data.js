@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v695';
+const STORAGE_KEY = 'miley_wrong_questions_v696';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25191,6 +25191,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 川味牛肉麵",
     "explanation": "美援提供的大量麵粉、奶粉等相關物資，透過配給，促使臺灣烘焙、麵食類飲食發展，故選(D)。",
     "mistakeNote": "1950 年代「美援」物資（麵粉、奶粉等）結合眷村飲食文化，帶動麵食（如川味牛肉麵）與烘焙業發展；(B)(C) 屬東南亞新住民飲食，(A) 為臺灣本土手搖飲。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_eastern_jin_nine_rank_system_747",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "魏晉南北朝選才制度／九品官人法與東晉世族政治（東床快婿）",
+    "errorReason": "觀念混淆",
+    "question": "太傅郗鑒到丞相王導家物色女婿，每個王家子弟都力求表現，只有一男子袒露腹部臥於東床，神色從容的吃著胡餅，郗鑒賞識他的真誠樸實，認為兩家聯姻門當戶對，也看好這名男子的才氣與發展，因此選他為婿，而出身名門望族的女婿在婚後也獲得官銜進入仕途。根據上述內容判斷，下列哪一個選項較正確？\n\n○ (A) 故事的女婿可能生活在東晉時期\n○ (B) 分析女婿的身分應該是寒門出身\n○ (C) 女婿因察舉制度獲得官銜進仕途\n○ (D) 當時盛行科舉制度獲取功名利祿",
+    "answer": "(A) 故事的女婿可能生活在東晉時期",
+    "explanation": "題目敘述關鍵為「門當戶對」、「名門望族獲得官銜」來判斷，應是魏晉南北朝的政治發展與選才制度，故選項(B)應是世族；(C)應是九品官人之法；(D)為上品無寒門，下品無世族。",
+    "mistakeNote": "東晉「九品官人法」（九品中正制）造成「上品無寒門，下品無世族」；察舉制度＝漢代，科舉制度＝隋唐以後（唐宋盛行）。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
