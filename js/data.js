@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v693';
+const STORAGE_KEY = 'miley_wrong_questions_v694';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25148,6 +25148,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A)甲數值為水田面積占比、乙數值為旱田面積占比；(B)若為稻米與甘蔗，兩種作物的產量均應向上爬升；(D)1931年後的數值變化，與水利設施的興建最有關係。",
     "mistakeNote": "1930 年「嘉南大圳」完工後，大量旱田變水田（兩者占比相加恆為 100%，呈一升一降），故甲為水田、乙為旱田；1931 年後水田大增正是大型水利設施的成果。",
     "diagramUrl": "assets/questions/q_soc_hist_jianan_irrigation_chart_744.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_guningtou_battle_retrocession_745",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "戰後臺灣與國共對峙／臺灣光復、古寧頭大捷與八二三炮戰比較",
+    "errorReason": "觀念混淆",
+    "question": "西元 2025 年，立法院三讀會議通過，新增幾個國定假日，10 月 25 日也名列其中，名稱訂為「臺灣光復暨金門古寧頭大捷紀念日」，並有立委表示這是金門鄉親的犧牲終於被看見，關於此假日的說明哪一項是正確？\n\n○ (A) 古寧頭的戰役是國共內戰的一環\n○ (B) 當時中國對金門全島發射密集的炮彈\n○ (C) 臺灣光復是指民國 38 年政府撤退來臺\n○ (D) 古寧頭大捷是發生在民國 47 年的金門",
+    "answer": "(A) 古寧頭的戰役是國共內戰的一環",
+    "explanation": "(B)對金門進行密集的炮轟是八二三炮戰的戰況；(C)臺灣光復是指二戰後日本放棄臺灣治權交由中國接管；(D)古寧頭戰役發生於民國38年，民國47年發生的是八二三炮戰。",
+    "mistakeNote": "「古寧頭戰役」＝民國 38 年（國共內戰）；「八二三炮戰」＝民國 47 年（密集炮轟）；「臺灣光復」＝民國 34 年（二戰後日本交出治權）。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
