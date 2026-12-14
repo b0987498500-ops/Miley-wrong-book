@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v697';
+const STORAGE_KEY = 'miley_wrong_questions_v698';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25235,6 +25235,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 世界級國際大都會的長安城",
     "explanation": "(A)唐代文化影響日韓形成東亞文化圈；(C)本文敘述與和親政策及天可汗體系未有直接相關；(D)絲綢之路成形於漢代。",
     "mistakeNote": "唐代長安城為「坊市分離」、外國人口眾多之國際大都會；「東亞文化圈」是以「唐代文化」向外影響日韓越，非日韓強勢拓展。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_mukden_incident_1931_749",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "日本侵華與十年建設／九一八事變（1931 年東北淪陷與安內攘外）",
+    "errorReason": "觀念不懂",
+    "question": "下列為外交密電的摘要節錄。根據內容，外交部最可能正在因應哪一事件？\n\n密電一：東北某要衝昨夜突傳爆炸聲，北方鄰國軍隊立即以「鐵路受襲」為由全面出動，當地守軍未見大規模抵抗，局勢急速失控\n密電二：瀋城局勢已由對方掌握，地方官員紛紛撤離。日方宣稱只是「臨時維持秩序」，但實際上已接管警政、交通與稅務\n\n○ (A) 各地軍閥將領為爭奪地盤而征戰不休\n○ (B) 巴黎和會將讓渡中國山東地區的主權\n○ (C) 九一八事變爆發與東北地區漸趨淪陷\n○ (D) 日本迫使中國簽訂「二十一條」要求",
+    "answer": "(C) 九一八事變爆發與東北地區漸趨淪陷",
+    "explanation": "日本曾以東北地區的鐵路遭受破壞為由，大舉出兵東北，東北許多地方陸續淪陷，因蔣中正抱持「安內攘外」政策，故地方守軍紛紛撤離東北，即九一八事變。",
+    "mistakeNote": "關鍵線索「東北、鐵路受襲、瀋城（瀋陽）」＝1931 年「九一八事變」；「安內攘外」政策使東北守軍撤離，隔年日本扶植「滿洲國」。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
