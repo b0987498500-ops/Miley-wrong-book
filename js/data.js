@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v678';
+const STORAGE_KEY = 'miley_wrong_questions_v679';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24796,6 +24796,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 民國 17～26 年黃金十年",
     "explanation": "黃金十年（民國17～26年），國民政府在財政方面的改革有：(1)廢兩改元—廢除銀兩，改用銀元；(2)法幣政策—中央、中國、交通、農民銀行發行通用貨幣。",
     "solution": "黃金十年（民國17～26年），國民政府在財政方面的改革有：(1)廢兩改元—廢除銀兩，改用銀元；(2)法幣政策—中央、中國、交通、農民銀行發行通用貨幣。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_xian_incident_1936_730",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／西安事變（張學良、停止內戰一致抗日）",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【停止內戰一致抗日＝1936年西安事變】：張學良、楊虎城受中共統戰口號影響發動西安事變（兵諫），促使國民政府停止剿共、改採國共第二次合作共同抗日。",
+    "stem": "八年抗戰前，中共為了解除來自國民政府的威脅，提出「自己人不打自己人」、「停止內戰一致抗日」等口號，影響當時擔任西北剿共主力的指揮官，由該軍官發動軍變，改變日後政局的發展。這是史上哪一事變？\n\n○ (A) 九一八事變\n○ (B) 清黨\n○ (C) 西安事變\n○ (D) 七七事變。",
+    "answer": "(C) 西安事變",
+    "explanation": "西安事變發生民國 25 年 12 月 12 日，張學良和楊虎城在西安聯合發動政變，以武力挾持蔣中正。",
+    "solution": "西安事變發生民國 25 年 12 月 12 日，張學良和楊虎城在西安聯合發動政變，以武力挾持蔣中正。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
