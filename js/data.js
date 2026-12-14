@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v679';
+const STORAGE_KEY = 'miley_wrong_questions_v680';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24826,6 +24826,36 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 西安事變",
     "explanation": "西安事變發生民國 25 年 12 月 12 日，張學良和楊虎城在西安聯合發動政變，以武力挾持蔣中正。",
     "solution": "西安事變發生民國 25 年 12 月 12 日，張學良和楊虎城在西安聯合發動政變，以武力挾持蔣中正。",
+    "diagramUrl": "",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_yuan_shikai_timeline_order_731",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／袁世凱專權與稱帝事件先後順序",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【袁世凱四部曲：二革 → 正式總統 → 二十一條 → 稱帝】：1913年宋教仁遇刺引發二次革命（丙），平定後袁當選正式大總統（乙）；1915年為換取日本支持稱帝接受二十一條（甲），最後年底稱帝（丁）。",
+    "stem": "袁世凱在民國初年為成就個人政治野心，企圖稱帝，採取下列行為，若依照先後順序排列，何者正確？\n• 甲：接受部分二十一條要求\n• 乙：當選第一任正式大總統\n• 丙：鎮壓二次革命\n• 丁：接受推戴為皇帝\n\n○ (A) 丁丙乙甲\n○ (B) 丙乙甲丁\n○ (C) 甲丁丙乙\n○ (D) 乙丁丙甲。",
+    "answer": "(B) 丙乙甲丁",
+    "explanation": "1913年鎮壓二次革命（丙）→ 當選正式大總統（乙）→ 1915年接受二十一條（甲）→ 稱帝（丁），選(B)。",
+    "solution": "1913年鎮壓二次革命（丙）→ 當選正式大總統（乙）→ 1915年接受二十一條（甲）→ 稱帝（丁），選(B)。",
     "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
