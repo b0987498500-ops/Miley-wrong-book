@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v683';
+const STORAGE_KEY = 'miley_wrong_questions_v684';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24928,6 +24928,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "圖為中共自瑞金撤至陝北吳起鎮的長征路線（民國23～24年），屬十年建設期間。",
     "mistakeNote": "看到「瑞金→遵義→吳起鎮（延安）」即為中共長征；抗戰遷都是「南京→武漢→重慶」。",
     "diagramUrl": "assets/questions/q_soc_hist_long_march_map_734.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_parallelogram_4th_quadrant_735",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "坐標平面與平行四邊形頂點性質",
+    "errorReason": "觀念不懂",
+    "question": "在坐標平面上，已知 (0, 0)、(8, −2)、(2, 8) 為一平行四邊形的三個頂點，若另一頂點在第四象限，則此點坐標為何？\n\n○ (A) (6, −10)\n○ (B) (8, −12)\n○ (C) (6, −14)\n○ (D) (7, −8)",
+    "answer": "(A) (6, −10)",
+    "explanation": "平行四邊形對角頂點坐標和相等（對角線互相平分）：\n(0, 0)＋(8, −2)−(2, 8)＝(6, −10)，位在第四象限（＋, −），故選 (A)。",
+    "mistakeNote": "第四象限坐標為（＋, −）；沒指定頂點順序時有三種平行四邊形，用「對角頂點和相等」最快。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
