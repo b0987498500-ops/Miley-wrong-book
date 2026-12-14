@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v692';
+const STORAGE_KEY = 'miley_wrong_questions_v693';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25126,6 +25126,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "二次大戰後期，日本徵召擅長叢林戰的原住民入伍，組成高砂義勇隊遠赴南洋作戰，選項(B)的史尼育唔正是該組織最具代表性的人物。",
     "mistakeNote": "「高砂義勇隊」專門徵召擅長山林作戰的「臺灣原住民」（如史尼育唔／中村輝夫）；(A)(C) 為漢人，(D) 為日本人。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_jianan_irrigation_chart_744",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "日治時期農業與水利建設／嘉南大圳（水田與旱田面積占比變化）",
+    "errorReason": "圖表判讀",
+    "question": "下圖是與臺灣稻田相關的圖表。請問：關於這張圖表的資訊，下列何者正確？\n\n○ (A) 甲數值為旱田、乙數值為水田\n○ (B) 這張圖是在討論稻米與甘蔗種植數量的變化\n○ (C) 從圖表中可以看出興建大型水利設施的影響\n○ (D) 西元 1931 年後的數值變化，與稻米品種改良有關係",
+    "answer": "(C) 從圖表中可以看出興建大型水利設施的影響",
+    "explanation": "(A)甲數值為水田面積占比、乙數值為旱田面積占比；(B)若為稻米與甘蔗，兩種作物的產量均應向上爬升；(D)1931年後的數值變化，與水利設施的興建最有關係。",
+    "mistakeNote": "1930 年「嘉南大圳」完工後，大量旱田變水田（兩者占比相加恆為 100%，呈一升一降），故甲為水田、乙為旱田；1931 年後水田大增正是大型水利設施的成果。",
+    "diagramUrl": "assets/questions/q_soc_hist_jianan_irrigation_chart_744.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
