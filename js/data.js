@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v684';
+const STORAGE_KEY = 'miley_wrong_questions_v685';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24950,6 +24950,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "平行四邊形對角頂點坐標和相等（對角線互相平分）：\n(0, 0)＋(8, −2)−(2, 8)＝(6, −10)，位在第四象限（＋, −），故選 (A)。",
     "mistakeNote": "第四象限坐標為（＋, −）；沒指定頂點順序時有三種平行四邊形，用「對角頂點和相等」最快。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_parallelogram_interior_point_area_736",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "平行四邊形內部一點面積分割性質",
+    "errorReason": "觀念不懂",
+    "question": "如附圖，平行四邊形 ABCD 中，P 為內部任意一點，若 △PAB 面積＝21，△PAD 面積＝28，△PCD 面積＝24，則 △PBC 面積為何？\n\n○ (A) 17\n○ (B) 18\n○ (C) 19\n○ (D) 20。",
+    "answer": "(A) 17",
+    "explanation": "平行四邊形內部一點 P，兩組對角三角形面積和相等（各為總面積一半）：\n△PAB＋△PCD ＝ △PAD＋△PBC\n21＋24 ＝ 28＋△PBC → △PBC＝17，故選 (A)。",
+    "mistakeNote": "注意配對的是「相對」的兩個三角形（△PAB 配 △PCD，△PAD 配 △PBC），別加錯相鄰的！",
+    "diagramUrl": "assets/questions/q_math_parallelogram_interior_point_area_736.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
