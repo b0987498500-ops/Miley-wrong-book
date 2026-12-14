@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v677';
+const STORAGE_KEY = 'miley_wrong_questions_v678';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -24767,6 +24767,36 @@ const INITIAL_SEED_DATA = [
     "explanation": "「提倡白話文、民主與科學（德先生、賽先生）、批判儒家」為民初「新文化運動」核心內涵，故選(C)。",
     "solution": "「提倡白話文、民主與科學（德先生、賽先生）、批判儒家」為民初「新文化運動」核心內涵，故選(C)。",
     "diagramUrl": "assets/questions/q_soc_hist_new_culture_movement_728.png",
+    "errorCount": 1,
+    "ebbinghausStage": 1,
+    "consecutiveMastered": 0,
+    "isArchived": false,
+    "nextReviewDate": "2026-12-14",
+    "isReviewed": false,
+    "reviewStatus": "unreviewed",
+    "lastReviewDecision": null,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_golden_decade_fabi_bc93_729",
+    "examPeriod": "一段",
+    "curriculumScope": "review",
+    "subject": "社會",
+    "errorReason": "觀念不懂",
+    "concept": "社會／歷史／黃金十年財政改革：廢兩改元與法幣政策（93年第一次基測）",
+    "uploadDate": "2026-12-14",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "weekLabel": "2026-12-14 (最新週次)",
+    "isGuessedOrUnstable": false,
+    "mistakeNote": "💡 易錯筆記【黃金十年幣制兩步驟】：1928～1937 黃金十年期間，國民政府先「廢兩改元」（廢銀兩、改銀元），再推行「法幣政策」（中央、中國、交通、農民四大銀行發行紙幣），穩定全國金融！",
+    "stem": "陳奶奶回憶說：「在那個年代，市面流通著各種貨幣，後來政府廢除銀兩，規定一律改用銀元；再過一陣子，政府規定只能用指定銀行發行的紙幣，終於解除了幣制混亂的局面。」陳奶奶描述的應是下列哪一時期？【93年第1次基測】\n\n○ (A) 民國 17～26 年黃金十年\n○ (B) 民國 26～34 年八年抗戰\n○ (C) 民國 35～38 年國共內戰\n○ (D) 民國 62～68 年十項建設。",
+    "answer": "(A) 民國 17～26 年黃金十年",
+    "explanation": "黃金十年（民國17～26年），國民政府在財政方面的改革有：(1)廢兩改元—廢除銀兩，改用銀元；(2)法幣政策—中央、中國、交通、農民銀行發行通用貨幣。",
+    "solution": "黃金十年（民國17～26年），國民政府在財政方面的改革有：(1)廢兩改元—廢除銀兩，改用銀元；(2)法幣政策—中央、中國、交通、農民銀行發行通用貨幣。",
+    "diagramUrl": "",
     "errorCount": 1,
     "ebbinghausStage": 1,
     "consecutiveMastered": 0,
