@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v698';
+const STORAGE_KEY = 'miley_wrong_questions_v699';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25258,6 +25258,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "日本曾以東北地區的鐵路遭受破壞為由，大舉出兵東北，東北許多地方陸續淪陷，因蔣中正抱持「安內攘外」政策，故地方守軍紛紛撤離東北，即九一八事變。",
     "mistakeNote": "關鍵線索「東北、鐵路受襲、瀋城（瀋陽）」＝1931 年「九一八事變」；「安內攘外」政策使東北守軍撤離，隔年日本扶植「滿洲國」。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_bisector_eight_shape_angle_750",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "角平分線與 8 字形對頂角求角度",
+    "errorReason": "觀念不懂",
+    "question": "如附圖，AP 平分∠BAD，CP 平分∠BCD，且∠ABC＝50°，∠ADC＝75°，則∠APC＝？\n\n○ (A) 65.5°\n○ (B) 63°\n○ (C) 62.5°\n○ (D) 61°",
+    "answer": "(C) 62.5°",
+    "explanation": "設∠BAP＝∠PAD＝x°，∠BCP＝∠PCD＝y°。\n由「8字形」對頂角相等：\n① 50°＋x°＝∠APC＋y°\n② ∠APC＋x°＝75°＋y°\n①＋② 消去 x、y：2∠APC＝50°＋75°＝125° ⇒ ∠APC＝62.5°，選 (C)。",
+    "mistakeNote": "看到「雙角平分線＋8字形」，將平分的兩角各設為 x°、y°，列出兩個 8 字形內角等式相加消去未知數，即得 ∠APC＝(∠B＋∠D)÷2！",
+    "diagramUrl": "assets/questions/q_math_bisector_eight_shape_angle_750.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
