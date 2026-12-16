@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v701';
+const STORAGE_KEY = 'miley_wrong_questions_v702';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25324,6 +25324,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "在 △DAE 與 △CBE 中，\n∵∠C＝∠D＝90°，∠DEA＝∠CEB（對頂角）\n∴∠DAC＝∠CBE，故選 (B)。",
     "mistakeNote": "兩個直角三角形構成「8 字形」對頂角，已有兩角相等（90° 與對頂角），第三角必相等（∠DAC＝∠CBE）；題目未給 AC＝BD，不可誤選 (A)！",
     "diagramUrl": "assets/questions/q_math_right_triangle_vertical_angles_752.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_parallelogram_sas_similarity_753",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "平行四邊形內錯角與 SAS 相似三角形求邊長",
+    "errorReason": "觀念不懂",
+    "question": "如附圖，在平行四邊形 ABCD 中，E 為 CD 上一點，若 AB＝9，AE＝8，BE＝6，DE＝5，則 AD＝？\n\n○ (A) 5\n○ (B) 16/3\n○ (C) 11/2\n○ (D) 6",
+    "answer": "(B) 16/3",
+    "explanation": "在 △ABE 與 △BEC 中：\n∵AB//CD ⇒ ∠ABE＝∠BEC（內錯角），且 CE＝9−5＝4。\n又 AB：BE＝9：6＝3：2，BE：CE＝6：4＝3：2 ⇒ △ABE～△BEC（SAS 相似）。\n∴AE：BC＝8：BC＝3：2 ⇒ AD＝BC＝16/3，選 (B)。",
+    "mistakeNote": "先算出 CE＝CD−DE＝9−5＝4，發現 AB：BE＝BE：CE＝3：2 且夾角 ∠ABE＝∠BEC 相等，即可用 SAS 相似求出 BC（＝AD）！",
+    "diagramUrl": "assets/questions/q_math_parallelogram_sas_similarity_753.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
