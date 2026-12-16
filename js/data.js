@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v700';
+const STORAGE_KEY = 'miley_wrong_questions_v701';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25302,6 +25302,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "∵△BEI ≅ △CEJ（ASA 全等性質），\n∴四邊形 EICJ 面積＝△EIC＋△CEJ＝△EIC＋△BEI＝△BEC\n＝(1/4)×正方形 ABCD 面積＝(1/4)×6²＝9，選 (C)。",
     "mistakeNote": "正方形中心對頂點旋轉重疊面積恆為原正方形的 1/4（與 CJ＝2 長度無關），利用 △BEI ≅ △CEJ（ASA）拼補成 △BEC 即可秒解！",
     "diagramUrl": "assets/questions/q_math_square_rotation_overlap_area_751.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_right_triangle_vertical_angles_752",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "直角三角形與對頂角（8 字形內角相等性質）",
+    "errorReason": "觀念不懂",
+    "question": "如附圖，△ABC、△ABD 皆為直角三角形，∠D＝∠C＝90°，AC、BD 相交於 E 點，則下列敘述何者一定正確？\n\n○ (A) ∠EAB＝∠EBA\n○ (B) ∠DAC＝∠CBE\n○ (C) ∠AEB＝90°\n○ (D) ∠BAE＝∠CBE",
+    "answer": "(B) ∠DAC＝∠CBE",
+    "explanation": "在 △DAE 與 △CBE 中，\n∵∠C＝∠D＝90°，∠DEA＝∠CEB（對頂角）\n∴∠DAC＝∠CBE，故選 (B)。",
+    "mistakeNote": "兩個直角三角形構成「8 字形」對頂角，已有兩角相等（90° 與對頂角），第三角必相等（∠DAC＝∠CBE）；題目未給 AC＝BD，不可誤選 (A)！",
+    "diagramUrl": "assets/questions/q_math_right_triangle_vertical_angles_752.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,

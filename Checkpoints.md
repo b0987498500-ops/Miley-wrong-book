@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.94] - 2026-12-17
+- **題庫擴充**：收錄「數學」科【直角三角形與對頂角（8 字形內角相等性質）】幾何圖表題（Q752），裁切保存純淨幾何圖至 `assets/questions/q_math_right_triangle_vertical_angles_752.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 855 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v701`，`index.html` 同步更新 `sw.js?v=474` 與 `js/data.js?v=701`，`sw.js` 升級為 `miley-pwa-cache-v6.63`。
+
 ## [v6.93] - 2026-12-17
 - **題庫擴充**：收錄「數學」科【正方形旋轉重疊面積與 ASA 全等拼補（1/4 面積性質）】幾何圖表題（Q751），裁切保存純淨幾何圖至 `assets/questions/q_math_square_rotation_overlap_area_751.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 854 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v700`，`index.html` 同步更新 `sw.js?v=473` 與 `js/data.js?v=700`，`sw.js` 升級為 `miley-pwa-cache-v6.62`。
