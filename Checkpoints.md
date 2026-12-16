@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.96] - 2026-12-17
+- **題庫擴充**：收錄「數學」科【雙正三角形 SAS 全等與 AA 相似（8 字形轉移角度）】幾何圖表題（Q754），裁切保存純淨幾何圖至 `assets/questions/q_math_equilateral_sas_congruence_angle_754.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 857 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v703`，`index.html` 同步更新 `sw.js?v=476` 與 `js/data.js?v=703`，`sw.js` 升級為 `miley-pwa-cache-v6.65`。
+
 ## [v6.95] - 2026-12-17
 - **題庫擴充**：收錄「數學」科【平行四邊形內錯角與 SAS 相似三角形求邊長】幾何圖表題（Q753），裁切保存純淨幾何圖至 `assets/questions/q_math_parallelogram_sas_similarity_753.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 856 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v702`，`index.html` 同步更新 `sw.js?v=475` 與 `js/data.js?v=702`，`sw.js` 升級為 `miley-pwa-cache-v6.64`。

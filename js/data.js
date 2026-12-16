@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v702';
+const STORAGE_KEY = 'miley_wrong_questions_v703';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25346,6 +25346,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "在 △ABE 與 △BEC 中：\n∵AB//CD ⇒ ∠ABE＝∠BEC（內錯角），且 CE＝9−5＝4。\n又 AB：BE＝9：6＝3：2，BE：CE＝6：4＝3：2 ⇒ △ABE～△BEC（SAS 相似）。\n∴AE：BC＝8：BC＝3：2 ⇒ AD＝BC＝16/3，選 (B)。",
     "mistakeNote": "先算出 CE＝CD−DE＝9−5＝4，發現 AB：BE＝BE：CE＝3：2 且夾角 ∠ABE＝∠BEC 相等，即可用 SAS 相似求出 BC（＝AD）！",
     "diagramUrl": "assets/questions/q_math_parallelogram_sas_similarity_753.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_equilateral_sas_congruence_angle_754",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "雙正三角形 SAS 全等與 AA 相似（8 字形轉移角度）",
+    "errorReason": "觀念不懂",
+    "question": "如附圖，在 △ABC 中，AC＝BC，以 AB、AC 為邊向外作正 △ABD、正 △ACE，AB、BE 分別與 CD 交於 F、P 兩點，若 ∠BAC＝50°，則 ∠BPC＝？\n\n○ (A) 130°\n○ (B) 120°\n○ (C) 110°\n○ (D) 100°",
+    "answer": "(B) 120°",
+    "explanation": "∵AD＝AB，AC＝AE，∠CAD＝∠EAB＝60°＋50°＝110°\n∴△ADC ≅ △ABE（SAS 全等）⇒ ∠ADC＝∠ABE。\n又 △ADF～△PBF（AA 相似）⇒ ∠BPF＝∠DAF＝60°。\n∴∠BPC＝180°−60°＝120°，選 (B)。",
+    "mistakeNote": "共頂點雙正三角形必找 SAS 全等（△ADC ≅ △ABE），再利用 8 字形對頂角（AA 相似）把 ∠DAF＝60° 轉移到 ∠BPF，最後用平角 180°−60°＝120° 秒解！",
+    "diagramUrl": "assets/questions/q_math_equilateral_sas_congruence_angle_754.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
