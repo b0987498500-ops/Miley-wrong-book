@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v699';
+const STORAGE_KEY = 'miley_wrong_questions_v700';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25280,6 +25280,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "設∠BAP＝∠PAD＝x°，∠BCP＝∠PCD＝y°。\n由「8字形」對頂角相等：\n① 50°＋x°＝∠APC＋y°\n② ∠APC＋x°＝75°＋y°\n①＋② 消去 x、y：2∠APC＝50°＋75°＝125° ⇒ ∠APC＝62.5°，選 (C)。",
     "mistakeNote": "看到「雙角平分線＋8字形」，將平分的兩角各設為 x°、y°，列出兩個 8 字形內角等式相加消去未知數，即得 ∠APC＝(∠B＋∠D)÷2！",
     "diagramUrl": "assets/questions/q_math_bisector_eight_shape_angle_750.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_square_rotation_overlap_area_751",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "正方形旋轉重疊面積與 ASA 全等拼補（1/4 面積性質）",
+    "errorReason": "觀念不懂",
+    "question": "如附圖，兩張全等的正方形 ABCD、EFGH，其邊長皆為 6，正方形 ABCD 的對角線交點 O 恰好和正方形 EFGH 的頂點 E 重合，旋轉正方形 EFGH，使 EH 和 CD 交於 J 點，EF 和 BC 交於 I 點，若 CJ＝2，則兩正方形重疊部分的四邊形 EICJ 面積為何？\n\n○ (A) 6\n○ (B) 6√2\n○ (C) 9\n○ (D) 12",
+    "answer": "(C) 9",
+    "explanation": "∵△BEI ≅ △CEJ（ASA 全等性質），\n∴四邊形 EICJ 面積＝△EIC＋△CEJ＝△EIC＋△BEI＝△BEC\n＝(1/4)×正方形 ABCD 面積＝(1/4)×6²＝9，選 (C)。",
+    "mistakeNote": "正方形中心對頂點旋轉重疊面積恆為原正方形的 1/4（與 CJ＝2 長度無關），利用 △BEI ≅ △CEJ（ASA）拼補成 △BEC 即可秒解！",
+    "diagramUrl": "assets/questions/q_math_square_rotation_overlap_area_751.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
