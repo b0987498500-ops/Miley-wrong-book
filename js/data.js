@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v706';
+const STORAGE_KEY = 'miley_wrong_questions_v707';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25544,6 +25544,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "句尾有 of the two（兩者之中），表示「兩者之間較……的那一個」，文法固定使用「the ＋ 比較級」，不加 than，也不用最高級，故選 (C) the taller。",
     "mistakeNote": "看到 of the two 要立刻反應：只有兩個人不能用最高級 the tallest，且必須加定冠詞 the 特指其中較高的那位（the ＋ 比較級）。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_bisector_sas_isosceles_angle_763",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-18",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "角平分線截長補短（SAS 全等與等腰三角形求角度）",
+    "errorReason": "觀念不懂",
+    "question": "如附圖，∠1＝∠2，AB＞AC，PB＝PC，∠ACP＝118°，則 ∠PBA＝？\n\n○ (A) 62°\n○ (B) 68°\n○ (C) 58°\n○ (D) 52°",
+    "answer": "(A) 62°",
+    "explanation": "在 AB 上取一點 D，使 AD＝AC。\n∵AC＝AD，∠1＝∠2，PA＝PA ⇒ △ACP ≅ △ADP（SAS 全等）\n∴∠ADP＝∠ACP＝118°，PD＝PC＝PB。\n又 △PDB 為等腰三角形，∴∠PBA＝∠PDB＝180°−118°＝62°，選 (A)。",
+    "mistakeNote": "看到「角平分線（∠1＝∠2）」＋「兩邊不等長（AB＞AC）」，在長邊 AB 上截出 AD＝AC 造出 SAS 全等，再把條件轉移到等腰 △PDB 上即可秒解！",
+    "diagramUrl": "assets/questions/q_math_bisector_sas_isosceles_angle_763.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,

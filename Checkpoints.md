@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.00] - 2026-12-18
+- **題庫擴充**：收錄「數學」科【角平分線截長補短（SAS 全等與等腰三角形求角度）】幾何圖表題（Q763），裁切並徹底清除粉紅色輔助線 `PD`、點 `D` 與等長雙斜線標記後保存純淨圖形至 `assets/questions/q_math_bisector_sas_isosceles_angle_763.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 866 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v707`，`index.html` 同步更新 `sw.js?v=480` 與 `js/data.js?v=707`，`sw.js` 升級為 `miley-pwa-cache-v6.69`。
+
 ## [v6.99] - 2026-12-17
 - **題庫擴充**：依使用者指定收錄「英文」科 4 題純文字文法複習題（原卷第 5、12、13、19 題），包含【had better ＋ 原形動詞】（Q759）、【使役動詞 have ＋ 受詞 ＋ 原形動詞】（Q760）、【準使役動詞 help ＋ 受詞 ＋ (to) 原形動詞】（Q761）、【比較級特殊句型 the ＋ 比較級 ＋ of the two】（Q762），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 865 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v706`，`index.html` 同步更新 `sw.js?v=479` 與 `js/data.js?v=706`，`sw.js` 升級為 `miley-pwa-cache-v6.68`。
