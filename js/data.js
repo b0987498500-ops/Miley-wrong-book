@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v703';
+const STORAGE_KEY = 'miley_wrong_questions_v704';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25368,6 +25368,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "∵AD＝AB，AC＝AE，∠CAD＝∠EAB＝60°＋50°＝110°\n∴△ADC ≅ △ABE（SAS 全等）⇒ ∠ADC＝∠ABE。\n又 △ADF～△PBF（AA 相似）⇒ ∠BPF＝∠DAF＝60°。\n∴∠BPC＝180°−60°＝120°，選 (B)。",
     "mistakeNote": "共頂點雙正三角形必找 SAS 全等（△ADC ≅ △ABE），再利用 8 字形對頂角（AA 相似）把 ∠DAF＝60° 轉移到 ∠BPF，最後用平角 180°−60°＝120° 秒解！",
     "diagramUrl": "assets/questions/q_math_equilateral_sas_congruence_angle_754.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_northern_expedition_755",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "國民政府北伐／軍閥起源、寧漢分裂、濟南慘案與東北易幟",
+    "errorReason": "觀念不懂",
+    "question": "民國 15 年，國民政府決定進行北伐，以武力統一中國。最終，在民國 17 年完成北伐，結束軍閥統治。關於這場改變中華民國命運的內戰，下列相關敘述，何者正確？\n\n○ (A) 討伐的對象為袁世凱所培養的軍官\n○ (B) 因日本阻撓北伐，因而引發寧漢分裂\n○ (C) 中共刻意製造濟南慘案，造成死傷慘重\n○ (D) 張作霖宣布歸順國民政府，中國完成統一",
+    "answer": "(A) 討伐的對象為袁世凱所培養的軍官",
+    "explanation": "(B)寧漢分裂為革命政府內部分裂；(C)日本製造濟南慘案；(D)張學良東北易幟歸順國民政府。",
+    "mistakeNote": "北伐三大事件別搞混：「寧漢分裂」是國共／內部政爭；「濟南慘案（五三慘案）」是日本阻撓；「東北易幟」是張作霖之子張學良宣布歸順。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,

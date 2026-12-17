@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.97] - 2026-12-17
+- **題庫擴充**：收錄「社會（歷史）」科【國民政府北伐／軍閥起源、寧漢分裂、濟南慘案與東北易幟】純文字複習題（Q755），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 858 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v704`，`index.html` 同步更新 `sw.js?v=477` 與 `js/data.js?v=704`，`sw.js` 升級為 `miley-pwa-cache-v6.66`。
+
 ## [v6.96] - 2026-12-17
 - **題庫擴充**：收錄「數學」科【雙正三角形 SAS 全等與 AA 相似（8 字形轉移角度）】幾何圖表題（Q754），裁切保存純淨幾何圖至 `assets/questions/q_math_equilateral_sas_congruence_angle_754.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 857 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v703`，`index.html` 同步更新 `sw.js?v=476` 與 `js/data.js?v=703`，`sw.js` 升級為 `miley-pwa-cache-v6.65`。
