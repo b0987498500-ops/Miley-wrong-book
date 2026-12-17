@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v705';
+const STORAGE_KEY = 'miley_wrong_questions_v706';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25455,6 +25455,94 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 有期徒刑",
     "explanation": "少年犯罪情節重大移送地檢署起訴後，適用「少年刑事案件」程序，判處刑罰（如徒刑、拘役、罰金）。",
     "mistakeNote": "《少年事件處理法》分兩種：「少年保護事件」裁定保護處分；情節重大移送檢察官公訴者為「少年刑事案件」，判處刑罰（如(A)有期徒刑）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_had_better_base_verb_759",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／情態與助動詞片語（had better ＋ 原形動詞）",
+    "errorReason": "觀念不懂",
+    "question": "If you can't come home before 9:30, you had better ______ your homework first.\n\n○ (A) finish\n○ (B) to finish\n○ (C) finished\n○ (D) finishing",
+    "answer": "(A) finish",
+    "explanation": "had better 意為「最好……」，後方必須接原形動詞（否定為 had better not ＋ 原形動詞），故選 (A) finish。",
+    "mistakeNote": "had better 中的 had 不是過去式助動詞，而是固定片語，後面一律直接加原形動詞，不可加 to、-ed 或 -ing。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_causative_have_wash_760",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／使役動詞（have ＋ 受詞 ＋ 原形動詞）",
+    "errorReason": "觀念不懂",
+    "question": "Mrs. Wilson ______ her son wash the dishes after dinner.\n\n○ (A) had\n○ (B) told\n○ (C) wanted\n○ (D) needed",
+    "answer": "(A) had",
+    "explanation": "受詞 her son 後方接的是原形動詞 wash，只有使役動詞 had（have 的過去式）後方可接原形動詞；told、wanted、needed 後方皆須接 to wash。",
+    "mistakeNote": "三大使役動詞 make、have、let 後方接原形動詞；一般動詞 tell、want、need、ask 則必須搭配「to ＋ 原形動詞」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_help_base_verb_761",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／準使役動詞（help ＋ 受詞 ＋ 原形動詞／to V）",
+    "errorReason": "觀念不懂",
+    "question": "Steven is my good friend. He always helps me ______ my math homework.\n\n○ (A) do\n○ (B) does\n○ (C) doing\n○ (D) did",
+    "answer": "(A) do",
+    "explanation": "help 搭配受詞的句型為「help ＋ 受詞 ＋ (to) ＋ 原形動詞」（to 可省略），選項中只有 (A) do 為原形動詞。",
+    "mistakeNote": "help 接人當受詞時，後方動作只能用「原形動詞」或「to ＋ 原形動詞」，不可受主詞影響加 s（does），也不可用 doing 或過去式 did。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_comparative_of_the_two_762",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／比較級特殊句型（the ＋ 比較級 ＋ of the two）",
+    "errorReason": "觀念不懂",
+    "question": "There are two girls singing in the front of the classroom, and my daughter is ______ of the two.\n\n○ (A) taller than\n○ (B) the tallest\n○ (C) the taller\n○ (D) taller",
+    "answer": "(C) the taller",
+    "explanation": "句尾有 of the two（兩者之中），表示「兩者之間較……的那一個」，文法固定使用「the ＋ 比較級」，不加 than，也不用最高級，故選 (C) the taller。",
+    "mistakeNote": "看到 of the two 要立刻反應：只有兩個人不能用最高級 the tallest，且必須加定冠詞 the 特指其中較高的那位（the ＋ 比較級）。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
