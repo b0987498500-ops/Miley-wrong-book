@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v707';
+const STORAGE_KEY = 'miley_wrong_questions_v708';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25566,6 +25566,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "在 AB 上取一點 D，使 AD＝AC。\n∵AC＝AD，∠1＝∠2，PA＝PA ⇒ △ACP ≅ △ADP（SAS 全等）\n∴∠ADP＝∠ACP＝118°，PD＝PC＝PB。\n又 △PDB 為等腰三角形，∴∠PBA＝∠PDB＝180°−118°＝62°，選 (A)。",
     "mistakeNote": "看到「角平分線（∠1＝∠2）」＋「兩邊不等長（AB＞AC）」，在長邊 AB 上截出 AD＝AC 造出 SAS 全等，再把條件轉移到等腰 △PDB 上即可秒解！",
     "diagramUrl": "assets/questions/q_math_bisector_sas_isosceles_angle_763.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_odd_even_algebra_764",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-18",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "奇偶數性質與代數式奇偶判別",
+    "errorReason": "觀念不懂",
+    "question": "若 m 為奇數，n 為偶數，則下列敘述中正確的有多少個？\n(甲) m²＋n 為奇數\n(乙) (m−n)² 為奇數\n(丙) m²＋mn−n² 為偶數\n(丁) (n/m) × (m/n) 為偶數\n\n○ (A) 1\n○ (B) 2\n○ (C) 3\n○ (D) 4",
+    "answer": "(B) 2",
+    "explanation": "(甲) 奇²＋偶＝奇＋偶＝奇（正確）\n(乙) (奇−偶)²＝奇²＝奇（正確）\n(丙) 奇²＋奇×偶−偶²＝奇＋偶−偶＝奇（錯誤）\n(丁) (n/m) × (m/n)＝1 為奇數（且 n＝0 時無意義，錯誤）\n故正確的有甲、乙共 2 個，選 (B)。",
+    "mistakeNote": "判斷奇偶性直接用「奇±偶＝奇、奇×偶＝偶」最快；(丁) 別忘記約分後等於 1（奇數），不是偶數！",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
