@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v704';
+const STORAGE_KEY = 'miley_wrong_questions_v705';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25389,6 +25389,72 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 討伐的對象為袁世凱所培養的軍官",
     "explanation": "(B)寧漢分裂為革命政府內部分裂；(C)日本製造濟南慘案；(D)張學良東北易幟歸順國民政府。",
     "mistakeNote": "北伐三大事件別搞混：「寧漢分裂」是國共／內部政爭；「濟南慘案（五三慘案）」是日本阻撓；「東北易幟」是張作霖之子張學良宣布歸順。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_civ_abandonment_criminal_liability_756",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "公民／刑法遺棄罪與刑事責任",
+    "errorReason": "觀念不懂",
+    "question": "芒果亂報：「一名現年62歲的男子，於今年1月中風，如今淪為人球，4名子女無人願意奉養，甚至將坐輪椅的父親推到其他手足住處門口後不管，任老父枯坐在屋外吹風。」\n\n上述選文中所提及的遺棄問題，若以我國法律規定來看，其子女將需要負擔何種責任？\n\n○ (A) 民事責任\n○ (B) 行政責任\n○ (C) 刑事責任\n○ (D) 道義責任",
+    "answer": "(C) 刑事責任",
+    "explanation": "遺棄無自救力之人屬《刑法》規定的遺棄罪，子女須負刑事責任。",
+    "mistakeNote": "遺棄直系血親尊親屬（如年邁中風父親）不只違背道德，更觸犯《刑法》遺棄罪，屬「刑事責任」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_civ_criminal_complaint_757",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "公民／刑事訴訟程序（告訴、告發與自訴）",
+    "errorReason": "觀念不懂",
+    "question": "15 歲的翹家少女芝喬結識 30 歲的慶鴻，兩人交往後同居。後來，父母找回芝喬，並且得知道兩人曾發生性行為，一氣之下，父母可採取何種法律程序，將慶鴻扭送警察局？\n\n○ (A) 提起告訴\n○ (B) 提起告發\n○ (C) 提起自訴\n○ (D) 提出訴願",
+    "answer": "(A) 提起告訴",
+    "explanation": "被害人或其法定代理人（父母）向警方或檢察官申告犯罪事實請求追訴，稱為「告訴」。",
+    "mistakeNote": "區分刑事程序：「告訴」限被害人／法定代理人／配偶；「告發」為第三人；「自訴」須委任律師向法院提出；「訴願」屬行政救濟。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_civ_juvenile_criminal_case_758",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-17",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "公民／少年事件處理法（少年刑事案件與刑罰）",
+    "errorReason": "觀念不懂",
+    "question": "17 歲就讀高中的阿光，夥同朋友持刀械向他人勒索財物，以致對方受到重傷，被逮捕後經少年法庭調查，認為阿光的犯罪情節重大，受刑事處分較為適當，將他移送地檢署由檢察官提起公訴，最後被判處刑罰定讞。上述阿光所受到的處罰最可能是下列何者？\n\n○ (A) 有期徒刑\n○ (B) 行政罰鍰\n○ (C) 損害賠償\n○ (D) 保護處分",
+    "answer": "(A) 有期徒刑",
+    "explanation": "少年犯罪情節重大移送地檢署起訴後，適用「少年刑事案件」程序，判處刑罰（如徒刑、拘役、罰金）。",
+    "mistakeNote": "《少年事件處理法》分兩種：「少年保護事件」裁定保護處分；情節重大移送檢察官公訴者為「少年刑事案件」，判處刑罰（如(A)有期徒刑）。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",

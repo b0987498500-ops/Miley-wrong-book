@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v6.98] - 2026-12-17
+- **題庫擴充**：收錄「社會（公民）」科 3 題純文字複習題，包含【刑法遺棄罪與刑事責任】（Q756）、【刑事訴訟程序（告訴、告發與自訴）】（Q757）、【少年事件處理法（少年刑事案件與刑罰）】（Q758），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 861 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v705`，`index.html` 同步更新 `sw.js?v=478` 與 `js/data.js?v=705`，`sw.js` 升級為 `miley-pwa-cache-v6.67`。
+
 ## [v6.97] - 2026-12-17
 - **題庫擴充**：收錄「社會（歷史）」科【國民政府北伐／軍閥起源、寧漢分裂、濟南慘案與東北易幟】純文字複習題（Q755），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 858 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v704`，`index.html` 同步更新 `sw.js?v=477` 與 `js/data.js?v=704`，`sw.js` 升級為 `miley-pwa-cache-v6.66`。
