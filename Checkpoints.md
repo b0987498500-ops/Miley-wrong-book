@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.02] - 2026-12-18
+- **題庫擴充**：收錄「數學」科【多項式展開、因式分解與整數倍數判別】純文字複習題（Q765），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 868 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v709`，`index.html` 同步更新 `sw.js?v=482` 與 `js/data.js?v=709`，`sw.js` 升級為 `miley-pwa-cache-v6.71`。
+
 ## [v7.01] - 2026-12-18
 - **題庫擴充**：收錄「數學」科【奇偶數性質與代數式奇偶判別】純文字複習題（Q764），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 867 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v708`，`index.html` 同步更新 `sw.js?v=481` 與 `js/data.js?v=708`，`sw.js` 升級為 `miley-pwa-cache-v6.70`。

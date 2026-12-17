@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v708';
+const STORAGE_KEY = 'miley_wrong_questions_v709';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25587,6 +25587,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 2",
     "explanation": "(甲) 奇²＋偶＝奇＋偶＝奇（正確）\n(乙) (奇−偶)²＝奇²＝奇（正確）\n(丙) 奇²＋奇×偶−偶²＝奇＋偶−偶＝奇（錯誤）\n(丁) (n/m) × (m/n)＝1 為奇數（且 n＝0 時無意義，錯誤）\n故正確的有甲、乙共 2 個，選 (B)。",
     "mistakeNote": "判斷奇偶性直接用「奇±偶＝奇、奇×偶＝偶」最快；(丁) 別忘記約分後等於 1（奇數），不是偶數！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_factorization_multiple_765",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-18",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "多項式展開、因式分解與整數倍數判別",
+    "errorReason": "觀念不懂",
+    "question": "設 a 為任意正整數，若 A＝(5a＋6)(3a−5)−8a，則 A 必為下列何者的倍數？\n\n○ (A) 4\n○ (B) 8\n○ (C) 20\n○ (D) 30",
+    "answer": "(D) 30",
+    "explanation": "A＝(5a＋6)(3a−5)−8a＝15a²−15a−30＝15(a²−a−2)＝15(a＋1)(a−2)。\n∵a＋1 與 a−2 相差 3，必為一奇一偶 ⇒ 乘積必為 2 的倍數。\n∴A 必為 15×2＝30 的倍數，選 (D)。",
+    "mistakeNote": "展開後先提公因式 15，再十字交乘因式分解為 15(a＋1)(a−2)；相差奇數（3）的兩整數必為「一奇一偶」，乘積必含因數 2！",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
