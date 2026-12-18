@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v713';
+const STORAGE_KEY = 'miley_wrong_questions_v714';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25698,6 +25698,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "1947 年國共內戰被中國共產黨俘虜並編入共軍；1950 年代韓戰中再被以美國為首的聯軍俘虜。",
     "mistakeNote": "抓準年份關鍵字：「1947 年華北參戰」＝國共內戰（被中共俘虜）；「1950 年代韓戰＋來歸義士」＝中共援朝被美軍（聯軍）俘虜後遣送來臺。",
     "diagramUrl": "assets/questions/q_soc_hist_korean_war_pow_105cap_769.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_vietnam_war_hippie_770",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-18",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／冷戰與越戰（1960年代美國反戰與嬉皮運動）",
+    "errorReason": "觀念不懂",
+    "question": "1960年代，一群被稱為「嬉皮士」的美國青年出現了。他們經常穿著色彩鮮豔的衣服，以展現追求自由奔放、反抗體制的理想。他們也積極參與社會運動，反對美國參與發生在亞洲的戰爭。請問，這些「嬉皮士」面對的大時代背景是？\n\n○ (A) 北韓出兵南韓\n○ (B) 東南亞國協成立\n○ (C) 日本轟炸珍珠港\n○ (D) 越共勢力的擴張",
+    "answer": "(D) 越共勢力的擴張",
+    "explanation": "1960 年代美國介入越戰抵抗北越共產勢力，死傷慘重，引發國內反戰與嬉皮運動。",
+    "mistakeNote": "記住冷戰亞洲戰事年代：「1950～1953 韓戰（北韓出兵南韓）」；「1960 年代越戰（美國反戰、嬉皮運動）」；珍珠港事變則在 1941 年。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
