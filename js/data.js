@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v710';
+const STORAGE_KEY = 'miley_wrong_questions_v711';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25632,6 +25632,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "甲午戰爭失敗後，各國紛紛瓜分中國，租借港灣，德國就是在瓜分風潮時享有山東權利。",
     "mistakeNote": "甲午戰後列強掀起瓜分風潮，德國強租膠州灣並將山東劃為勢力範圍；袁世凱接受日本「二十一條」則是讓日本繼承德國在山東的特權。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_shenyang_timezone_103cap_767",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-18",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／二十世紀東北政權更迭與時區變遷（瀋陽・103年會考）",
+    "errorReason": "觀念不懂",
+    "question": "各地所採用的時區及標準時間名稱，有時會隨著當地的政治勢力改變而有所不同。附圖為二十世紀時，某座城市在十餘年內所屬時區及標準時間名稱的轉變。此城市最可能為下列何者？【103年會考】\n\n○ (A) 香港\n○ (B) 臺北\n○ (C) 重慶\n○ (D) 瀋陽",
+    "answer": "(D) 瀋陽",
+    "explanation": "該城市依序受日本（滿洲國）、中華民國、中華人民共和國統治，四選項中唯東北的瀋陽符合。",
+    "mistakeNote": "看到「東京 135°E → 南京 120°E → 北京 120°E」政權順序：臺北沒有變成「北京標準時」，重慶未被日本長期統治，故選位於東北的 (D) 瀋陽！",
+    "diagramUrl": "assets/questions/q_soc_hist_shenyang_timezone_103cap_767.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,

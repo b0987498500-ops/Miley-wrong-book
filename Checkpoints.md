@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.04] - 2026-12-18
+- **題庫擴充**：收錄「社會（歷史）」科【二十世紀東北政權更迭與時區變遷（瀋陽・103年會考）】圖表題（Q767），裁切保存時區轉變流程圖至 `assets/questions/q_soc_hist_shenyang_timezone_103cap_767.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 870 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v711`，`index.html` 同步更新 `sw.js?v=484` 與 `js/data.js?v=711`，`sw.js` 升級為 `miley-pwa-cache-v6.73`。
+
 ## [v7.03] - 2026-12-18
 - **題庫擴充**：收錄「社會（歷史）」科【甲午戰後瓜分風潮與五四運動（山東特權由來・103年會考）】純文字複習題（Q766），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 869 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v710`，`index.html` 同步更新 `sw.js?v=483` 與 `js/data.js?v=710`，`sw.js` 升級為 `miley-pwa-cache-v6.72`。
