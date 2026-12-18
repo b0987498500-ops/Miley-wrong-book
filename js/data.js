@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v716';
+const STORAGE_KEY = 'miley_wrong_questions_v717';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25762,7 +25762,7 @@ const INITIAL_SEED_DATA = [
     "question": "附圖為現今某一區域組織的會員國分布圖及其會旗，有關此一區域組織的分析，下列何者敘述正確？\n\n○ (A) 中華人民共和國和中華民國各於 2001 年與 2002 年加入\n○ (B) 其前身為美蘇冷戰下，美國所主導的東南亞公約組織\n○ (C) 會員國基於不結盟，希望自主發展區域經濟合作\n○ (D) 此一組織因 1955 年越戰爆發而瓦解",
     "answer": "(C) 會員國基於不結盟，希望自主發展區域經濟合作",
     "explanation": "圖為東南亞國協（ASEAN），1967 年成立，以不結盟立場促進區域經濟合作；(A)為 WTO、(B)(D)無關。",
-    "mistakeNote": "辨識「十束稻穗會旗＋東南亞地圖」＝東南亞國協（ASEAN）；常與「2001／2002 兩岸加入的 WTO」及「冷戰軍事同盟東南亞公約組織」混淆！",
+    "mistakeNote": "① 辨識「十束稻穗會旗＋東南亞地圖」＝東南亞國協（ASEAN），1967 年由「印尼、馬來西亞、新加坡、菲律賓、泰國」五個反共／非共國家創立。\n② 1991 年蘇聯解體後，陸續接納越南、緬甸、寮國、柬埔寨等共產國家。\n③「東協＋3」＝東協＋中、日、韓；「東協＋5＝RCEP」，但臺灣因外交孤立（中國因素）無法加入整合。",
     "diagramUrl": "assets/questions/q_soc_hist_asean_map_flag_772.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
