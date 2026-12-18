@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v715';
+const STORAGE_KEY = 'miley_wrong_questions_v716';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25742,6 +25742,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "漫畫諷刺「蘇俄帝國主義者」驅使中共投入韓戰，屬反共陣營宣傳，故只會出現在民主陣營的南韓。",
     "mistakeNote": "冷戰時期「中共、蘇聯、北韓」同屬共產陣營；漫畫稱蘇聯為「蘇俄帝國主義者」，明顯站在反共／民主陣營立場，故選 (D) 南韓。",
     "diagramUrl": "assets/questions/q_soc_hist_korean_war_propaganda_cartoon_771.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_asean_map_flag_772",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-18",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／區域組織：東南亞國協（ASEAN）不結盟與區域經濟合作",
+    "errorReason": "觀念不懂",
+    "question": "附圖為現今某一區域組織的會員國分布圖及其會旗，有關此一區域組織的分析，下列何者敘述正確？\n\n○ (A) 中華人民共和國和中華民國各於 2001 年與 2002 年加入\n○ (B) 其前身為美蘇冷戰下，美國所主導的東南亞公約組織\n○ (C) 會員國基於不結盟，希望自主發展區域經濟合作\n○ (D) 此一組織因 1955 年越戰爆發而瓦解",
+    "answer": "(C) 會員國基於不結盟，希望自主發展區域經濟合作",
+    "explanation": "圖為東南亞國協（ASEAN），1967 年成立，以不結盟立場促進區域經濟合作；(A)為 WTO、(B)(D)無關。",
+    "mistakeNote": "辨識「十束稻穗會旗＋東南亞地圖」＝東南亞國協（ASEAN）；常與「2001／2002 兩岸加入的 WTO」及「冷戰軍事同盟東南亞公約組織」混淆！",
+    "diagramUrl": "assets/questions/q_soc_hist_asean_map_flag_772.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
