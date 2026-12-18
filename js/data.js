@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v709';
+const STORAGE_KEY = 'miley_wrong_questions_v710';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25609,6 +25609,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 30",
     "explanation": "A＝(5a＋6)(3a−5)−8a＝15a²−15a−30＝15(a²−a−2)＝15(a＋1)(a−2)。\n∵a＋1 與 a−2 相差 3，必為一奇一偶 ⇒ 乘積必為 2 的倍數。\n∴A 必為 15×2＝30 的倍數，選 (D)。",
     "mistakeNote": "展開後先提公因式 15，再十字交乘因式分解為 15(a＋1)(a−2)；相差奇數（3）的兩整數必為「一奇一偶」，乘積必含因數 2！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_shandong_privilege_103cap_766",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-18",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／甲午戰後瓜分風潮與五四運動（山東特權由來・103年會考）",
+    "errorReason": "觀念不懂",
+    "question": "民國八年五月四日，許多學生聚集在北京天安門前示威，抗議巴黎和會將德國在山東的特權轉給日本，是為「五四運動」。當時德國為何會在山東享有特權？【103年會考】\n\n○ (A) 從甲午戰爭後列強瓜分風潮中奪取利益\n○ (B) 因公使被殺而在《辛丑和約》獲得補償\n○ (C) 袁世凱為了稱帝而對列強所做的讓步\n○ (D) 協助清廷推行自強運動而獲得的贈與",
+    "answer": "(A) 從甲午戰爭後列強瓜分風潮中奪取利益",
+    "explanation": "甲午戰爭失敗後，各國紛紛瓜分中國，租借港灣，德國就是在瓜分風潮時享有山東權利。",
+    "mistakeNote": "甲午戰後列強掀起瓜分風潮，德國強租膠州灣並將山東劃為勢力範圍；袁世凱接受日本「二十一條」則是讓日本繼承德國在山東的特權。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
