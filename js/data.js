@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v714';
+const STORAGE_KEY = 'miley_wrong_questions_v715';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25720,6 +25720,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "1960 年代美國介入越戰抵抗北越共產勢力，死傷慘重，引發國內反戰與嬉皮運動。",
     "mistakeNote": "記住冷戰亞洲戰事年代：「1950～1953 韓戰（北韓出兵南韓）」；「1960 年代越戰（美國反戰、嬉皮運動）」；珍珠港事變則在 1941 年。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_korean_war_propaganda_cartoon_771",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-18",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／冷戰陣營對立與韓戰政治宣傳漫畫",
+    "errorReason": "觀念不懂",
+    "question": "附圖是1950年代，來自某地的政治宣傳漫畫。此漫畫經翻譯後，只在政治立場相同的地區出版刊行。\n請問：依據漫畫內容來看，這張漫畫最有可能會在哪一個國家出現？\n\n○ (A) 中共\n○ (B) 蘇聯\n○ (C) 北韓\n○ (D) 南韓",
+    "answer": "(D) 南韓",
+    "explanation": "漫畫諷刺「蘇俄帝國主義者」驅使中共投入韓戰，屬反共陣營宣傳，故只會出現在民主陣營的南韓。",
+    "mistakeNote": "冷戰時期「中共、蘇聯、北韓」同屬共產陣營；漫畫稱蘇聯為「蘇俄帝國主義者」，明顯站在反共／民主陣營立場，故選 (D) 南韓。",
+    "diagramUrl": "assets/questions/q_soc_hist_korean_war_propaganda_cartoon_771.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,

@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.08] - 2026-12-18
+- **題庫擴充**：收錄「社會（歷史）」科【冷戰陣營對立與韓戰政治宣傳漫畫】圖表題（Q771），裁切保存宣傳漫畫至 `assets/questions/q_soc_hist_korean_war_propaganda_cartoon_771.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 874 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v715`，`index.html` 同步更新 `sw.js?v=488` 與 `js/data.js?v=715`，`sw.js` 升級為 `miley-pwa-cache-v6.77`。
+
 ## [v7.07] - 2026-12-18
 - **題庫擴充**：收錄「社會（歷史）」科【冷戰與越戰（1960年代美國反戰與嬉皮運動）】純文字複習題（Q770），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 873 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v714`，`index.html` 同步更新 `sw.js?v=487` 與 `js/data.js?v=714`，`sw.js` 升級為 `miley-pwa-cache-v6.76`。
