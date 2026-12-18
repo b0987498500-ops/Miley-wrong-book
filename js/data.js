@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v712';
+const STORAGE_KEY = 'miley_wrong_questions_v713';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25676,6 +25676,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "北伐統一完成，國民政府宣布正式進入以黨治國的訓政時期，財政上廢兩改元，以銀元取代銀兩，接著發行法幣，是十年建設（民國 17～26 年）的政策之一，故選(C)。",
     "mistakeNote": "看到「發行法幣、廢兩改元、中央／中國／交通銀行」＝北伐完成後的「十年建設」（民國 17～26 年）財政改革。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_korean_war_pow_105cap_769",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-18",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／國共內戰與韓戰（臺籍國軍被俘經歷・105年會考）",
+    "errorReason": "觀念不懂",
+    "question": "附圖是一幅歷史照片與說明，圖說人物曾兩度被俘。依據說明，此人最可能先後被下列何者所俘？【105年會考】\n\n○ (A) 日本、美國\n○ (B) 日本、中國國民黨\n○ (C) 中國共產黨、美國\n○ (D) 中國共產黨、北韓",
+    "answer": "(C) 中國共產黨、美國",
+    "explanation": "1947 年國共內戰被中國共產黨俘虜並編入共軍；1950 年代韓戰中再被以美國為首的聯軍俘虜。",
+    "mistakeNote": "抓準年份關鍵字：「1947 年華北參戰」＝國共內戰（被中共俘虜）；「1950 年代韓戰＋來歸義士」＝中共援朝被美軍（聯軍）俘虜後遣送來臺。",
+    "diagramUrl": "assets/questions/q_soc_hist_korean_war_pow_105cap_769.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
