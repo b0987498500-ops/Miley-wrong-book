@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v711';
+const STORAGE_KEY = 'miley_wrong_questions_v712';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25654,6 +25654,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "該城市依序受日本（滿洲國）、中華民國、中華人民共和國統治，四選項中唯東北的瀋陽符合。",
     "mistakeNote": "看到「東京 135°E → 南京 120°E → 北京 120°E」政權順序：臺北沒有變成「北京標準時」，重慶未被日本長期統治，故選位於東北的 (D) 瀋陽！",
     "diagramUrl": "assets/questions/q_soc_hist_shenyang_timezone_103cap_767.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_fabi_ten_year_construction_105cap_768",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-18",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／十年建設財政改革與發行法幣（105年會考）",
+    "errorReason": "觀念不懂",
+    "question": "在某本以近現代中國為背景的小說中寫到：「最近，國家開始實施新政策，由政府指定中央、交通、中國這幾家銀行發行法幣。我想，此政策若真能好好實行，改善過去幣制混亂的情況，買賣交易就比較好做了。」這段話所呈現的最可能是中國處於下列何種局勢下的情況？【105 年會考】\n\n○ (A) 戊戌變法期間，朝廷推動經濟改革\n○ (B) 八國聯軍結束，朝廷陸續推行新政\n○ (C) 北伐統一完成，政府致力建設發展\n○ (D) 八年抗戰後期，政府籌措資金抗日",
+    "answer": "(C) 北伐統一完成，政府致力建設發展",
+    "explanation": "北伐統一完成，國民政府宣布正式進入以黨治國的訓政時期，財政上廢兩改元，以銀元取代銀兩，接著發行法幣，是十年建設（民國 17～26 年）的政策之一，故選(C)。",
+    "mistakeNote": "看到「發行法幣、廢兩改元、中央／中國／交通銀行」＝北伐完成後的「十年建設」（民國 17～26 年）財政改革。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
