@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v726';
+const STORAGE_KEY = 'miley_wrong_questions_v727';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25388,7 +25388,7 @@ const INITIAL_SEED_DATA = [
     "question": "民國 15 年，國民政府決定進行北伐，以武力統一中國。最終，在民國 17 年完成北伐，結束軍閥統治。關於這場改變中華民國命運的內戰，下列相關敘述，何者正確？\n\n○ (A) 討伐的對象為袁世凱所培養的軍官\n○ (B) 因日本阻撓北伐，因而引發寧漢分裂\n○ (C) 中共刻意製造濟南慘案，造成死傷慘重\n○ (D) 張作霖宣布歸順國民政府，中國完成統一",
     "answer": "(A) 討伐的對象為袁世凱所培養的軍官",
     "explanation": "(B)寧漢分裂為革命政府內部分裂；(C)日本製造濟南慘案；(D)張學良東北易幟歸順國民政府。",
-    "mistakeNote": "北伐三大事件別搞混：「寧漢分裂」是國共／內部政爭；「濟南慘案（五三慘案）」是日本阻撓；「東北易幟」是張作霖之子張學良宣布歸順。",
+    "mistakeNote": "北伐三大事件別搞混：①「寧漢分裂」是國共／內部政爭；②「五三慘案（濟南事件／濟南慘案）」是日本出兵山東阻撓北伐、殺害交涉員蔡公時，蔣中正繞道渡黃河克復北京並改名「北平」；③「東北易幟」是張學良宣布歸順。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
@@ -25962,6 +25962,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "1950 年韓戰爆發使美援來臺並簽《中美共同防禦條約》；中共（1949 建國）亦出兵「抗美援朝」。",
     "mistakeNote": "從雙視角看韓戰：甲指「中華民國」獲得美援並簽《中美共同防禦條約》納入防共體系；乙指剛建國的中共出兵「抗美援朝」。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_xinhai_revolution_calendar_111cap_782",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／清末立憲與辛亥革命（學校行事曆轉變・111年會考補考）",
+    "errorReason": "觀念不懂",
+    "question": "附圖中甲、乙分別為兩個時期官方所頒行的學校行事曆，每逢表中所列的紀念日，學校須為學生講述相關歷史，來養成愛國心。由甲到乙的轉變，主要受到下列哪一事件的影響？【111 年會考補考】\n\n○ (A) 辛亥革命\n○ (B) 戊戌變法\n○ (C) 《馬關條約》簽訂\n○ (D) 中華人民共和國成立",
+    "answer": "(A) 辛亥革命",
+    "explanation": "圖甲為清末立憲（皇帝壽誕），圖乙為民國初年（宣統帝退位、孫文與袁世凱就任），轉折為 1911 年辛亥革命。",
+    "mistakeNote": "抓關鍵線索：甲有「皇帝壽誕、預備立憲、諮議局」＝清末；乙有「宣統帝退位、孫文與袁世凱任臨時大總統」＝中華民國建立（1911 辛亥革命）。",
+    "diagramUrl": "assets/questions/q_soc_hist_xinhai_revolution_calendar_111cap_782.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
