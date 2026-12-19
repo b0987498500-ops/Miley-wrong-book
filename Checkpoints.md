@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.24] - 2026-12-19
+- **題庫擴充**：收錄「社會（歷史）」科【日本軍國主義與清末改革運動（甲午戰爭・戊戌變法・日俄戰爭・立憲運動）】純文字複習題（Q786），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 888 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v731`，`index.html` 同步更新 `sw.js?v=504` 與 `js/data.js?v=731`，`sw.js` 升級為 `miley-pwa-cache-v6.93`。
+
 ## [v7.23] - 2026-12-19
 - **題庫擴充**：收錄「社會（地理）」科【東南亞區域特徵（熱帶氣候、多元宗教、東協與文化圈）】統計圖表題（Q785），裁切保存臺灣人赴海外工作人數趨勢折線圖至 `assets/questions/q_soc_geo_taiwan_overseas_work_se_asia_785.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 887 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v730`，`index.html` 同步更新 `sw.js?v=503` 與 `js/data.js?v=730`，`sw.js` 升級為 `miley-pwa-cache-v6.92`。

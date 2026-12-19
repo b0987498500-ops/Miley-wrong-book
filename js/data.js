@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v730';
+const STORAGE_KEY = 'miley_wrong_questions_v731';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26050,6 +26050,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "圖中人數上升區為東南亞。該區受印度、伊斯蘭及西方殖民文化影響深，非儒家文化圈，故(C)錯誤。",
     "mistakeNote": "儒家文化圈主要是「東北亞（中、臺、日、韓）」；「東南亞」宗教多元（佛教、伊斯蘭教、天主教），並非儒家文化圈！",
     "diagramUrl": "assets/questions/q_soc_geo_taiwan_overseas_work_se_asia_785.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_japan_wars_reform_movements_786",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／日本軍國主義與清末改革運動（甲午戰爭・戊戌變法・日俄戰爭・立憲運動）",
+    "errorReason": "觀念不懂",
+    "question": "史上曾有一種「主張」，其內容是以軍事領導政治，以武力為立國基礎，強化對人民的控制；對外則以掠奪、發動戰爭，來併吞鄰國。抱持這種主張的國家，以第二次世界大日本為代表。\n十七世紀，日本因為與西方的衝突，開始鎖國。直到十九世紀面臨西方武力的入侵，才被迫結束。此時，日本為了國家的生存，展開變法維新。之後國力迅速提升。當時日本的政治家、政黨和軍方都希望日本與西方列強有平等的地位，也認同日本應該在亞洲建立強權。\n十九世紀末，日本擊敗清帝國；二十世紀初，更進一步擊敗俄國。這兩場日本的自信心，也讓中國朝野在嘆之餘，促使清朝內部展開革新行動。\n第一次世界大戰後，日本陸續面對經濟不景氣、關東大地震、金融恐慌等困境，使人民生活受到嚴重的影響。世界性經濟危機爆發後，失業率暴增，社會動盪不安，人民的責難多湧向政府。\n日本政府在面對自身地理環境的劣勢、嚴重的通貨膨脹，與來自國內的強大壓力等因素下，決定積極向外擴張，發動戰爭侵略中國與東南亞等地。這時，也是此一「主張」發展到最頂峰的階段。\n\n日本兩場勝戰，分別促使中國政府展開哪兩場改革運動？\n\n○ (A) 自強運動、明治維新\n○ (B) 庚子後新政、革命運動\n○ (C) 戊戌變法、立憲運動\n○ (D) 新文化運動、五四運動。",
+    "answer": "(C) 戊戌變法、立憲運動",
+    "explanation": "十九世紀末甲午戰敗促使清廷推行「戊戌變法」；二十世紀初日俄戰爭日本勝出，促使清廷推動「立憲運動」，選(C)。",
+    "mistakeNote": "💡 易錯筆記【兩場戰役對應改革】：甲午戰敗（1895）→ 戊戌變法（1898）；日俄戰爭（1905，立憲國日本勝專制國俄國）→ 立憲運動！",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
