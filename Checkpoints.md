@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.19] - 2026-12-19
+- **題庫擴充**：收錄「社會（歷史）」科【韓戰的影響（中美共同防禦條約與中共抗美援朝）】純文字複習題（Q781），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 883 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v726`，`index.html` 同步更新 `sw.js?v=499` 與 `js/data.js?v=726`，`sw.js` 升級為 `miley-pwa-cache-v6.88`。
+
 ## [v7.18] - 2026-12-19
 - **題庫擴充**：收錄「社會（歷史）」科【十年建設（關稅自主、滿洲國與平民教育）】純文字複習題（Q780），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 882 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v725`，`index.html` 同步更新 `sw.js?v=498` 與 `js/data.js?v=725`，`sw.js` 升級為 `miley-pwa-cache-v6.87`。

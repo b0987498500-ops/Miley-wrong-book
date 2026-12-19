@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v725';
+const STORAGE_KEY = 'miley_wrong_questions_v726';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25939,6 +25939,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 十年建設",
     "explanation": "1928《中美關稅新約》、1931 九一八事變（滿洲國）與平民教育，皆發生於「十年建設」（1928～1937）。",
     "mistakeNote": "十年建設（民國 17～26 年）三大考點：「關稅自主＋廢兩改元／法幣」、「日本侵華（九一八與滿洲國）＋安內攘外」、「平民教育與新生活運動」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_korean_war_perspectives_781",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／韓戰的影響（中美共同防禦條約與中共抗美援朝）",
+    "errorReason": "觀念不懂",
+    "question": "甲：\n「這場戰爭的爆發，改變了當時東亞的局勢。」\n「我國獲得友邦援助，後來與友邦簽署《防禦條約》。」\n「最後，被納入防共體系的一環。」\n乙：\n「這場戰爭，被視為是一場保家衛國之戰。」\n「剛剛建國成功的某國，派遣軍隊前往鄰國，以避免敵軍威脅本土。」\n由上述討論的內容判斷，甲、乙兩人應是在討論哪場戰爭？\n\n○ (A) 韓戰\n○ (B) 一次大戰\n○ (C) 國共內戰\n○ (D) 八年抗戰",
+    "answer": "(A) 韓戰",
+    "explanation": "1950 年韓戰爆發使美援來臺並簽《中美共同防禦條約》；中共（1949 建國）亦出兵「抗美援朝」。",
+    "mistakeNote": "從雙視角看韓戰：甲指「中華民國」獲得美援並簽《中美共同防禦條約》納入防共體系；乙指剛建國的中共出兵「抗美援朝」。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
