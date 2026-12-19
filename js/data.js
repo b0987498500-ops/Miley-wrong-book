@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v719';
+const STORAGE_KEY = 'miley_wrong_questions_v720';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25808,6 +25808,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "甲、乙約在 1958～1960 年，死亡率暴增主因毛澤東推動大躍進與人民公社失當引發嚴重饑荒，故選 (B)。",
     "mistakeNote": "💡 抓準中共重大事件年代秒判：韓戰（1950～1953）、大躍進（1958～1961，死亡率暴衝）、文革（1966～1976）、六四（1989）。",
     "diagramUrl": "assets/questions/q_soc_hist_great_leap_forward_mortality_106cap_774.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_shanghai_concession_fabi_107cap_775",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／十年建設法幣政策與上海租界（107年會考）",
+    "errorReason": "觀念不懂",
+    "question": "以下是一位旅行者在上海的見聞：「上海的工廠地帶可以看到轟炸的痕跡，有來到了戰場的感覺。但是如果來到租界區，興盛的商業中心立即映入眼中。在此，歐、美國家的主要銀行林立，國民政府的官方銀行—中央銀行，以及中國銀行、交通銀行等仍然繁忙地繼續營業，處理租界區內法幣的發行與交易。」此人最可能是在下列何時參訪上海？【107年會考】\n\n○ (A) 1830 年代\n○ (B) 1890 年代\n○ (C) 1930 年代\n○ (D) 1990 年代",
+    "answer": "(C) 1930 年代",
+    "explanation": "自敘述可知上海租界內國民政府發行法幣；國民政府建於 1925 年，1949 年遷臺，並於 1935 年發行法幣。",
+    "mistakeNote": "💡 看到「上海租界＋國民政府＋法幣（1935 年發行）＋工廠遭轟炸（1937 年淞滬會戰）」即可秒鎖定 1930 年代；1943 年列強廢除不平等條約後即無租界。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
