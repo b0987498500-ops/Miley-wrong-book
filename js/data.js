@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v723';
+const STORAGE_KEY = 'miley_wrong_questions_v724';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25896,6 +25896,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "自十七世紀起長期受荷蘭殖民且於二戰後獨立的地區為印尼（丙）；甲為臺灣、乙為菲律賓、丁為泰國。",
     "mistakeNote": "東南亞殖民宗主國速記：「荷蘭→印尼（丙）」、「西班牙／美國→菲律賓（乙）」、「泰國（丁）維持獨立」；臺灣（甲）僅受荷蘭統治 38 年（1624～1662），並非「長期」。",
     "diagramUrl": "assets/questions/q_soc_hist_indonesia_dutch_colony_map_778.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_korea_dmz_armistice_map_779",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／冷戰與韓戰停戰線（南北韓非軍事區 DMZ・歐洲綠化帶）",
+    "errorReason": "觀念不懂",
+    "question": "有一則新聞報導：「歐洲綠化帶」是一條覆蓋歐洲24個國家，長達12,500公里的生態保護區域。近年來「歐洲綠化帶」的工作團隊，也在亞洲已經軍事對峙六十餘年的「停戰線」處，協助規畫設立生態保護區域，\n根據上文，近年來「歐洲綠化帶」的工作團隊，應是在圖中甲、乙、丙、丁何處，協助規畫設立生態保護區域？\n\n○ (A) 甲\n○ (B) 乙\n○ (C) 丙\n○ (D) 丁",
+    "answer": "(A) 甲",
+    "explanation": "亞洲軍事對峙六十餘年的「停戰線」為 1953 年韓戰後南北韓交界（北緯 38 度非軍事區），即圖中甲處。",
+    "mistakeNote": "1953 年韓戰簽署《停戰協定》（非和平條約），南北韓以北緯 38 度線附近設「非軍事區（DMZ）」對峙至今；因長期無人開發，反成珍貴生態保護帶！",
+    "diagramUrl": "assets/questions/q_soc_hist_korea_dmz_armistice_map_779.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
