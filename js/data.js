@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v717';
+const STORAGE_KEY = 'miley_wrong_questions_v718';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25764,6 +25764,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "圖為東南亞國協（ASEAN），1967 年成立，以不結盟立場促進區域經濟合作；(A)為 WTO、(B)(D)無關。",
     "mistakeNote": "① 辨識「十束稻穗會旗＋東南亞地圖」＝東南亞國協（ASEAN），1967 年由「印尼、馬來西亞、新加坡、菲律賓、泰國」五個反共／非共國家創立。\n② 1991 年蘇聯解體後，陸續接納越南、緬甸、寮國、柬埔寨等共產國家。\n③「東協＋3」＝東協＋中、日、韓；「東協＋5＝RCEP」，但臺灣因外交孤立（中國因素）無法加入整合。",
     "diagramUrl": "assets/questions/q_soc_hist_asean_map_flag_772.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_manchukuo_poster_106cap_773",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／九一八事變與滿洲國（日本宣傳海報・106年會考）",
+    "errorReason": "觀念不懂",
+    "question": "附圖是一幅宣傳海報，此宣傳海報最早可能在下列何時何地傳布？【106年會考】\n\n○ (A) 1919～1930 年的臺北\n○ (B) 1949～1960 年的臺北\n○ (C) 1916～1928 年的瀋陽\n○ (D) 1932～1945 年的瀋陽",
+    "answer": "(D) 1932～1945 年的瀋陽",
+    "explanation": "海報見「九月十八日」與「滿洲建國」，指 1931 年九一八事變後、1932 年日本在東北建滿洲國，故選 (D)。",
+    "mistakeNote": "💡 看到「九月十八日（九一八事變）」與「滿洲建國」即鎖定 1932～1945 年滿洲國時期（中國東北／瀋陽），非日治臺北或更早的軍閥時期。",
+    "diagramUrl": "assets/questions/q_soc_hist_manchukuo_poster_106cap_773.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,

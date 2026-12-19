@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.11] - 2026-12-19
+- **題庫擴充**：收錄「社會（歷史）」科【九一八事變與滿洲國（日本宣傳海報・106年會考）】圖表題（Q773），裁切保存純淨宣傳海報圖至 `assets/questions/q_soc_hist_manchukuo_poster_106cap_773.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 876 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v718`，`index.html` 同步更新 `sw.js?v=491` 與 `js/data.js?v=718`，`sw.js` 升級為 `miley-pwa-cache-v6.80`。
+
 ## [v7.10] - 2026-12-18
 - **筆記整合升級**：依使用者上傳之 3 張「東南亞國家協會（東協）」課堂重點投影片，將創始反共五國（印尼、馬來西亞、新加坡、菲律賓、泰國）、1991 年蘇聯解體後接納共產國家（越、緬、寮、柬），以及「東協＋3（中、日、韓）／東協＋5＝RCEP／臺灣外交孤立困境」等考點完整整合至 Q772 `mistakeNote`。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v717`，`index.html` 同步更新 `sw.js?v=490` 與 `js/data.js?v=717`，`sw.js` 升級為 `miley-pwa-cache-v6.79`。
