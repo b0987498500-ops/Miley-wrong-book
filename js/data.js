@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v718';
+const STORAGE_KEY = 'miley_wrong_questions_v719';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25786,6 +25786,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "海報見「九月十八日」與「滿洲建國」，指 1931 年九一八事變後、1932 年日本在東北建滿洲國，故選 (D)。",
     "mistakeNote": "💡 看到「九月十八日（九一八事變）」與「滿洲建國」即鎖定 1932～1945 年滿洲國時期（中國東北／瀋陽），非日治臺北或更早的軍閥時期。",
     "diagramUrl": "assets/questions/q_soc_hist_manchukuo_poster_106cap_773.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_great_leap_forward_mortality_106cap_774",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／中共建政後的大躍進運動與饑荒（人口死亡率曲線・106年會考）",
+    "errorReason": "觀念不懂",
+    "question": "附圖是參考某段期間中國人口死亡率估算值而繪製的曲線圖，圖中甲、乙二點之間死亡率的變化，最可能與下列何者有關？【106年會考】\n\n○ (A) 人民響應抗美援朝，參與韓戰而造成傷亡慘重\n○ (B) 大躍進運動期間，政策失當所導致的嚴重饑荒\n○ (C) 文化大革命時，紅衛兵鬥爭造成眾多人口死亡\n○ (D) 六四天安門事件爆發，政府鎮壓大量抗議群眾",
+    "answer": "(B) 大躍進運動期間，政策失當所導致的嚴重饑荒",
+    "explanation": "甲、乙約在 1958～1960 年，死亡率暴增主因毛澤東推動大躍進與人民公社失當引發嚴重饑荒，故選 (B)。",
+    "mistakeNote": "💡 抓準中共重大事件年代秒判：韓戰（1950～1953）、大躍進（1958～1961，死亡率暴衝）、文革（1966～1976）、六四（1989）。",
+    "diagramUrl": "assets/questions/q_soc_hist_great_leap_forward_mortality_106cap_774.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
