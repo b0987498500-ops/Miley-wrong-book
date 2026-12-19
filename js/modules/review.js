@@ -3096,6 +3096,40 @@ window.ReviewModule = {
     }
   },
 
+  _buildPortalQuizFromQuestion: function(q) {
+    if (!q) return null;
+    const rawStem = String(q.stem || q.question || '').trim();
+    const rawAns = String(q.answer || '').trim();
+    const rawExp = String(q.explanation || q.solution || q.mistakeNote || '').trim();
+    if (!rawStem) return null;
+
+    const optRegex = /(?:^|\n)\s*[○●]?\s*\(([A-D])\)\s*([^\n]+)/g;
+    const matches = [...rawStem.matchAll(optRegex)];
+    if (matches.length >= 2) {
+      const firstOptIdx = matches[0].index;
+      const questionText = rawStem.slice(0, firstOptIdx).trim();
+      const ansMatch = rawAns.match(/\(?([A-D])\)?/);
+      const ansLetter = ansMatch ? ansMatch[1] : '';
+      const options = matches.map(m => {
+        const prefix = m[1];
+        const optText = m[2].trim();
+        const isCorrect = (prefix === ansLetter) || (rawAns && optText && rawAns.includes(optText));
+        return {
+          prefix,
+          text: optText,
+          correct: isCorrect,
+          explanation: isCorrect
+            ? (rawExp || '此選項為本題正確答案。')
+            : `此選項非正確答案（正解為 ${ansLetter ? '(' + ansLetter + ')' : rawAns}）。`
+        };
+      });
+      if (questionText && options.some(o => o.correct)) {
+        return [{ question: questionText, options }];
+      }
+    }
+    return null;
+  },
+
   sendPortalNote: function() {
     const q = this._portalActiveQuestion;
     const contentInput = document.getElementById('portal-note-content');
@@ -3145,7 +3179,8 @@ window.ReviewModule = {
       ? 'https://b0987498500-ops.github.io/Miley-notes/' 
       : '../麥麥筆記/index.html';
 
-    const params = new URLSearchParams({
+    const portalQuiz = this._buildPortalQuizFromQuestion(q);
+    const paramsObj = {
       action: 'add_note',
       stage: stage,
       subject: subject,
@@ -3156,7 +3191,11 @@ window.ReviewModule = {
       qid: q ? q.id : '',
       source: 'wrong_book',
       t: Date.now()
-    });
+    };
+    if (portalQuiz) {
+      paramsObj.quiz = JSON.stringify(portalQuiz);
+    }
+    const params = new URLSearchParams(paramsObj);
 
     const targetUrl = targetBase + (targetBase.includes('?') ? '&' : '?') + params.toString();
 
@@ -3200,7 +3239,8 @@ window.ReviewModule = {
       coreConcepts: coreConcepts,
       isPortalNote: true,
       createdTime: new Date().toLocaleString('zh-TW', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }),
-      sourceQuestionId: q ? (q.id || '') : ''
+      sourceQuestionId: q ? (q.id || '') : '',
+      quiz: portalQuiz || undefined
     };
 
     try {
