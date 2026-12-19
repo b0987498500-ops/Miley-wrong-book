@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v724';
+const STORAGE_KEY = 'miley_wrong_questions_v725';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25918,6 +25918,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "亞洲軍事對峙六十餘年的「停戰線」為 1953 年韓戰後南北韓交界（北緯 38 度非軍事區），即圖中甲處。",
     "mistakeNote": "1953 年韓戰簽署《停戰協定》（非和平條約），南北韓以北緯 38 度線附近設「非軍事區（DMZ）」對峙至今；因長期無人開發，反成珍貴生態保護帶！",
     "diagramUrl": "assets/questions/q_soc_hist_korea_dmz_armistice_map_779.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_ten_year_construction_events_780",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／十年建設（關稅自主、滿洲國與平民教育）",
+    "errorReason": "觀念不懂",
+    "question": "下列是怡雯複習中國現代史時，所整理某一時期的重要事件。根據內容判斷，應是出現在下列哪一時期？\n1. 政府與美國簽訂《中美關稅新約》，中國關稅自主。\n2. 日本入侵東北，扶植滿洲國的成立。\n3. 知識分子推動平民教育，提升人民素質。\n\n○ (A) 軍閥亂政\n○ (B) 十年建設\n○ (C) 八年抗戰\n○ (D) 國共內戰",
+    "answer": "(B) 十年建設",
+    "explanation": "1928《中美關稅新約》、1931 九一八事變（滿洲國）與平民教育，皆發生於「十年建設」（1928～1937）。",
+    "mistakeNote": "十年建設（民國 17～26 年）三大考點：「關稅自主＋廢兩改元／法幣」、「日本侵華（九一八與滿洲國）＋安內攘外」、「平民教育與新生活運動」。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
