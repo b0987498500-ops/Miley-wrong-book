@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.15] - 2026-12-19
+- **題庫擴充**：收錄「社會（歷史）」科【第二次世界大戰與廢除不平等條約（取消領事裁判權・110年會考）】純文字複習題（Q777），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 879 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v722`，`index.html` 同步更新 `sw.js?v=495` 與 `js/data.js?v=722`，`sw.js` 升級為 `miley-pwa-cache-v6.84`。
+
 ## [v7.14] - 2026-12-19
 - **題庫擴充**：收錄「社會（歷史）」科【第二次世界大戰與日治時期臺北（宣傳影片判讀・107年會考）】圖表題（Q776），裁切保存「影片名稱」附表至 `assets/questions/q_soc_hist_ww2_taipei_propaganda_107cap_776.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 878 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v721`，`index.html` 同步更新 `sw.js?v=494` 與 `js/data.js?v=721`，`sw.js` 升級為 `miley-pwa-cache-v6.83`。

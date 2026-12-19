@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v721';
+const STORAGE_KEY = 'miley_wrong_questions_v722';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25852,6 +25852,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "自日德義同盟、納粹德國、滿洲建國、夏威夷空襲得知為第二次世界大戰期間；且以「慶祝」一詞描述滿洲建國紀念，可知為日本或親日立場。(A)(B)均為第一次世界大戰；(D)當時為抗日立場。",
     "mistakeNote": "抓兩大線索：「納粹、日德義同盟、夏威夷（珍珠港）空襲」＝二戰；「慶祝滿洲建國」＝親日立場（當時臺灣為日本殖民地，故選臺北；重慶則是抗日陪都）。",
     "diagramUrl": "assets/questions/q_soc_hist_ww2_taipei_propaganda_107cap_776.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_abolition_extraterritoriality_ww2_110cap_777",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／第二次世界大戰與廢除不平等條約（取消領事裁判權・110年會考）",
+    "errorReason": "觀念不懂",
+    "question": "以下是一位西方記者對時事的報導：「過去美歐人士在中國許多城市高高在上，不僅享有領事裁判權保護，更有本國軍隊在中國駐紮。但『戰爭』改變了一切，領事裁判權被取消，美歐人士必須接受中國司法管轄，他們逍遙於中國司法之外的好日子和地位，一去不復返了。」上述「戰爭」最可能是指下列何者？【110 年會考】\n\n○ (A) 鴉片戰爭\n○ (B) 國民革命軍北伐\n○ (C) 第一次世界大戰\n○ (D) 第二次世界大戰",
+    "answer": "(D) 第二次世界大戰",
+    "explanation": "珍珠港事變發生後，歐亞戰場合一，英、美等盟國放棄領事裁判權等在華特權。",
+    "mistakeNote": "記住領事裁判權的「起點與終點」：鴉片戰爭後開始；1943 年（二戰期間）美、英才簽訂平等新約，正式取消在華領事裁判權。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
