@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v720';
+const STORAGE_KEY = 'miley_wrong_questions_v721';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25830,6 +25830,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "自敘述可知上海租界內國民政府發行法幣；國民政府建於 1925 年，1949 年遷臺，並於 1935 年發行法幣。",
     "mistakeNote": "💡 看到「上海租界＋國民政府＋法幣（1935 年發行）＋工廠遭轟炸（1937 年淞滬會戰）」即可秒鎖定 1930 年代；1943 年列強廢除不平等條約後即無租界。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_ww2_taipei_propaganda_107cap_776",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／第二次世界大戰與日治時期臺北（宣傳影片判讀・107年會考）",
+    "errorReason": "觀念不懂",
+    "question": "附表是某時期官方所播放的時事宣傳影片，根據內容判斷，這些影片最可能在下列何時何地播放？【107 年會考】\n\n○ (A) 第一次世界大戰期間的北京\n○ (B) 第一次世界大戰期間的東京\n○ (C) 第二次世界大戰期間的臺北\n○ (D) 第二次世界大戰期間的重慶",
+    "answer": "(C) 第二次世界大戰期間的臺北",
+    "explanation": "自日德義同盟、納粹德國、滿洲建國、夏威夷空襲得知為第二次世界大戰期間；且以「慶祝」一詞描述滿洲建國紀念，可知為日本或親日立場。(A)(B)均為第一次世界大戰；(D)當時為抗日立場。",
+    "mistakeNote": "抓兩大線索：「納粹、日德義同盟、夏威夷（珍珠港）空襲」＝二戰；「慶祝滿洲建國」＝親日立場（當時臺灣為日本殖民地，故選臺北；重慶則是抗日陪都）。",
+    "diagramUrl": "assets/questions/q_soc_hist_ww2_taipei_propaganda_107cap_776.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
