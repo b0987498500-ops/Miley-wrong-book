@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v728';
+const STORAGE_KEY = 'miley_wrong_questions_v729';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26006,6 +26006,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "1932 年日本於中國東北扶植「滿洲國」（溥儀任執政／皇帝），以「五族協和」為口號並採用該五色旗。",
     "mistakeNote": "別把「滿洲國五族協和（黃底＋左上紅藍白黑：漢滿蒙日朝）」跟「中華民國北洋五色旗（紅黃藍白黑：漢滿蒙回藏）」搞混！",
     "diagramUrl": "assets/questions/q_soc_hist_manchukuo_flag_783.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_chinese_civil_war_comparison_784",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／國共內戰爆發時雙方實力比較（1940年代・美援與蘇援）",
+    "errorReason": "觀念不懂",
+    "question": "附表為天豪老師製作的表格，要求同學們閱讀後說出表格整理的主題。\n請問：最合理的解釋應該是下列何者？\n\n○ (A) 北伐前夕國民革命軍與軍閥比較表\n○ (B) 抗戰期間中日戰力分析表\n○ (C) 國共內戰爆發時雙方實力比較表\n○ (D) 冷戰時美蘇陣營實力分析表",
+    "answer": "(C) 國共內戰爆發時雙方實力比較表",
+    "explanation": "1940 年代、中國境內統治面積與人口合計約 900 萬平方公里與 4 億人，且外援為美、蘇，故為國共內戰。",
+    "mistakeNote": "抓三個線索秒刪選項：①「1940 年代」刪北伐（1926）；②「外援美國／蘇聯」刪中日與美蘇本身；③ 面積 700＋200 萬平方公里＝中國版圖，故選 (C) 國共內戰！",
+    "diagramUrl": "assets/questions/q_soc_hist_chinese_civil_war_comparison_784.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
