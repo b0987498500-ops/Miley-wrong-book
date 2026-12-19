@@ -26419,7 +26419,7 @@ class DataManager {
   }
 
   addQuestion(qData) {
-    const id = 'q_' + Date.now();
+    const id = 'q_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
     const uploadDate = qData.uploadDate || this.getTodayDateStr();
     const mondayDate = this.getMondayDate(uploadDate);
     const mondayDates = [mondayDate];

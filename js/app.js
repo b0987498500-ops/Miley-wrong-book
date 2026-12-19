@@ -126,8 +126,27 @@ class App {
       this.checkAndUpdateDailyState();
     }, 30000);
 
+    // 跨分頁即時同步來自「麥麥筆記」的待匯入錯題
+    const syncNoteMistakesLive = () => {
+      try {
+        const added = this.importPendingNoteMistakes();
+        if (added > 0) {
+          this.renderWeeklyMondayBar();
+          this.updateSidebarCounts();
+          if (window.ReviewModule && this.currentTab === 'review') {
+            window.ReviewModule.loadReviewQueue(this.currentSubjectFilter, this.currentMondayFilter);
+          }
+        }
+      } catch (e) {}
+    };
+    window.addEventListener('focus', syncNoteMistakesLive);
+    window.addEventListener('storage', (e) => {
+      if (e.key === 'miley_notes_pending_mistakes_v1') syncNoteMistakesLive();
+    });
+
     // Check on tab visibility change or focus
     document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') syncNoteMistakesLive();
       if (document.visibilityState === 'visible') {
         this.checkAndUpdateDailyState();
       }
