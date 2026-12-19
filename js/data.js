@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v729';
+const STORAGE_KEY = 'miley_wrong_questions_v730';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26028,6 +26028,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "1940 年代、中國境內統治面積與人口合計約 900 萬平方公里與 4 億人，且外援為美、蘇，故為國共內戰。",
     "mistakeNote": "抓三個線索秒刪選項：①「1940 年代」刪北伐（1926）；②「外援美國／蘇聯」刪中日與美蘇本身；③ 面積 700＋200 萬平方公里＝中國版圖，故選 (C) 國共內戰！",
     "diagramUrl": "assets/questions/q_soc_hist_chinese_civil_war_comparison_784.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_geo_taiwan_overseas_work_se_asia_785",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "地理／東南亞區域特徵（熱帶氣候、多元宗教、東協與文化圈）",
+    "errorReason": "觀念不懂",
+    "question": "附圖為臺灣人至海外工作的趨勢，可看出赴中工作的人穩定下降；而與之相對，到另外一個地方工作的人卻連續七年逐年上升，外界普遍認為是因為當地工資便宜、市場開發容易。關於這一區，下列選項何者錯誤？\n\n○ (A) 有穆斯林國家，也有非常虔誠的佛教國\n○ (B) 氣候普遍溼熱，午後雷陣雨應該頗常見\n○ (C) 是儒家文化圈的一員，和臺灣的文化相近\n○ (D) 由十一個國家組成區域組織，形成共同體。",
+    "answer": "(C) 是儒家文化圈的一員，和臺灣的文化相近",
+    "explanation": "圖中人數上升區為東南亞。該區受印度、伊斯蘭及西方殖民文化影響深，非儒家文化圈，故(C)錯誤。",
+    "mistakeNote": "儒家文化圈主要是「東北亞（中、臺、日、韓）」；「東南亞」宗教多元（佛教、伊斯蘭教、天主教），並非儒家文化圈！",
+    "diagramUrl": "assets/questions/q_soc_geo_taiwan_overseas_work_se_asia_785.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
