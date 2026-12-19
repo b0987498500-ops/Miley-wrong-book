@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v722';
+const STORAGE_KEY = 'miley_wrong_questions_v723';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25874,6 +25874,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "珍珠港事變發生後，歐亞戰場合一，英、美等盟國放棄領事裁判權等在華特權。",
     "mistakeNote": "記住領事裁判權的「起點與終點」：鴉片戰爭後開始；1943 年（二戰期間）美、英才簽訂平等新約，正式取消在華領事裁判權。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_indonesia_dutch_colony_map_778",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／東南亞殖民與民族獨立運動（荷屬東印度／印尼）",
+    "errorReason": "觀念不懂",
+    "question": "畢道文的家鄉自十七世紀以來長期受荷蘭殖民，從醫科學校畢業後，他即前往荷蘭深造，並積極參與反荷蘭統治、支持家鄉獨立的政治運動。畢道文的家鄉最可能位於附圖中甲、乙、丙、丁何處？\n\n○ (A) 甲\n○ (B) 乙\n○ (C) 丙\n○ (D) 丁",
+    "answer": "(C) 丙",
+    "explanation": "自十七世紀起長期受荷蘭殖民且於二戰後獨立的地區為印尼（丙）；甲為臺灣、乙為菲律賓、丁為泰國。",
+    "mistakeNote": "東南亞殖民宗主國速記：「荷蘭→印尼（丙）」、「西班牙／美國→菲律賓（乙）」、「泰國（丁）維持獨立」；臺灣（甲）僅受荷蘭統治 38 年（1624～1662），並非「長期」。",
+    "diagramUrl": "assets/questions/q_soc_hist_indonesia_dutch_colony_map_778.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
