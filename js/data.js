@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v727';
+const STORAGE_KEY = 'miley_wrong_questions_v728';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -25984,6 +25984,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "圖甲為清末立憲（皇帝壽誕），圖乙為民國初年（宣統帝退位、孫文與袁世凱就任），轉折為 1911 年辛亥革命。",
     "mistakeNote": "抓關鍵線索：甲有「皇帝壽誕、預備立憲、諮議局」＝清末；乙有「宣統帝退位、孫文與袁世凱任臨時大總統」＝中華民國建立（1911 辛亥革命）。",
     "diagramUrl": "assets/questions/q_soc_hist_xinhai_revolution_calendar_111cap_782.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_manchukuo_flag_783",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-19",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "歷史／滿洲國與五族協和（國旗制度布告）",
+    "errorReason": "觀念不懂",
+    "question": "二十世紀前期，有個政權頒布《國旗制度布告》規定：\n國旗由五色組成，左上角由上而下，分別為紅、藍、白、黑的四色橫條，其餘為黃色。這些顏色又分別代表漢族、蒙古族、大和族（日本人）、朝鮮族與滿族，象徵著五族協和，四個民族在滿族的統治下攜手建設家園。請問：此政權為何？\n\n○ (A) 滿洲國\n○ (B) 中華帝國\n○ (C) 大清帝國\n○ (D) 中華民國",
+    "answer": "(A) 滿洲國",
+    "explanation": "1932 年日本於中國東北扶植「滿洲國」（溥儀任執政／皇帝），以「五族協和」為口號並採用該五色旗。",
+    "mistakeNote": "別把「滿洲國五族協和（黃底＋左上紅藍白黑：漢滿蒙日朝）」跟「中華民國北洋五色旗（紅黃藍白黑：漢滿蒙回藏）」搞混！",
+    "diagramUrl": "assets/questions/q_soc_hist_manchukuo_flag_783.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,

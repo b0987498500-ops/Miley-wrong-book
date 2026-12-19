@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.21] - 2026-12-19
+- **題庫擴充**：收錄「社會（歷史）」科【滿洲國與五族協和（國旗制度布告）】圖表題（Q783），裁切保存滿洲國五色國旗至 `assets/questions/q_soc_hist_manchukuo_flag_783.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 885 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v728`，`index.html` 同步更新 `sw.js?v=501` 與 `js/data.js?v=728`，`sw.js` 升級為 `miley-pwa-cache-v6.90`。
+
 ## [v7.20] - 2026-12-19
 - **題庫擴充與筆記整合**：
   - 收錄「社會（歷史）」科【清末立憲與辛亥革命（學校行事曆轉變・111年會考補考）】圖表題（Q782），裁切保存甲乙行事曆對照圖至 `assets/questions/q_soc_hist_xinhai_revolution_calendar_111cap_782.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 884 題。
