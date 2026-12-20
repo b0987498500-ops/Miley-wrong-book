@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.25] - 2026-12-20
+- **題庫擴充**：依使用者指定批量收錄自然科複習試卷第 2、3、4、5、6、7、11、16、18 題（共 9 題，包含 8 題「自然/理化」與 1 題「自然/生物」），並完成表(一)週期表、圖(二)透鏡組、第 11 題加熱曲線圖與第 16 題器官血液比較表之裁切與去痕清理（保存於 `assets/questions/`），全數歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 897 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v732`，`index.html` 同步更新 `sw.js?v=507` 與 `js/data.js?v=733`，`sw.js` 升級為 `miley-pwa-cache-v6.96`。
+
 ## [v7.24] - 2026-12-19
 - **題庫擴充**：收錄「社會（歷史）」科【日本軍國主義與清末改革運動（甲午戰爭・戊戌變法・日俄戰爭・立憲運動）】純文字複習題（Q786），歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 888 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v731`，`index.html` 同步更新 `sw.js?v=504` 與 `js/data.js?v=731`，`sw.js` 升級為 `miley-pwa-cache-v6.93`。

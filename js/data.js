@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v731';
+const STORAGE_KEY = 'miley_wrong_questions_v732';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26071,6 +26071,204 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 戊戌變法、立憲運動",
     "explanation": "十九世紀末甲午戰敗促使清廷推行「戊戌變法」；二十世紀初日俄戰爭日本勝出，促使清廷推動「立憲運動」，選(C)。",
     "mistakeNote": "💡 易錯筆記【兩場戰役對應改革】：甲午戰敗（1895）→ 戊戌變法（1898）；日俄戰爭（1905，立憲國日本勝專制國俄國）→ 立憲運動！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_concave_lens_half_cut_2",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／光學／透鏡成像（切除一半凹透鏡之像大小與亮度）",
+    "errorReason": "觀念不懂",
+    "question": "小安在自然課進行透鏡成像實驗，將一個物體放在凹透鏡前方，觀察透鏡所形成的像。接著，他將凹透鏡沿著水平方向切除上半部，並維持物體與透鏡下半部的位置不變，再次觀察成像情形。關於切除透鏡上半部後的成像變化，下列敘述何者正確？\n\n○ (A) 只能觀察到原本像的下半部，且像的大小不變\n○ (B) 仍可觀察到完整的像，但像的亮度減弱\n○ (C) 無法形成像，因為透鏡的面積減少了一半\n○ (D) 仍可觀察到完整的像，且像的大小與亮度皆不變",
+    "answer": "(B) 仍可觀察到完整的像，但像的亮度減弱",
+    "explanation": "物體各點發出的光線皆會通過透鏡下半部折射成像，故仍得完整虛像；因通光面積減半，像的亮度減弱，選(B)。",
+    "mistakeNote": "透鏡被遮住或切除一部分時，焦距與成像大小不變，仍可成完整的像，只是通過的光線變少、亮度變暗！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_periodic_table_ra_3",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／物質的世界／元素週期表（同週期元素判別）",
+    "errorReason": "觀念不懂",
+    "question": "表(一)為元素週期表，表中格子內的數字表示該格元素的原子序。\n北投石含有的放射性元素 Ra 與下列哪一個元素是屬於同一週期的元素？\n\n○ (A) ₅₅Cs\n○ (B) ₅₆Ba\n○ (C) ₈₆Rn\n○ (D) ₈₇Fr",
+    "answer": "(D) ₈₇Fr",
+    "explanation": "Ra（鐳）原子序 88，由表(一)可知與 87 號元素 Fr（鍅）同在第 7 橫列（同一週期），選(D)。",
+    "mistakeNote": "週期表「橫列＝同週期」、「縱行＝同族」。Ra(88) 與 Ba(56) 是同族，與 Fr(87) 才是同週期！",
+    "diagramUrl": "assets/questions/q_sci_phy_periodic_table_ra_3.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_periodic_table_same_group_4",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／物質的世界／元素週期表（同族原子序推算）",
+    "errorReason": "計算粗心",
+    "question": "承上題，如果小任發現了一個元素，他推斷這個元素跟鐳是同一族的元素，試問它可能的原子序是？\n\n○ (A) 108\n○ (B) 113\n○ (C) 120\n○ (D) 128",
+    "answer": "(C) 120",
+    "explanation": "第 7 週期共有 32 種元素（87～118），同族下一週期原子序為 88＋32＝120，選(C)。",
+    "mistakeNote": "第 6、7 週期包含鑭系與錒系共 32 個元素，因此從第 7 週期的 88 號往下找第 8 週期同族，要加 32 得 120！",
+    "diagramUrl": "assets/questions/q_sci_phy_periodic_table_ra_3.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_copper_density_volume_5",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／物質的世界／密度定義與質量體積換算（M＝D×V）",
+    "errorReason": "觀念不懂",
+    "question": "一銅塊其質量為 A 公克，同材質邊長為 1 公分之正立方體銅塊，測得其質量為 B 公克，則 A/B 值是指什麼？\n\n○ (A) 銅塊的面積\n○ (B) 銅塊的重量\n○ (C) 銅塊的體積\n○ (D) 銅塊的密度",
+    "answer": "(C) 銅塊的體積",
+    "explanation": "邊長 1 公分正立方體體積為 1 cm³，故密度 D＝B g/cm³；銅塊體積 V＝M/D＝A/B，選(C)。",
+    "mistakeNote": "「每 1 cm³ 的質量」就是密度 B！將總質量 A 除以密度 B（M÷D），得到的就是銅塊的體積 V。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_air_double_convex_lens_6",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／光學／透鏡組合折射（兩平凹透鏡凹面貼合）",
+    "errorReason": "觀念不懂",
+    "question": "小齊取兩個「平凹透鏡」，以兩透鏡的凹面互相貼合，中間處即形成由空氣組成的「雙凸透鏡」，若以平行主軸的光線照射此透鏡組，如圖(二)所示。則會呈現下列何種情形？\n\n○ (A) 光線產生會聚\n○ (B) 光線產生發散\n○ (C) 光線直接平行穿過\n○ (D) 光線無法穿過",
+    "answer": "(B) 光線產生發散",
+    "explanation": "實質上是兩塊玻璃「平凹透鏡」（中間薄、邊緣厚）相接，平行光通過後會連續向外發散，選(B)。",
+    "mistakeNote": "別被「空氣雙凸透鏡」騙了！玻璃透鏡仍是中間薄、邊緣厚的凹透鏡（且空氣折射率小於玻璃），整體效果必定發散！",
+    "diagramUrl": "assets/questions/q_sci_phy_air_double_convex_lens_6.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_iron_cuso4_mass_conservation_7",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／化學反應／金屬活性置換（鐵與硫酸銅）與質量守恆",
+    "errorReason": "觀念不懂",
+    "question": "若以鐵製容器盛裝 0.2 M 的硫酸銅水溶液（未飽和），並且加蓋密封，經過一段時間後，會有下列何種現象產生？\n\n○ (A) 溶液維持原來的藍色，且無固體物質析出，總質量不變\n○ (B) 溶液由藍色變為紅色，且無固體物質析出，總質量變小\n○ (C) 溶液的藍色逐漸變淡，且有紅色金屬銅析出，總質量不變\n○ (D) 溶液的藍色逐漸變淡，且有藍色硫酸銅晶體析出，總質量變重",
+    "answer": "(C) 溶液的藍色逐漸變淡，且有紅色金屬銅析出，總質量不變",
+    "explanation": "鐵活性大於銅，會置換出紅色銅且銅離子減少使藍色變淡；密封系統遵守質量守恆，總質量不變，選(C)。",
+    "mistakeNote": "活性：Fe＞Cu，鐵會把 Cu²⁺ 置換成紅色銅（溶液藍變淡或轉淺綠）；且「加蓋密封」必遵守質量守恆，總質量不變！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_heating_curve_specific_heat_11",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／熱學／加熱曲線、三態變化與固液態比熱比較",
+    "errorReason": "觀念不懂",
+    "question": "在定壓下，將 10 公克的某固態物體由 0℃ 開始加熱，若每分鐘吸熱 500 卡，測得溫度與時間關係如圖，則下列何者是錯誤的？\n\n○ (A) 物質在熔化期間所吸收熱量小於汽化期間\n○ (B) 該物質固態的比熱小於液態的比熱\n○ (C) 在 bc 部分，該物質為液態\n○ (D) 該物質的熔點為 40℃，沸點為 120℃",
+    "answer": "(B) 該物質固態的比熱小於液態的比熱",
+    "explanation": "H＝m·S·ΔT。固態（0～3分）升溫 40℃，液態（5～8分）同為 3 分鐘卻升溫 80℃；吸熱同、升溫大者比熱小，故固態比熱＞液態比熱，(B) 錯誤。",
+    "mistakeNote": "加熱時間相同（吸熱相同）時，升溫越快代表比熱越小！液態 3 分鐘升 80℃，比固態升 40℃ 更快，所以固態比熱＞液態比熱。",
+    "diagramUrl": "assets/questions/q_sci_phy_heating_curve_specific_heat_11.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_bio_blood_circulation_organs_16",
+    "subject": "自然/生物",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "生物／循環與排泄／流經各器官血液成分變化（氧氣、二氧化碳、氨）",
+    "errorReason": "觀念不懂",
+    "question": "在人體血液循環中，當血液流經大腦、肺臟、肝臟、小腸等器官時，血液中的氧氣、二氧化碳及氨均會發生變化。附表為比較流經這些器官的小動脈（甲）及小靜脈（乙）中的氧氣、二氧化碳及氨的含量，請問下列哪一個器官的比較是正確的？\n\n○ (A) 大腦\n○ (B) 肺臟\n○ (C) 肝臟\n○ (D) 小腸",
+    "answer": "(C) 肝臟",
+    "explanation": "肝臟消耗 O₂ 產生 CO₂（故 O₂：甲＞乙、CO₂：甲＜乙），並將有毒的氨轉為尿素，使氨減少（甲＞乙），完全符合，選(C)。",
+    "mistakeNote": "一般器官小動脈氧多、二氧化碳少（甲＞乙、甲＜乙），僅肺臟相反；肝臟能把「氨→尿素」，故流經肝臟後氨減少（甲＞乙）。",
+    "diagramUrl": "assets/questions/q_sci_bio_blood_circulation_organs_16.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_ethanol_oxidation_acetic_acid_18",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／有機化合物／乙醇完全燃燒與發酵氧化生成乙酸（醋酸）",
+    "errorReason": "觀念不懂",
+    "question": "小任利用乙醇和氧氣，在不同的反應條件下，分別進行下列二個反應：\nC₂H₅OH＋3O₂ ─(完全燃燒)→ 2X＋3Z\nC₂H₅OH＋O₂ ─(酵素作用)→ Y＋Z\n已知上述反應式的係數均已平衡，則可推知生成物 Y 有下列何種性質？\n\n○ (A) 可與油脂反應產生肥皂\n○ (B) 具有高揮發性可用做麻醉劑\n○ (C) 常添加在汽油中做汽油添加劑\n○ (D) 具有刺鼻性臭味，且具有腐蝕性",
+    "answer": "(D) 具有刺鼻性臭味，且具有腐蝕性",
+    "explanation": "完全燃燒得 2CO₂＋3H₂O（Z＝H₂O）；酵素氧化得醋酸 CH₃COOH（Y）＋H₂O。醋酸（乙酸）具刺鼻性氣味與腐蝕性，選(D)。",
+    "mistakeNote": "乙醇＋氧氣經酵素作用發酵會變成「乙酸（醋酸）CH₃COOH」；(A) 是強鹼 NaOH，(B) 是乙醚，(C) 是乙醇或甲基第三丁基醚。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
