@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.40] - 2026-12-20
+- **題庫解析全面升級（逐選項一句話精簡解析）**：
+  - 依麥麥筆記解答風格，將本週（`2026-12-14`）全部 **127 道非數學題**（含英文 34 題、社會 50 題、自然/理化 38 題、自然/生物 5 題）全面升級為「逐選項精簡解析」格式，每個選項一句話說明正確原因或錯誤盲點／修正方向，數學科維持極簡算式推導。
+  - 修復 `js/data.js` `init()` 同步種子題庫時未同步 `explanation` 欄位的問題，確保舊裝置重新整理後立即更新最新解析。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v745`，`index.html` 同步更新 `sw.js?v=522` 與 `js/data.js?v=747`，`sw.js` 升級為 `miley-pwa-cache-v7.11`。
+
 ## [v7.39] - 2026-12-20
 - **核心排序修復（嚴格時間先後 FIFO，修正麥麥筆記題目插隊問題）**：
   - 修正 `js/data.js` 的 `addQuestion()`：將 `this.questions.unshift(newQuestion)` 改為 `this.questions.push(newQuestion)`，並加入嚴格遞增的毫秒時間戳 `createdAt`。
