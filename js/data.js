@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v742';
+const STORAGE_KEY = 'miley_wrong_questions_v743';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27281,6 +27281,50 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 甲乙",
     "explanation": "南韓西南部為平原分布區（甲），且緯度較低、氣候較暖（乙），利於種植水稻，選 (A)。",
     "mistakeNote": "朝鮮半島地形「東高西低」：山地集中在東部與北部，平原多在西部與西南部，故水稻農業集中於西南部。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_geo_malaysia_tropical_climate_790",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "社會／地理／東南亞馬來西亞（熱帶雨林氣候與伊斯蘭文化）",
+    "errorReason": "觀念不懂",
+    "question": "首富一家人利用元旦假期要前往東南亞—馬來西亞遊玩，以下是家人的對話。請問：下列何者敘述不符合實情？\n\n○ (A) 爸爸：現在是冬天要戴厚外套，會很冷\n○ (B) 媽媽：太陽會很大，要記得防晒、戴太陽眼鏡\n○ (C) 首時：可以看到許多蒙著面紗的伊斯蘭教婦女\n○ (D) 首富：我好想立刻看到雄偉的雙子星大樓",
+    "answer": "(A) 爸爸：現在是冬天要戴厚外套，會很冷",
+    "explanation": "東南亞一年四季均高溫多雨，無冬季。",
+    "mistakeNote": "馬來西亞位於赤道附近，屬「熱帶雨林氣候」，全年高溫多雨（夏衣即可），且國教為伊斯蘭教、首都吉隆坡有知名地標雙子星大樓。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_geo_indonesia_mecca_direction_791",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "社會／地理／東南亞印尼（全球最大穆斯林國家與麥加方位判讀）",
+    "errorReason": "觀念不懂",
+    "question": "「齋戒月」是伊斯蘭曆的第 9 個月，每年開始的時間取決於新月出現的時間，2020 年的齋戒月是 4 月 23 日至 5 月 23 日。齋戒月期間，穆斯林每天日出到日落期間不可進食或飲水；日落後，親戚朋友會聚集在一起享用結束禁食的開齋餐，清真寺或街頭也會有穆斯林準備食物與眾人共享。以往在齋戒月時，穆斯林清晨到清真寺反思自身、讀《古蘭經》，並在夜間前往清真寺參加夜間拜，但受到新冠肺炎（COVID-19）疫情的影響，2020 年的齋戒月和往年有很大的不同，為了要遏止病毒傳染擴散，許多地區的清真寺關閉以及政府禁止大型聚會，各國多呼籲民眾在家進行昔日齋戒月的相關活動。\n其中「麥加、麥地那兩聖城守護者」的國家，早在數個星期前就宣布兩聖城封城；麥加禁寺、麥地那先知寺、耶路撒冷圓頂清真寺等三大聖地清真寺也都禁止非寺內人員或外人入內禮拜。\n而全球穆斯林人口最多的國家，因幅員廣大且島嶼多，經濟活動高度集中在爪哇島的首都都會區。往年每逢齋戒月，都有數千萬本土移工由首都圈返鄉慶祝「開齋節」，因此會出現龐大流量的交通高峰期，但由於疫情流行期間，這種直逼「中國春運」的人流移動，將暴增感染風險，該國政府因此宣布 4 月 24 日起禁止所有返鄉及度假旅行，首都等疫情熱點地區會嚴格實施社交距離措施。\n\n文中提及全球穆斯林人口最多的國家，該國民眾平日向聖地方向進行禮拜時，多朝向哪一方向？\n\n○ (A) 東北方\n○ (B) 西北方\n○ (C) 東南方\n○ (D) 西南方",
+    "answer": "(B) 西北方",
+    "explanation": "印尼是世界穆斯林人口最多的國家，其位於東南亞，而聖地麥加的方向在該國的西北方。",
+    "mistakeNote": "全球穆斯林人口最多國家＝「印尼」（爪哇島、雅加達）；西亞聖城「麥加」（位於北半球沙烏地阿拉伯）在南半球／赤道附近印尼的「西北方」。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
