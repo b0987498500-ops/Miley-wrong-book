@@ -3247,7 +3247,7 @@ window.ReviewModule = {
       let customList = JSON.parse(localStorage.getItem('maimai_custom_notes') || '[]');
       const isDupe = customList.some(n => n.title === newNote.title && JSON.stringify(n.coreConcepts) === JSON.stringify(newNote.coreConcepts));
       if (!isDupe) {
-        customList.unshift(newNote);
+        customList.push(newNote);
         localStorage.setItem('maimai_custom_notes', JSON.stringify(customList));
       }
     } catch(e) {
