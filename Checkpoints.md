@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.34] - 2026-12-20
+- **題庫擴充**：依使用者指定批量收錄「英文」科 Unit 11（p.242~243）複習試卷第 7、11、13、14、16、19 題（共 6 題純文字選擇題，涵蓋數量單位詞 two dozen、不定代名詞 One of the ＋ 複數名詞 ＋ 單數動詞、疑問詞 How far 問距離、字彙 collected 與片語 takes notes、限定範圍不定代名詞 the other two），全數歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 940 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v741`，`index.html` 同步更新 `sw.js?v=516` 與 `js/data.js?v=742`，`sw.js` 升級為 `miley-pwa-cache-v7.05`。
+
 ## [v7.33] - 2026-12-20
 - **題庫擴充**：依使用者指定批量收錄「英文」科 Unit 10（p.223）複習試卷第 7、9、10、15 題（共 4 題純文字選擇題，涵蓋所有格介系詞 the color of the car、形容詞比較級 older than、連綴動詞 look ＋ 形容詞原級 sad、字彙辨析與受詞補語 make it public），全數歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 934 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v740`，`index.html` 同步更新 `sw.js?v=515` 與 `js/data.js?v=741`，`sw.js` 升級為 `miley-pwa-cache-v7.04`。

@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v740';
+const STORAGE_KEY = 'miley_wrong_questions_v741';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27083,6 +27083,138 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) public",
     "explanation": "A 說旅行點子「原本只有 Helen 和我知道」，B 回答「Helen 昨晚在網路上把它公開（made it public）了」，故選(C)。",
     "mistakeNote": "make ＋ 受詞 ＋ 形容詞（受詞補語）表示「使……變得……」；public 作形容詞指「公開的、公眾的」，與前句 only between Helen and me（秘密）形成對比。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_two_dozen_eggs_7",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／數量單位詞用法（數字 ＋ dozen ＋ 複數名詞）",
+    "errorReason": "觀念不懂",
+    "question": "Jane: I need ______ eggs tonight. Can you buy them for me?\nSean: Sure. I will go to the supermarket this afternoon.\n\n○ (A) dozen of\n○ (B) two dozens\n○ (C) two dozen\n○ (D) two dozens of",
+    "answer": "(C) two dozen",
+    "explanation": "hundred、thousand、dozen 等單位詞前面有明確數字（two）時，字尾「不加 s」也不加 of，直接接複數名詞（two dozen eggs），故選(C)。",
+    "mistakeNote": "單位詞「有數字不加 s 與 of，無數字才加 s 與 of」：明確數量用 two dozen eggs（兩打蛋）；不確定數量才用 dozens of eggs（數十顆／好幾打蛋）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_one_of_the_doctors_was_11",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／不定代名詞與主詞動詞一致（One of the ＋ 複數名詞 ＋ 單數動詞）",
+    "errorReason": "觀念不懂",
+    "question": "______ of the doctors in the hospital was my uncle's teacher in college (大學).\n\n○ (A) A lot\n○ (B) All\n○ (C) Every\n○ (D) One",
+    "answer": "(D) One",
+    "explanation": "動詞為單數 was，故主詞須為單數：「One of the ＋ 複數名詞」表示「……當中的一個」，配單數動詞；Every 不能直接接 of（須為 Every one of），選(D)。",
+    "mistakeNote": "見到「______ of the ＋ 複數名詞」先看動詞單複數！All / Most / A lot 接複數動詞（were）；One / Each 接單數動詞（was）；Every 絕不可直接寫 Every of！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_how_far_from_to_13",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／疑問詞辨析（How far 問距離 vs How long 問時間長度）",
+    "errorReason": "觀念不懂",
+    "question": "Nancy: How ______ is it from your home to your school?\nMay: It's about a ten-minute ride.\n\n○ (A) long\n○ (B) often\n○ (C) far\n○ (D) large",
+    "answer": "(C) far",
+    "explanation": "問句詢問「from your home to your school（從家裡到學校有多遠）」，是在問兩地距離，須用 How far；How long 用於問時間長短或物體長度，選(C)。",
+    "mistakeNote": "看到回答是「a ten-minute ride（十分鐘車程）」容易誤選 How long！只要問句出現「from A to B」問兩地距離，就一定用 How far。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_vocab_collected_stamps_14",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／字彙／動詞字彙辨析（collect 收集 vs correct 訂正）",
+    "errorReason": "觀念不懂",
+    "question": "John is a fan of stamps. He has ______ a lot of stamps.\n\n○ (A) corrected\n○ (B) packed\n○ (C) listed\n○ (D) collected",
+    "answer": "(D) collected",
+    "explanation": "John 是郵票迷，因此「收集（collected）」了很多郵票，選(D)。(A) 訂正 (B) 打包 (C) 列出。",
+    "mistakeNote": "小心拼字相近字：collect（收集）vs correct（訂正、正確的）！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_vocab_takes_notes_in_class_16",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／片語／動詞片語辨析（take notes 做筆記）",
+    "errorReason": "觀念不懂",
+    "question": "Kelly is a good student. She always listens to her teachers' words carefully and ______ in class.\n\n○ (A) takes notes\n○ (B) drops out\n○ (C) gets well\n○ (D) tries on",
+    "answer": "(A) takes notes",
+    "explanation": "好學生上課會仔細聽講並「做筆記（takes notes）」，選(A)。(B) 輟學、退出 (C) 康復 (D) 試穿。",
+    "mistakeNote": "常考片語整理：take notes（做筆記）、drop out（輟學／退出）、get well（康復）、try on（試穿）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_the_other_two_bags_19",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／限定範圍不定代名詞（one... another... the other two）",
+    "errorReason": "觀念不懂",
+    "question": "I only bought four of these bags. I gave one to my mom and another to my sister. Here are ______\n\n○ (A) others\n○ (B) the other\n○ (C) two others\n○ (D) the other two",
+    "answer": "(D) the other two",
+    "explanation": "總數限定為 4 個袋子：一個給媽媽（one），另一個給姊姊（another），剩下「最後明確的 2 個」有指定範圍且為複數，須加定冠詞 the，寫作 the other two，選(D)。",
+    "mistakeNote": "不定代名詞看「總數有沒有講死」：總數有講死（four bags），剩下全部一定要加 the（the other＋複數名詞 或 the other two）；沒講死才用 others。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
