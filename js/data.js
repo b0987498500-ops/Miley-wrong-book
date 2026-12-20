@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v745';
+const STORAGE_KEY = 'miley_wrong_questions_v746';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27575,8 +27575,9 @@ class DataManager {
         this.questions.push(JSON.parse(JSON.stringify(seed)));
       } else {
         // Sync latest text, solution/explanation & links from INITIAL_SEED_DATA while preserving user edits
-        this.questions[idx].stem = seed.stem;
-        if (seed.question && !seed.stem) this.questions[idx].question = seed.question;
+        const syncedStem = (seed.stem || seed.question || '').trim();
+        this.questions[idx].stem = syncedStem;
+        this.questions[idx].question = syncedStem;
         const syncedExp = (seed.explanation || seed.solution || '').trim();
         this.questions[idx].explanation = syncedExp;
         this.questions[idx].solution = syncedExp;
@@ -27630,9 +27631,15 @@ class DataManager {
       this.questions = this.questions.filter(q => q && (q.mondayDate >= '2026-09-07' || (Array.isArray(q.mondayDates) && q.mondayDates.some(m => m >= '2026-09-07'))));
     }
 
-    // Sanitize & auto-repair legacy or corrupt date values without overriding user edits
+    // Sanitize & auto-repair legacy or corrupt date/text values without overriding user edits
     if (Array.isArray(this.questions)) {
       this.questions.forEach(q => {
+        const syncedStem = (q.stem || q.question || '').trim();
+        q.stem = syncedStem;
+        q.question = syncedStem;
+        const syncedExp = (q.explanation || q.solution || '').trim();
+        q.explanation = syncedExp;
+        q.solution = syncedExp;
         if (!q.uploadDate || typeof q.uploadDate !== 'string') {
           q.uploadDate = this.getTodayDateStr();
         }

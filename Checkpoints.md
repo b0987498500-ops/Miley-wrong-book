@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.41] - 2026-12-20
+- **緊急修復（社會／自然／英文題幹重複與卡死問題）**：
+  - 根因：`INITIAL_SEED_DATA` 中部分新題目以 `question` 欄位儲存題幹而無 `stem` 欄位，`js/data.js` `init()` 同步種子時誤將 `q.stem` 覆蓋為 `undefined`，導致 `js/modules/review.js` 讀取 `q.stem.includes('【')` 拋出 `TypeError` 中斷渲染，使畫面停留在上一題造成後面題目全部重複的假象。
+  - 修復：在 `js/data.js` `init()` 同步與正規化階段，強制雙向對齊 `stem` 與 `question`（及 `explanation` 與 `solution`），保證每道題目皆有完整題幹與解析；並在 `js/modules/review.js` 加上 `String(q.stem || q.question || '')` 安全取值防呆。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v746`，`index.html` 同步更新 `sw.js?v=523`、`js/data.js?v=748` 與 `js/modules/review.js?v=231`，`sw.js` 升級為 `miley-pwa-cache-v7.12`。
+
 ## [v7.40] - 2026-12-20
 - **題庫解析全面升級（逐選項一句話精簡解析）**：
   - 依麥麥筆記解答風格，將本週（`2026-12-14`）全部 **127 道非數學題**（含英文 34 題、社會 50 題、自然/理化 38 題、自然/生物 5 題）全面升級為「逐選項精簡解析」格式，每個選項一句話說明正確原因或錯誤盲點／修正方向，數學科維持極簡算式推導。

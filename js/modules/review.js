@@ -1750,7 +1750,8 @@ window.ReviewModule = {
     }
 
     // Separate Stem Text & Options
-    const optExtraction = this.extractOptions(q.stem);
+    const rawStem = String(q.stem || q.question || '');
+    const optExtraction = this.extractOptions(rawStem);
     this.hasInteractiveOptions = optExtraction.hasOptions;
     let stemMain = optExtraction.stemMain;
 
@@ -1852,7 +1853,7 @@ window.ReviewModule = {
       
       const checkBtn = document.getElementById('fc-check-answer-btn');
       if (checkBtn) {
-        const hasFillIn = stemMain.includes('fc-fill-in-input') || q.stem.includes('【');
+        const hasFillIn = stemMain.includes('fc-fill-in-input') || rawStem.includes('【');
         if (hasFillIn) {
           checkBtn.classList.remove('hidden', 'ready-to-check');
           checkBtn.innerHTML = '<i class="fa-solid fa-circle-check"></i> 對答案';
