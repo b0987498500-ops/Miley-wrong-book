@@ -56,7 +56,7 @@
       // Register Service Worker
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js?v=519').then(function (reg) {
+          navigator.serviceWorker.register('sw.js?v=520').then(function (reg) {
             if (typeof reg.update === 'function') {
               reg.update();
             }
@@ -1461,7 +1461,7 @@
   <script src="js/modules/calendar.js?v=216"></script>
   <script src="js/modules/wisdom.js?v=217"></script>
   <script src="js/modules/sync.js?v=219"></script>
-  <script src="js/app.js?v=221"></script>
+  <script src="js/app.js?v=222"></script>
 </body>
 
 </html>

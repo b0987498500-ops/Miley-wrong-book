@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.38] - 2026-12-20
+- **介面優化（置頂週次列最新優先）**：調整 `js/app.js` 的 `renderWeeklyMondayBar()`，將置頂週次膠囊列改為「由新到舊（最新週次在最左側）」排序並重置水平捲動位置，讓使用者一進入網站即可直接看到「下週／本週」日期，無須向右滑動尋找。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=520` 與 `js/app.js?v=222`，`sw.js` 升級為 `miley-pwa-cache-v7.09`。
+
 ## [v7.37] - 2026-12-20
 - **題庫擴充**：收錄「社會（地理）」科【西亞（庫德族分布區與傳統游牧維生方式）】地圖題（Q792），裁切保存庫德族分布區地圖至 `assets/questions/q_soc_geo_kurds_nomadic_pastoralism_792.png`，歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 946 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v744`，`index.html` 同步更新 `sw.js?v=519` 與 `js/data.js?v=745`，`sw.js` 升級為 `miley-pwa-cache-v7.08`。

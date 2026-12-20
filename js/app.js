@@ -495,9 +495,12 @@ class App {
       const prevMonday = typeof window.dataManager.getPreviousMondayDate === 'function'
         ? window.dataManager.getPreviousMondayDate(currentMonday)
         : '';
+
+      // 讓最新週次（本週／下週／前週）排在最左側，一進網站即可直接看到本週日期，無須往右滑動
+      const sortedMondayDates = [...mondayDates].sort((a, b) => b.localeCompare(a));
       let html = '';
 
-      mondayDates.forEach((dateStr) => {
+      sortedMondayDates.forEach((dateStr) => {
         if (!dateStr || typeof dateStr !== 'string' || !dateStr.includes('-')) return;
 
         const parts = dateStr.split('-');
@@ -532,6 +535,9 @@ class App {
       });
 
       chipsContainer.innerHTML = html;
+      chipsContainer.scrollLeft = 0;
+      const barContainer = document.getElementById('weekly-monday-bar');
+      if (barContainer) barContainer.scrollLeft = 0;
 
       // Bind Monday Chips click events -> Direct Jump to Review Mode!
       chipsContainer.querySelectorAll('.monday-chip').forEach(chip => {
