@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v743';
+const STORAGE_KEY = 'miley_wrong_questions_v744';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27326,6 +27326,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "印尼是世界穆斯林人口最多的國家，其位於東南亞，而聖地麥加的方向在該國的西北方。",
     "mistakeNote": "全球穆斯林人口最多國家＝「印尼」（爪哇島、雅加達）；西亞聖城「麥加」（位於北半球沙烏地阿拉伯）在南半球／赤道附近印尼的「西北方」。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_geo_kurds_nomadic_pastoralism_792",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "社會／地理／西亞（庫德族分布區與傳統游牧維生方式）",
+    "errorReason": "觀念不懂",
+    "question": "庫德族是中東地區的古老民族之一，人口總數約 3000 萬人，卻一直還沒有自己的國家。西元 2017 年 6 月，庫德族領袖宣布將舉行國家主權獨立的公投，為中東的時局投下震撼彈，附圖為該族群的分布區域，依其位置判斷，此一古老民族的傳統維生方式為何？\n\n○ (A) 游耕\n○ (B) 游牧\n○ (C) 雨林採集\n○ (D) 稻作栽培",
+    "answer": "(B) 游牧",
+    "explanation": "庫德族分布於西亞高原山地，氣候乾燥、降水較少，傳統維生方式以游牧為主，選 (B)。",
+    "mistakeNote": "庫德族跨居土耳其、伊拉克、伊朗、敘利亞交界高原，為西亞無國籍最大民族，乾燥高原傳統維生方式為「游牧」；游耕／採集屬熱帶雨林。",
+    "diagramUrl": "assets/questions/q_soc_geo_kurds_nomadic_pastoralism_792.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
