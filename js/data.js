@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v736';
+const STORAGE_KEY = 'miley_wrong_questions_v737';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26753,6 +26753,94 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) taking",
     "explanation": "動詞 mind（介意）後面必須接動名詞（V-ing）作為受詞，即 mind taking notes，選(B)。",
     "mistakeNote": "黃金必背動詞：mind ＋ V-ing（介意做……），如 Would you mind opening the window? 絕對不可接原形或不定詞 to V！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_there_was_snow_3",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／天氣句型（There was ＋ 不可數名詞 snow）",
+    "errorReason": "觀念不懂",
+    "question": "The temperature（溫度）dropped a lot last week. ______ snow in the mountains.\n\n○ (A) It was\n○ (B) The weather was\n○ (C) There was\n○ (D) They were",
+    "answer": "(C) There was",
+    "explanation": "snow 當「雪（名詞）」時為不可數名詞，表示「山上有雪」須用「There was ＋ 不可數名詞 snow」。(A)(B) 後須接形容詞 snowy，選(C)。",
+    "mistakeNote": "看到「名詞」snow / rain 在地點（in the mountains）後面，要用「There is / was」；若是「It is / was」或「The weather is / was」，後面只能接形容詞 snowy / rainy！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_on_sunday_mornings_10",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／時間介系詞（on ＋ 特定某天的早中晚）",
+    "errorReason": "觀念不懂",
+    "question": "David: What do you usually do ______ Sunday mornings?\nMary: I help my mom clean the house and wash the car for my dad.\n\n○ (A) in\n○ (B) at\n○ (C) for\n○ (D) on",
+    "answer": "(D) on",
+    "explanation": "雖然 morning 通常配 in（in the morning），但前面加上了特定星期（Sunday mornings），表示特定某天的早／中／晚時，介系詞須改用 on，選(D)。",
+    "mistakeNote": "記住鐵則：只要是「特定日期、星期幾」，不管後面有沒有加 morning / afternoon / evening，介系詞一律用「on」（如 on Sunday mornings）！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_christmas_date_ordinal_15",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／節日日期表達（is on ＋ the ＋ 序數 ＋ of ＋ 月份）",
+    "errorReason": "觀念不懂",
+    "question": "Christmas is ______. It's a happy holiday for most people.\n\n○ (A) the twenty-fifth of December\n○ (B) on December twenty-five\n○ (C) December twenty-fifth\n○ (D) on the twenty-fifth of December",
+    "answer": "(D) on the twenty-fifth of December",
+    "explanation": "表達「某節日在幾月幾日」句型為「節日 ＋ is on ＋ 日期」，且日期的「日」須用序數（twenty-fifth）。(B) 錯在用基數 twenty-five，故選(D)。",
+    "mistakeNote": "考「某節日在幾月幾號」一定要有介系詞「on」，且日期必須是「序數」（如 December twenty-fifth 或 the twenty-fifth of December），不可寫基數 twenty-five！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_vocab_hot_coffee_warm_18",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／字彙／形容詞語意辨析（warm 溫熱的 vs sweet 甜的）",
+    "errorReason": "審題不清",
+    "question": "After you put the milk in, the hot coffee will become ______ and just right to drink.\n\n○ (A) cold\n○ (B) fast\n○ (C) sweet\n○ (D) warm",
+    "answer": "(D) warm",
+    "explanation": "把牛奶倒進「熱咖啡（hot coffee）」後，溫度會降下來變成「溫的（warm）」，喝起來剛剛好（just right to drink），選(D)。",
+    "mistakeNote": "牛奶（milk）沒有甜味，所以不會變 sweet（甜的）；熱咖啡加牛奶降溫後是「溫熱適口（warm）」，不會立刻變冰（cold）。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
