@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.29] - 2026-12-20
+- **題庫擴充**：依使用者指定批量收錄「英文」科複習試卷第 9、10、18 題（共 3 題純文字選擇題，涵蓋簡答頻率副詞位置 I never did、介系詞 is like、動名詞 mind taking），全數歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 919 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v736`，`index.html` 同步更新 `sw.js?v=511` 與 `js/data.js?v=737`，`sw.js` 升級為 `miley-pwa-cache-v7.00`。
+
 ## [v7.28] - 2026-12-20
 - **題庫擴充**：依使用者指定批量收錄「英文」科複習試卷第 4、5、7、13、18、19 題（共 6 題純文字選擇題，涵蓋字彙辨析、過去習慣 had、情狀副詞位置 walked slowly、enough 用法），全數歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 916 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v735`，`index.html` 同步更新 `sw.js?v=510` 與 `js/data.js?v=736`，`sw.js` 升級為 `miley-pwa-cache-v6.99`。

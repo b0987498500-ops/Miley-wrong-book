@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v735';
+const STORAGE_KEY = 'miley_wrong_questions_v736';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26687,6 +26687,72 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) is good enough",
     "explanation": "be 動詞（is）後接形容詞（good），而「enough」修飾形容詞時必須放在「形容詞後面」，即 is good enough，選(C)。",
     "mistakeNote": "牢記黃金公式：「形容詞 / 副詞 ＋ enough」（如 good enough, fast enough），enough 永遠放在形容詞後面；只有修飾「名詞」時才放前面（enough money）！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_short_answer_never_did_9",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／過去式簡答與頻率副詞位置（I never did）",
+    "errorReason": "觀念不懂",
+    "question": "Sue: Did you ever have a pet?\nTom: No, ______. My father doesn't like animals. He thinks they are dirty.\n\n○ (A) I never had\n○ (B) I never did\n○ (C) never I had\n○ (D) I did never",
+    "answer": "(B) I never did",
+    "explanation": "問句以助動詞 Did 開頭，簡答須用助動詞 did 代替原動詞片語，且頻率副詞 never 放在助動詞前（主詞＋never＋did），選(B)。",
+    "mistakeNote": "簡答句不可重複一般動詞 had，要用助動詞 did 代換！且簡答時頻率副詞要放在「主詞與助動詞之間」（I never did），不可放後面。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_be_like_computer_10",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／介系詞 like（像）與動詞 like（喜歡）辨析（is like）",
+    "errorReason": "觀念不懂",
+    "question": "My cellphone ______ a computer. I can surf the Net and send e-mails with it.\n\n○ (A) likes\n○ (B) is like\n○ (C) is liking\n○ (D) liked",
+    "answer": "(B) is like",
+    "explanation": "句意為「我的手機『像』一台電腦，我可以用它上網和寄信」。「像……」須用介系詞 like 搭配 be 動詞（be like），(A)(C)(D) 為動詞「喜歡」，選(B)。",
+    "mistakeNote": "分清「like」兩大詞性：當動詞是「喜歡」（likes），當介系詞才是「像」（is like）！看到主詞是無生命的手機對比電腦，必選 is like。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_mind_ving_notes_18",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／動名詞搭配特定動詞（mind ＋ V-ing）",
+    "errorReason": "觀念不懂",
+    "question": "A: Would you mind ______ notes in class for me?\nB: No problem. You just stay home and take a good rest.\n\n○ (A) take\n○ (B) taking\n○ (C) to take\n○ (D) to taking",
+    "answer": "(B) taking",
+    "explanation": "動詞 mind（介意）後面必須接動名詞（V-ing）作為受詞，即 mind taking notes，選(B)。",
+    "mistakeNote": "黃金必背動詞：mind ＋ V-ing（介意做……），如 Would you mind opening the window? 絕對不可接原形或不定詞 to V！",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
