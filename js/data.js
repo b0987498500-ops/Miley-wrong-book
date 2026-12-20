@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v733';
+const STORAGE_KEY = 'miley_wrong_questions_v734';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26468,6 +26468,94 @@ const INITIAL_SEED_DATA = [
     "explanation": "甲為唐氏症體細胞（第 21 對多一條）47 條；丁為正常體細胞 46 條；丙為卵細胞 23 條；乙為成熟紅血球無細胞核（0 條），故甲＞丁＞丙＞乙，選(B)。",
     "mistakeNote": "人類「成熟紅血球」沒有細胞核，所以染色體數是 0 條！唐氏症患者第 21 對多一條（47 條），正常體細胞 46 條、配子 23 條。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_ion_structure_mass_37",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／原子結構／質子、中子、電子與質量數及質量之區別",
+    "errorReason": "審題不清",
+    "question": "圖為某原子形成離子結構時的示意圖，有關此粒子的各項敘述，下列何者錯誤？\n\n○ (A) 此粒子帶負電\n○ (B) 此粒子的質量約等於 16\n○ (C) 此粒子的原子序為 8\n○ (D) 此粒子元素狀態時屬於第 16 族",
+    "answer": "(B) 此粒子的質量約等於 16",
+    "explanation": "核內有 8 個質子（原子序 8、屬第 16 族）與 8 個中子，核外 10 個電子（帶負電）。「質量數」為 8＋8＝16，而非「質量」約等於 16，故(B)錯誤。",
+    "mistakeNote": "「質量數＝質子數＋中子數＝16」（無單位），不等於原子真正的「質量」！這是常考文字陷阱。",
+    "diagramUrl": "assets/questions/q_sci_phy_ion_structure_mass_37.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_color_light_paper_41",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／光學／色光三原色混合（黃光＝紅＋綠）與物體顏色反射",
+    "errorReason": "觀念不懂",
+    "question": "小任在紅色的色紙上寫上四個不同顏色的字，如右圖所示，若小任用會發出黃光的手電筒照射，則有幾個字會呈現綠色？\n\n○ (A) 0\n○ (B) 1\n○ (C) 2\n○ (D) 3",
+    "answer": "(B) 1",
+    "explanation": "黃光＝紅光＋綠光。照在藍、黑字上皆吸收呈黑色；白字反射紅、綠光呈黃色；只有綠字能反射其中的綠光而呈綠色，共 1 個字，選(B)。",
+    "mistakeNote": "光的三原色為紅、綠、藍（RGB），黃光＝紅光＋綠光！綠字只反射綠光，因此黃光照綠字會呈現綠色。",
+    "diagramUrl": "assets/questions/q_sci_phy_color_light_paper_41.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_ring_volume_average_43",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／測量與誤差／多次測量取平均值與有效數字（估計值位數）",
+    "errorReason": "觀念不懂",
+    "question": "小婷想要知道訂婚金戒指的體積。她用了五種不同的液體以排水法來測量，結果如表所示（假設她的測量和觀察方法都是正確的）請問下列何者是小婷表示金戒指體積的最佳方式？\n\n○ (A) 因為 6.2 出現最多次，表示它是最可能的答案，所以 6.2cm³ 就是測量的最後結果\n○ (B) 取最大值與最小值平均 (5.9＋6.4)/2＝6.15 (cm³)；估計值可多一位小數，比單次測量更準確\n○ (C) 取所有數據平均 (5.9＋6.4＋6.2＋6.2＋6.0)/5＝6.14 (cm³)；估計值可多一位小數，比單次測量更準確\n○ (D) 取所有數據平均 (5.9＋6.4＋6.2＋6.2＋6.0)/5＝6.14 (cm³)；但要四捨五入成 6.1cm³",
+    "answer": "(D) 取所有數據平均 (5.9＋6.4＋6.2＋6.2＋6.0)/5＝6.14 (cm³)；但要四捨五入成 6.1cm³",
+    "explanation": "多次測量應取全部有效數據的平均值，且結果須四捨五入至與原測量值相同的最小刻度下一位（小數點後第一位），即 6.1 cm³，選(D)。",
+    "mistakeNote": "多次測量求平均時，有效數字（位數）不能變多！最後一位仍是估計值，須「四捨五入」到與原始數據相同的小數位數。",
+    "diagramUrl": "assets/questions/q_sci_phy_ring_volume_average_43.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_bio_photosynthesis_naoh_47",
+    "subject": "自然/生物",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "生物／光合作用實驗／氫氧化鈉吸收二氧化碳與碘液檢驗澱粉",
+    "errorReason": "觀念不懂",
+    "question": "◎閱讀下列選文，回答問題：\n某研究員為了探討植物進行光合作用所需的條件與產物，將四株生長狀況相同的同種植物放置於黑暗中 24 小時（以消耗葉片中殘留的養分）。隨後，他對這四株植物的葉片進行了不同的實驗處理，並共同移至陽光下照射 4 小時。各組的處理方式與最終利用「碘液」檢驗葉片養分的結果如表所示：（已知「氫氧化鈉」具有吸收空氣中二氧化碳的特性）\n\n由表中實驗結果分析，組別三的葉片因為夾鏈袋內裝有氫氧化鈉，最終碘液檢驗呈現黃褐色（代表沒有檢出澱粉）。試問組別三主要是用來證實光合作用需要哪一種原料？\n\n○ (A) 葉綠素\n○ (B) 葡萄糖\n○ (C) 氧氣\n○ (D) 二氧化碳",
+    "answer": "(D) 二氧化碳",
+    "explanation": "氫氧化鈉會吸收夾鏈袋內的二氧化碳，導致組別三無法製造澱粉（碘液呈黃褐色），藉此證實光合作用需要「二氧化碳」，選(D)。",
+    "mistakeNote": "看到「氫氧化鈉／鹼石灰」吸收氣體，就是設計來移除「二氧化碳（CO₂）」！碘液測澱粉：藍黑色＝有澱粉、黃褐色＝無澱粉。",
+    "diagramUrl": "assets/questions/q_sci_bio_photosynthesis_naoh_47.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,

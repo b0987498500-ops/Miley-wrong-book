@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.27] - 2026-12-20
+- **題庫擴充**：依使用者指定批量收錄自然科複習試卷第 37、41、43、47 題（共 4 題，包含 3 題「自然/理化」與 1 題「自然/生物」；註：第 42 題未在本次上傳圖片中），並完成 4 張圖表裁切保存至 `assets/questions/`，全數歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 910 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v734`，`index.html` 同步更新 `sw.js?v=509` 與 `js/data.js?v=735`，`sw.js` 升級為 `miley-pwa-cache-v6.98`。
+
 ## [v7.26] - 2026-12-20
 - **題庫擴充**：依使用者指定批量收錄自然科複習試卷第 20、21、25、29、31、32、34、35、36 題（共 9 題，包含 6 題「自然/理化」與 3 題「自然/生物」；註：第 33 題未在本次上傳圖片中），並完成 5 張圖表裁切保存至 `assets/questions/`，全數歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 906 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v733`，`index.html` 同步更新 `sw.js?v=508` 與 `js/data.js?v=734`，`sw.js` 升級為 `miley-pwa-cache-v6.97`。
