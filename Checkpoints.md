@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.39] - 2026-12-20
+- **核心排序修復（嚴格時間先後 FIFO，修正麥麥筆記題目插隊問題）**：
+  - 修正 `js/data.js` 的 `addQuestion()`：將 `this.questions.unshift(newQuestion)` 改為 `this.questions.push(newQuestion)`，並加入嚴格遞增的毫秒時間戳 `createdAt`。
+  - 升級 `getQuestionSortKey(q)`：不再將 `q_<timestamp>_<random>` 結尾的隨機數誤認成題號而插隊到最前面；針對 `2026-12-14`（含）之後的所有題目與所有「麥麥筆記」匯入／手動上傳題目，一律嚴格依照 `uploadDate` 與收錄時間先後（`_seedOrderMap` / `createdAt` 毫秒時間戳）由早到晚排列。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=521` 與 `js/data.js?v=746`，`sw.js` 升級為 `miley-pwa-cache-v7.10`。
+
 ## [v7.38] - 2026-12-20
 - **介面優化（置頂週次列最新優先）**：調整 `js/app.js` 的 `renderWeeklyMondayBar()`，將置頂週次膠囊列改為「由新到舊（最新週次在最左側）」排序並重置水平捲動位置，讓使用者一進入網站即可直接看到「下週／本週」日期，無須向右滑動尋找。
 - **快取與版本升級**：`index.html` 同步更新 `sw.js?v=520` 與 `js/app.js?v=222`，`sw.js` 升級為 `miley-pwa-cache-v7.09`。

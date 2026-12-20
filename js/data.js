@@ -27366,6 +27366,13 @@ class DataManager {
     this.deletedIds = [];
     this.removedMondaysMap = {};
     this.customScopeMap = {};
+    this._lastCreatedAt = 0;
+    this._seedOrderMap = new Map();
+    if (Array.isArray(INITIAL_SEED_DATA)) {
+      INITIAL_SEED_DATA.forEach((seed, idx) => {
+        if (seed && seed.id) this._seedOrderMap.set(seed.id, idx);
+      });
+    }
     this.loadCustomScopeMap();
     this.init();
   }
@@ -27695,7 +27702,10 @@ class DataManager {
   }
 
   addQuestion(qData) {
-    const id = 'q_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
+    const now = Date.now();
+    const createdAt = (now > this._lastCreatedAt) ? now : (this._lastCreatedAt + 1);
+    this._lastCreatedAt = createdAt;
+    const id = 'q_' + createdAt + '_' + Math.floor(Math.random() * 1000);
     const uploadDate = qData.uploadDate || this.getTodayDateStr();
     const mondayDate = this.getMondayDate(uploadDate);
     const mondayDates = [mondayDate];
@@ -27708,6 +27718,7 @@ class DataManager {
       errorReason: qData.errorReason || '觀念不懂',
       concept: qData.concept || '通用觀念',
       uploadDate,
+      createdAt,
       mondayDate,
       mondayDates,
       weekLabel,
@@ -27724,7 +27735,7 @@ class DataManager {
       nextReviewDate: uploadDate
     };
 
-    this.questions.unshift(newQuestion);
+    this.questions.push(newQuestion);
     this.save();
     return newQuestion;
   }
@@ -27786,8 +27797,29 @@ class DataManager {
    */
   getQuestionSortKey(q) {
     if (!q) return '9_999999999999999_zzzz';
-    
-    // 依末尾題號（如 Q001 ~ Q160，依收錄先後自然遞增）做自然數序遞增排序
+
+    const uploadDate = (q.uploadDate && /^\d{4}-\d{2}-\d{2}$/.test(q.uploadDate))
+      ? q.uploadDate
+      : '2026-01-01';
+
+    // 1. 動態上傳或從「麥麥筆記」匯入的題目（具 createdAt、sourceNoteQuizId 或 12 位以上毫秒時間戳 ID）
+    //    絕不誤將結尾隨機數當成題號插隊！一律嚴格依照 uploadDate + 毫秒時間戳由早到晚排列。
+    const dynamicTsMatch = q.id ? q.id.match(/^q_(\d{12,})(?:_\d+)?$/) : null;
+    const isDynamic = Boolean(q.createdAt || q.sourceNoteQuizId || dynamicTsMatch);
+    if (isDynamic) {
+      const ts = Number(q.createdAt) || (dynamicTsMatch ? parseInt(dynamicTsMatch[1], 10) : 0);
+      return `1_${uploadDate}_1_${String(ts).padStart(15, '0')}_${q.id || ''}`;
+    }
+
+    // 2. 2026-12-14（含）之後收錄之題庫題目：嚴格依 uploadDate 與收錄先後順序 (_seedOrderMap) 遞增排列
+    if (uploadDate >= '2026-12-14') {
+      const seedIdx = this._seedOrderMap && this._seedOrderMap.has(q.id)
+        ? this._seedOrderMap.get(q.id)
+        : 99999999;
+      return `1_${uploadDate}_0_${String(seedIdx).padStart(8, '0')}_${q.id || ''}`;
+    }
+
+    // 3. 2026-12-14 以前之歷史題庫題目：維持既有末尾題號自然遞增序
     let qNum = null;
     if (q.id) {
       const match = q.id.match(/_(\d+)$/);
@@ -27796,15 +27828,8 @@ class DataManager {
     if (qNum !== null && !isNaN(qNum)) {
       return `0_${String(qNum).padStart(15, '0')}_${q.id}`;
     }
-    
-    // 自訂上傳或時間戳記題目（如 q_1760000000000）
-    let timestamp = 0;
-    if (q.id) {
-      const matchAny = q.id.match(/\d+/);
-      if (matchAny) timestamp = parseInt(matchAny[0], 10);
-    }
-    const uploadDate = q.uploadDate || '2026-01-01';
-    return `1_${uploadDate}_${String(timestamp).padStart(15, '0')}_${q.id}`;
+
+    return `0_${uploadDate}_000000000000000_${q.id || ''}`;
   }
 
   /**
