@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v732';
+const STORAGE_KEY = 'miley_wrong_questions_v733';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26269,6 +26269,204 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 具有刺鼻性臭味，且具有腐蝕性",
     "explanation": "完全燃燒得 2CO₂＋3H₂O（Z＝H₂O）；酵素氧化得醋酸 CH₃COOH（Y）＋H₂O。醋酸（乙酸）具刺鼻性氣味與腐蝕性，選(D)。",
     "mistakeNote": "乙醇＋氧氣經酵素作用發酵會變成「乙酸（醋酸）CH₃COOH」；(A) 是強鹼 NaOH，(B) 是乙醚，(C) 是乙醇或甲基第三丁基醚。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_bio_cell_division_dna_content_20",
+    "subject": "自然/生物",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "生物／生殖與遺傳／細胞分裂與減數分裂之遺傳物質含量變化",
+    "errorReason": "觀念不懂",
+    "question": "附圖甲與乙是細胞兩種不同分裂方式的過程中，其遺傳物質含量變化的示意圖。下列關於圖中甲與乙的敘述，何者錯誤？\n\n○ (A) 只有甲分裂有染色體複製的現象\n○ (B) 只有甲分裂有同源染色體分離的現象\n○ (C) 人類精細胞的產生只進行甲分裂\n○ (D) 人類受精卵發育成為胚胎只進行乙分裂",
+    "answer": "(A) 只有甲分裂有染色體複製的現象",
+    "explanation": "甲分裂遺傳物質減半為「減數分裂」，乙分裂不變為「細胞分裂」。兩者皆會進行染色體複製（圖中皆有加倍段），故(A)錯誤。",
+    "mistakeNote": "無論是「細胞分裂」還是「減數分裂」，分裂前染色體都只複製一次！差別在細胞分裂只分裂 1 次，減數分裂連續分裂 2 次。",
+    "diagramUrl": "assets/questions/q_sci_bio_cell_division_dna_content_20.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_eye_lens_correction_21",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／光學／近視眼與遠視眼成像位置及鏡片矯正原理",
+    "errorReason": "觀念不懂",
+    "question": "下圖為阿明與小華兩人的眼球成像示意圖（甲眼與乙眼），以及四種不同光學透鏡的幾何剖面圖（I、II、III、IV）。已知阿明看遠處物體時眼睛容易疲勞、模糊；小華則是看近處的報紙時常需要拿得很遠才看得清。若兩人皆計畫配戴眼鏡來矯正視力，請結合眼球成像與透鏡幾何形狀，判斷下列哪一項配對與調整原理最合理？\n\n○ (A) 阿明為甲眼（近視），應配戴透鏡「I」或「III」，利用其發散光線的特性使成像後移\n○ (B) 阿明為甲眼（近視），應配戴透鏡「III」或「IV」，利用其發散光線的特性使成像後移\n○ (C) 小華為乙眼（遠視），應配戴透鏡「II」或「IV」，利用其匯聚光線的特性使成像前移\n○ (D) 小華為乙眼（遠視），應配戴透鏡「I」或「III」，利用其發散光線的特性使成像前移",
+    "answer": "(B) 阿明為甲眼（近視），應配戴透鏡「III」或「IV」，利用其發散光線的特性使成像後移",
+    "explanation": "阿明看遠模糊為近視（甲眼：成像於視網膜前），須戴中間薄、邊緣厚的凹透鏡（III雙凹或IV平凹）發散光線使成像後移，選(B)。",
+    "mistakeNote": "近視成像在視網膜「前」，用「凹透鏡」（III、IV）發散使成像後移；遠視成像在視網膜「後」，用「凸透鏡」（I、II）會聚使成像前移。",
+    "diagramUrl": "assets/questions/q_sci_phy_eye_lens_correction_21.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_ice_melt_iced_tea_level_25",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／浮力／純冰浮於高密度液體（含糖紅茶）融化後液面變化",
+    "errorReason": "觀念不懂",
+    "question": "小明在美式餐廳點了一杯去冰的冰紅茶，發現服務生送上來時，杯中仍有一塊完全密實的方形純冰塊浮在紅茶表面，且此時紅茶的水面剛好與杯口的標記線齊平。已知含糖紅茶的密度大於純水，且冰塊在融化過程中，沒有受到任何外力干擾。若不考慮紅茶的蒸發與溫度造成的密度變化，當冰塊完全融化後，關於杯中水面的變化與物理原理，下列敘述何者完全正確？\n\n○ (A) 紅茶會溢出杯口，高於標記線，因為冰塊融化後的純水體積，大於原本排開的紅茶體積\n○ (B) 紅茶水面依然剛好與標記線齊平，因為不論杯中液體密度為何，浮體融化後水面皆不變\n○ (C) 紅茶水面會下降，低於標記線，因為冰塊融化成水後，液體的總質量會變小\n○ (D) 紅茶水面會下降，低於標記線，因為純水的密度小於冰塊，融化後總體積收縮",
+    "answer": "(A) 紅茶會溢出杯口，高於標記線，因為冰塊融化後的純水體積，大於原本排開的紅茶體積",
+    "explanation": "冰塊重量＝排開紅茶重量，因純水密度＜紅茶密度，融化後純水體積 V水＝M/D水 ＞ 原排開紅茶體積 V茶＝M/D茶，故水面上升溢出，選(A)。",
+    "mistakeNote": "只有純冰浮在「純水」上融化，水面才不變！若浮在密度更大的「糖水/鹽水/紅茶」上，融化後液面會「上升（溢出）」！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_polymer_classification_29",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／有機化合物／天然與合成聚合物判別",
+    "errorReason": "觀念不懂",
+    "question": "蔗糖、食鹽、纖維素、醋酸、耐綸、保麗龍、寶特瓶、輪胎、汽油、清潔劑；上述屬於聚合物者有幾項？\n\n○ (A) 4 項\n○ (B) 5 項\n○ (C) 6 項\n○ (D) 7 項",
+    "answer": "(B) 5 項",
+    "explanation": "聚合物為大分子：纖維素（天然）、耐綸、保麗龍、寶特瓶、輪胎（合成），共 5 項。蔗糖、食鹽、醋酸、汽油、清潔劑皆非聚合物，選(B)。",
+    "mistakeNote": "蔗糖（雙醣）分子量小，不是聚合物！常考天然聚合物只有：澱粉、纖維素、蛋白質（及天然橡膠）；合成塑膠/纖維皆為聚合物。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_oxide_reactivity_table_31",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／氧化還原／元素對氧活性大小與最強氧化劑判別",
+    "errorReason": "觀念不懂",
+    "question": "A、B、C、D 代表四種元素，A₂O、BO、C₂O₃、DO₂ 分別表示其氧化物，在表(三)中「＋」表示有反應，「－」表示沒有反應，下列何者為 A₂O、BO、C₂O₃、DO₂ 何者為最強的氧化劑？\n\n○ (A) A₂O\n○ (B) BO\n○ (C) C₂O₃\n○ (D) DO₂",
+    "answer": "(C) C₂O₃",
+    "explanation": "B＋A₂O(＋) ⇒ B＞A；C、D＋A₂O(－) ⇒ A＞C、D；D＋C₂O₃(＋) ⇒ D＞C，故活性 B＞A＞D＞C。元素活性最小者其氧化物最易釋氧，最強氧化劑為 C₂O₃，選(C)。",
+    "mistakeNote": "金屬對氧活性越大（最易被氧化），是「最強還原劑」；相反地，活性最小元素的氧化物最不安定，是「最強氧化劑」（題目問氧化劑不是還原劑）！",
+    "diagramUrl": "assets/questions/q_sci_phy_oxide_reactivity_table_31.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_precipitate_reaction_curve_32",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／化學計量／限量試劑與沉澱反應曲線推算係數比",
+    "errorReason": "計算粗心",
+    "question": "在編號 1～6 的 6 支試管中，各加入 1.0 M、6 mL 的甲溶液，按試管編號分別加入 0、1、2、3、4、5 mL、1.0 M 的乙溶液，所生成固體 c 的高度與加入乙溶液體積關係曲線，如圖。若甲的化學式為 a，乙的化學式為 b，固體的化學式為 c，下列哪一個反應式最合理？\n\n○ (A) a＋b → c\n○ (B) 2a＋b → c\n○ (C) a＋2b → c\n○ (D) 2a＋2b → c",
+    "answer": "(B) 2a＋b → c",
+    "explanation": "同為 1.0 M 時，體積比等於莫耳數比。由圖知 6 mL 甲溶液恰與 3 mL 乙溶液完全反應，消耗莫耳數比 a：b＝6：3＝2：1，故選(B)。",
+    "mistakeNote": "看曲線的「轉折點（剛到達最高點）」！轉折點代表兩者恰好完全反應，此時甲用了 6 mL、乙只用了 3 mL，體積比 6：3＝2：1 即係數比。",
+    "diagramUrl": "assets/questions/q_sci_phy_precipitate_reaction_curve_32.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_bio_nutrients_water_properties_34",
+    "subject": "自然/生物",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "生物／養分與消化／生物體內養分（水、蛋白質、礦物質、醣類）性質",
+    "errorReason": "觀念不懂",
+    "question": "營養師在學校舉辦「國三生衝刺期健康飲食」講座，四位同學在課後分享了自己的筆記與心得。請根據生物體內養分的性質，判斷哪一個人的觀念沒有任何錯誤？\n\n○ (A) 小峻：生物體內需要量最多的物質是蛋白質，它是構成細胞的主要成分\n○ (B) 齊齊：礦物質（如鈉、鉀）和維生素一樣，雖然都不產生能量，但每天都必須大量攝取\n○ (C) 大洋：水分是體內最好的溶劑，除了參與各種代謝反應，也具備維持體溫恆定的功能\n○ (D) 阿中：醣類、蛋白質和脂質都能產生能量，其中醣類（如澱粉、纖維素）只要進入人體就能直接被細胞吸收利用",
+    "answer": "(C) 大洋：水分是體內最好的溶劑，除了參與各種代謝反應，也具備維持體溫恆定的功能",
+    "explanation": "水是生物體內含量最多且最好的溶劑，可協助運輸與調節體溫。(A) 最多是水；(B) 微量攝取即可；(D) 澱粉須分解，纖維素無法吸收。選(C)。",
+    "mistakeNote": "生物體內含量最多的是「水」（約70%），不是蛋白質；礦物質和維生素只需「微量」；大分子養分須分解成小分子才能吸收。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phy_periodic_wave_speed_35",
+    "subject": "自然/理化",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "理化／波動與聲音／連續週期波之波速、波長與週期關係",
+    "errorReason": "觀念不懂",
+    "question": "有一連續週期波，其傳播情形如圖所示，若波源每秒產生 0.5 個波，則下列敘述何者錯誤？\n\n○ (A) P 點回到平衡位置所需最短時間為 0.5 秒\n○ (B) 此連續週期波的波速為 6 cm/s\n○ (C) 波形移動 6 cm 時，R 點移動 8 cm\n○ (D) 若週期減半，則波長加倍",
+    "answer": "(D) 若週期減半，則波長加倍",
+    "explanation": "頻率 f＝0.5 Hz ⇒ 週期 T＝2 秒；波長 λ＝12 cm，波速 v＝λ·f＝6 cm/s。同一介質波速固定，週期減半（頻率加倍）時，波長也應減半，故(D)錯誤。",
+    "mistakeNote": "同一介質「波速 v 固定」！v＝λ/T，週期減半代表振動變快，波長只會「跟著減半」而不是加倍！",
+    "diagramUrl": "assets/questions/q_sci_phy_periodic_wave_speed_35.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_bio_chromosome_number_comparison_36",
+    "subject": "自然/生物",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "生物／遺傳／人類各種細胞（唐氏症體細胞、正常體細胞、生殖細胞、紅血球）染色體數目比較",
+    "errorReason": "觀念不懂",
+    "question": "（甲）唐氏症患者的神經細胞、（乙）唐氏症患者的紅血球、（丙）正常人的卵細胞、（丁）正常人的口腔皮膜細胞。下列四種人類細胞的染色體數目由多到少排列，其正確順序為何？\n\n○ (A) 甲＞乙＞丙＞丁\n○ (B) 甲＞丁＞丙＞乙\n○ (C) 丁＞甲＞丙＞乙\n○ (D) 丁＞丙＞甲＞乙",
+    "answer": "(B) 甲＞丁＞丙＞乙",
+    "explanation": "甲為唐氏症體細胞（第 21 對多一條）47 條；丁為正常體細胞 46 條；丙為卵細胞 23 條；乙為成熟紅血球無細胞核（0 條），故甲＞丁＞丙＞乙，選(B)。",
+    "mistakeNote": "人類「成熟紅血球」沒有細胞核，所以染色體數是 0 條！唐氏症患者第 21 對多一條（47 條），正常體細胞 46 條、配子 23 條。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
