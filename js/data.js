@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v738';
+const STORAGE_KEY = 'miley_wrong_questions_v739';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26929,6 +26929,72 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) on weekends",
     "explanation": "likes 與 does 皆為現在簡單式，表習慣性動作，須搭配表習慣頻率的時間副詞 on weekends（每逢週末），選(A)。",
     "mistakeNote": "💡 易錯筆記【時態配對時間副詞】：現在簡單式（does）配習慣時間「on weekends」；at the moment 配現在進行式；next week 配未來式；two days ago 配過去式！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_if_clause_doesnt_rain_8",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／條件子句時態（If ＋ 現在簡單式代替未來式）",
+    "errorReason": "觀念不懂",
+    "question": "If it ______ tomorrow, let's go picnicking in the park with Linda.\n\n○ (A) will rain\n○ (B) rained\n○ (C) doesn't rain\n○ (D) won't rain",
+    "answer": "(C) doesn't rain",
+    "explanation": "If 引導的條件副詞子句，即使時間為未來（tomorrow），仍須用「現在簡單式代替未來式」，且句意為「如果明天不下雨」，故選(C)。",
+    "mistakeNote": "「If / When 條件與時間子句」黃金鐵則：現在式代替未來式！千萬不能在 If 子句裡用 will 或 won't！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_if_main_clause_will_go_19",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／條件句主要子句時態（If ＋ 現在式，主句 ＋ will V）",
+    "errorReason": "觀念不懂",
+    "question": "Mr. Li: If it's OK with you, I ______ fishing with my friends this afternoon.\nMrs. Li: Again? Why don't you spend more time with the kids?\n\n○ (A) go\n○ (B) went\n○ (C) will go\n○ (D) am gone",
+    "answer": "(C) will go",
+    "explanation": "If 引導的條件子句用現在簡單式（If it's OK），主要子句搭配未來時間（this afternoon）須用未來式「will ＋ 原形動詞」，選(C)。",
+    "mistakeNote": "「If ＋ 現在式，主句 ＋ will V」是標準未來條件句型！If 子句用現在式，但主要子句（逗號後面）有 this afternoon 時要用未來式 will go。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_reading_guess_meaning_root_20",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／閱讀／一字多義與上下文猜測字義（root 根源、主因）",
+    "errorReason": "審題不清",
+    "question": "Melissa didn't understand what \"root\" meant in the news report:\n\n... Although Patrick Dresher always wants to sell the family farm that has a lot of special plants to save his company, no one has ever given him a price. His brother, Mark Dresher, is the root. To keep the farm in the family, Mark could do everything. ...\n\nWhen looking it up in the dictionary, she found that the word has several meanings. What does \"root\" mean here?\n\n○ (A) The part of a plant that grows under the ground.\n○ (B) The part of a tooth or hair.\n○ (C) The main reason of a problem.\n○ (D) The part of a word that can show its meaning.",
+    "answer": "(C) The main reason of a problem.",
+    "explanation": "上下文指 Patrick 想賣掉家族農場卻一直沒人出價，原來「問題的根源（main reason of a problem）」就是他的弟弟 Mark 極力阻止，選(C)。",
+    "mistakeNote": "會考「多義字猜測」不可只看表面單字（plants）就選植物根部！要看前後文語意：沒人出價的原因是弟弟 Mark，所以 root 在此指「問題的主因」。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
