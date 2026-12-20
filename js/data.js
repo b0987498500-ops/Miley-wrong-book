@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v739';
+const STORAGE_KEY = 'miley_wrong_questions_v740';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26995,6 +26995,94 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) The main reason of a problem.",
     "explanation": "上下文指 Patrick 想賣掉家族農場卻一直沒人出價，原來「問題的根源（main reason of a problem）」就是他的弟弟 Mark 極力阻止，選(C)。",
     "mistakeNote": "會考「多義字猜測」不可只看表面單字（plants）就選植物根部！要看前後文語意：沒人出價的原因是弟弟 Mark，所以 root 在此指「問題的主因」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_color_of_the_car_7",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／所有格介系詞（the N1 of N2：車子的顏色）",
+    "errorReason": "觀念不懂",
+    "question": "The color ______ the car is very special. It's beige (米色的).\n\n○ (A) with\n○ (B) under\n○ (C) above\n○ (D) of",
+    "answer": "(D) of",
+    "explanation": "介系詞 of 表示「……的」，用來連接無生命名詞的所有關係，「the color of the car」即「這輛車的顏色」，選(D)。",
+    "mistakeNote": "無生命物品的所有格常用「A of B（B 的 A）」，如 the color of the car、the door of the room。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_comparative_older_than_9",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／形容詞比較級與語意判斷（older than）",
+    "errorReason": "審題不清",
+    "question": "Ted is four years ______ than his brother. Ted is fifteen, and his brother is eleven.\n\n○ (A) younger\n○ (B) young\n○ (C) older\n○ (D) old",
+    "answer": "(C) older",
+    "explanation": "由後句 Ted 15 歲、弟弟 11 歲可知 Ted「年紀較大」，且句中有比較級連接詞 than，須用比較級 older，選(C)。",
+    "mistakeNote": "做年齡比較題不能只看到 than 就隨便選比較級！一定要先看清楚前後文數字（15 歲 vs 11 歲），判斷是 older（較老/較大）還是 younger（較年輕）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_linking_verb_looked_sad_10",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／連綴動詞用法（look ＋ 形容詞原級）",
+    "errorReason": "觀念不懂",
+    "question": "Henry: How did Mr. Wang look last night? Sophia: He looked ______ and tired.\n\n○ (A) sadly\n○ (B) saddest\n○ (C) sad\n○ (D) like sad",
+    "answer": "(C) sad",
+    "explanation": "look 在此為連綴動詞「看起來……」，後面必須直接接「形容詞」作主詞補語（不可加副詞 sadly，亦不加 like 接形容詞），且與 tired 並列表達「難過又疲倦」，選(C)。",
+    "mistakeNote": "連綴動詞（look, sound, smell, taste, feel）兩大鐵則：1. 後面直接＋「形容詞」（不可用副詞 -ly）；2. 要用「like」時後面只能接「名詞」（look like ＋ N），絕不能寫 look like sad！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_vocab_make_it_public_15",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／字彙／形容詞字彙辨析與 make ＋ O ＋ OC（public 公開的）",
+    "errorReason": "觀念不懂",
+    "question": "A: How did you get the idea about the trip? It was only between Helen and me.\nB: Well, Helen made it ______ on the Internet last night.\n\n○ (A) real\n○ (B) foreign\n○ (C) public\n○ (D) popular",
+    "answer": "(C) public",
+    "explanation": "A 說旅行點子「原本只有 Helen 和我知道」，B 回答「Helen 昨晚在網路上把它公開（made it public）了」，故選(C)。",
+    "mistakeNote": "make ＋ 受詞 ＋ 形容詞（受詞補語）表示「使……變得……」；public 作形容詞指「公開的、公眾的」，與前句 only between Helen and me（秘密）形成對比。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
