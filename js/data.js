@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v741';
+const STORAGE_KEY = 'miley_wrong_questions_v742';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27215,6 +27215,72 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) the other two",
     "explanation": "總數限定為 4 個袋子：一個給媽媽（one），另一個給姊姊（another），剩下「最後明確的 2 個」有指定範圍且為複數，須加定冠詞 the，寫作 the other two，選(D)。",
     "mistakeNote": "不定代名詞看「總數有沒有講死」：總數有講死（four bags），剩下全部一定要加 the（the other＋複數名詞 或 the other two）；沒講死才用 others。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_geo_india_pakistan_food_taboo_787",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "社會／地理／南亞宗教與飲食禁忌（印度教禁牛・伊斯蘭教禁豬）",
+    "errorReason": "觀念不懂",
+    "question": "老李牛肉麵和阿張豬腳飯打算拓展海外事業，依照順序你不會建議他們到哪些國家開分店？\n\n○ (A) 緬甸、越南\n○ (B) 印度、泰國\n○ (C) 印度、巴基斯坦\n○ (D) 新加坡、印尼",
+    "answer": "(C) 印度、巴基斯坦",
+    "explanation": "牛在印度是聖獸，不可食用；巴基斯坦信奉伊斯蘭教，不食豬肉。",
+    "mistakeNote": "南亞宗教飲食對照：印度（印度教，牛為聖獸不吃牛）；巴基斯坦、孟加拉（伊斯蘭教，不吃豬肉）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_geo_taiwan_cold_wave_chart_788",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "社會／地理／臺灣地理與氣象災害（冬季低溫特報與寒流影響）",
+    "errorReason": "審題不清",
+    "question": "附圖為 1991 至 2020 年臺灣某一天氣警特報於各月發布的總次數分布圖，根據圖中各月的次數分布，該天氣警特報所要預警的氣象災害最可能會對臺灣帶來什麼影響？\n\n○ (A) 戶外中暑死亡人數增加\n○ (B) 心血管疾病發生率提高\n○ (C) 水庫蓄水量接近滿水位\n○ (D) 嘉南二期稻作停灌休耕",
+    "answer": "(B) 心血管疾病發生率提高",
+    "explanation": "圖中 12～2 月（冬季）發布次數最多，應為低溫（寒流）特報，易使心血管疾病發生率提高，選 (B)。",
+    "mistakeNote": "先看 X 軸高峰月份判別災害類型：12～2 月高峰為「寒流／低溫特報」；7～9 月高峰才是「颱風／豪雨特報」。",
+    "diagramUrl": "assets/questions/q_soc_geo_taiwan_cold_wave_chart_788.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_geo_korea_southwest_rice_farming_789",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "社會／地理／東北亞（朝鮮半島南韓西南部水稻農業條件）",
+    "errorReason": "觀念不懂",
+    "question": "四個年輕人組成的韓國搖滾樂團，由於經濟上的壓力巨大，經常風餐露宿、四處奔波。就在樂團幾乎瀕臨解散時，樂觀的主唱人決定帶著團員們回到西南部農村，靠著種水稻累積資本，等水到渠成後實現重回搖滾界的夢想。上述幾位樂團成員選擇回鄉到韓國西南部種田，可能的原因有哪些？\n(甲)平原較廣\n(乙)緯度較低\n(丙)暖流流經\n(丁)港灣眾多\n\n○ (A) 甲乙\n○ (B) 乙丙\n○ (C) 甲丙\n○ (D) 乙丁",
+    "answer": "(A) 甲乙",
+    "explanation": "南韓西南部為平原分布區（甲），且緯度較低、氣候較暖（乙），利於種植水稻，選 (A)。",
+    "mistakeNote": "朝鮮半島地形「東高西低」：山地集中在東部與北部，平原多在西部與西南部，故水稻農業集中於西南部。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
