@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v734';
+const STORAGE_KEY = 'miley_wrong_questions_v735';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26556,6 +26556,138 @@ const INITIAL_SEED_DATA = [
     "explanation": "氫氧化鈉會吸收夾鏈袋內的二氧化碳，導致組別三無法製造澱粉（碘液呈黃褐色），藉此證實光合作用需要「二氧化碳」，選(D)。",
     "mistakeNote": "看到「氫氧化鈉／鹼石灰」吸收氣體，就是設計來移除「二氧化碳（CO₂）」！碘液測澱粉：藍黑色＝有澱粉、黃褐色＝無澱粉。",
     "diagramUrl": "assets/questions/q_sci_bio_photosynthesis_naoh_47.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_vocab_fry_chicken_legs_4",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／字彙／動詞辨析（fry 油炸 vs bake 烘烤）",
+    "errorReason": "單字不熟",
+    "question": "A: Wow, there is a lot of oil in the pot, and it's burning hot.\nB: Yes, and it's just right to ______ the chicken legs.\n\n○ (A) bake\n○ (B) fry\n○ (C) cut\n○ (D) mop",
+    "answer": "(B) fry",
+    "explanation": "鍋裡有很多滾燙的油（a lot of oil / burning hot），最適合用來「炸（fry）」雞腿。(A) 烤；(C) 切；(D) 拖地。選(B)。",
+    "mistakeNote": "bake 是用烤箱「烘烤」，fry 才是用油「煎、炸」！看到 oil in the pot 就選 fry。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_vocab_refrigerator_fresh_5",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／字彙／名詞辨析（refrigerator 冰箱 vs drawer 抽屜）",
+    "errorReason": "單字不熟",
+    "question": "My mom brought a lot of fruit and vegetables home. She put them in the ______ to keep them fresh.\n\n○ (A) drawer\n○ (B) telephone\n○ (C) computer\n○ (D) refrigerator",
+    "answer": "(D) refrigerator",
+    "explanation": "媽媽買了很多水果和蔬菜回家，放進「冰箱（refrigerator）」以保持新鮮（keep them fresh）。(A) 抽屜；(B) 電話；(C) 電腦。選(D)。",
+    "mistakeNote": "drawer 是「抽屜」、refrigerator 是「冰箱」，看到 keep fruit and vegetables fresh（保鮮）就選 refrigerator！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_past_habit_had_7",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／過去習慣與簡單過去式（had vs was having）",
+    "errorReason": "觀念不懂",
+    "question": "David ______ bread and milk for dinner every day during his third year in junior high school. But now he doesn't do that.\n\n○ (A) has\n○ (B) is having\n○ (C) was having\n○ (D) had",
+    "answer": "(D) had",
+    "explanation": "句尾「But now he doesn't do that.」及「during his third year in junior high school」皆指過去的習慣，用簡單過去式 had，選(D)。",
+    "mistakeNote": "雖然有 every day，但後面限定在「國中三年級時（過去時間）」且「現在不這麼做了」，所以不用現在式 has，也不用過去進行式 was having，要選簡單過去式 had！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_adverb_walked_slowly_13",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／情狀副詞修飾一般動詞與位置（walked slowly）",
+    "errorReason": "觀念不懂",
+    "question": "When Mike ______ to me this morning, I felt my heart beating（跳動）quickly.\n\n○ (A) quick walked\n○ (B) walked slowly\n○ (C) fast walked\n○ (D) slow walked",
+    "answer": "(B) walked slowly",
+    "explanation": "修飾一般動詞 walked 須用副詞 slowly，且副詞通常置於動詞之後（walked slowly）。(A)(D) 為形容詞；(C) fast 當副詞時也應放動詞後（walked fast）。選(B)。",
+    "mistakeNote": "修飾一般動詞要用「副詞」（-ly），且頻率副詞以外的情狀副詞（slowly, fast, quickly）通常放在動詞「後面」，不可放動詞前！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_vocab_forgot_key_18",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／字彙／生活情境單字推論（key 鑰匙）",
+    "errorReason": "審題不清",
+    "question": "A: Eric, why are you sitting by the door? Doesn't your father let you in?\nB: No, I'm waiting for him to come back. I forgot to bring the ______ when I went to school this morning.\n\n○ (A) fan\n○ (B) key\n○ (C) cellphone\n○ (D) workbook",
+    "answer": "(B) key",
+    "explanation": "進不去家門只好坐在門邊等爸爸回來，因為出門時忘了帶「鑰匙（key）」。(A) 電風扇；(C) 手機；(D) 作業本。選(B)。",
+    "mistakeNote": "關鍵線索在「sitting by the door / waiting for him to come back」（坐在門邊等開門）→ 忘記帶鑰匙 key！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_good_enough_19",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／文法／enough 修飾形容詞之位置（形容詞＋enough）",
+    "errorReason": "觀念不懂",
+    "question": "To Helen's father, no man ______ for his lovely daughter.\n\n○ (A) good enough is\n○ (B) good is enough\n○ (C) is good enough\n○ (D) is enough good",
+    "answer": "(C) is good enough",
+    "explanation": "be 動詞（is）後接形容詞（good），而「enough」修飾形容詞時必須放在「形容詞後面」，即 is good enough，選(C)。",
+    "mistakeNote": "牢記黃金公式：「形容詞 / 副詞 ＋ enough」（如 good enough, fast enough），enough 永遠放在形容詞後面；只有修飾「名詞」時才放前面（enough money）！",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
     "isMastered": false,
