@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v737';
+const STORAGE_KEY = 'miley_wrong_questions_v738';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -26841,6 +26841,94 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) warm",
     "explanation": "把牛奶倒進「熱咖啡（hot coffee）」後，溫度會降下來變成「溫的（warm）」，喝起來剛剛好（just right to drink），選(D)。",
     "mistakeNote": "牛奶（milk）沒有甜味，所以不會變 sweet（甜的）；熱咖啡加牛奶降溫後是「溫熱適口（warm）」，不會立刻變冰（cold）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_and_past_tense_went_12",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／時態／對等連接詞 and 與過去簡單式（went）",
+    "errorReason": "觀念不懂",
+    "question": "Mary ______ to the department store and bought two new sweaters for her husband.\n\n○ (A) will go\n○ (B) is going\n○ (C) went\n○ (D) goes",
+    "answer": "(C) went",
+    "explanation": "句中對等連接詞 and 連接兩個動作，後面動詞為過去式 bought，時態須一致，故前面也用過去式 went，選(C)。",
+    "mistakeNote": "💡 易錯筆記【and 連接對等時態】：看到「and ＋ 過去式 bought」，立刻判斷整句描述過去發生的事，不可選現在式或未來式！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_after_present_for_future_17",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／時態／時間副詞子句（after）現在式代替未來式",
+    "errorReason": "觀念不懂",
+    "question": "Mom will pick me up at the school after she ______ her office tomorrow.\n\n○ (A) will leave\n○ (B) leaving\n○ (C) leaves\n○ (D) left",
+    "answer": "(C) leaves",
+    "explanation": "時間副詞子句（after 引導）表達未來時間時須用「現在簡單式」代替未來式；主詞 she 為第三人稱單數，故選(C) leaves。",
+    "mistakeNote": "💡 易錯筆記【時間副詞子句：現在代未來】：看到 when / after / before / if 引導的副詞子句，就算句尾有 tomorrow，子句動詞仍要用「現在簡單式」，絕對不能寫 will！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_feel_like_ving_18",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／片語與動名詞／feel like ＋ V-ing（想要……）",
+    "errorReason": "觀念不懂",
+    "question": "A: How about going to the Chinese restaurant for fried rice tonight?\nB: Well, I don't feel ______ fried rice today. Let's have steak.\n\n○ (A) to eat\n○ (B) eating\n○ (C) like eating\n○ (D) like to eat",
+    "answer": "(C) like eating",
+    "explanation": "feel like ＋ V-ing / N 表示「想要做某事」（＝ want to ＋ VR），介系詞 like 後須接動名詞 eating，選(C)。",
+    "mistakeNote": "💡 易錯筆記【feel like ＋ V-ing】：feel like（想要）中的 like 是介系詞，後面一定要接「動名詞 (V-ing)」，不可接不定詞 to eat！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_grammar_on_weekends_present_simple_19",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-20",
+    "mondayDate": "2026-12-14",
+    "mondayDates": [
+      "2026-12-14"
+    ],
+    "concept": "英文／時態／現在簡單式與習慣時間副詞（on weekends）",
+    "errorReason": "觀念不懂",
+    "question": "Matt likes to play tennis. He does that ______.\n\n○ (A) on weekends\n○ (B) at the moment\n○ (C) next week\n○ (D) two days ago",
+    "answer": "(A) on weekends",
+    "explanation": "likes 與 does 皆為現在簡單式，表習慣性動作，須搭配表習慣頻率的時間副詞 on weekends（每逢週末），選(A)。",
+    "mistakeNote": "💡 易錯筆記【時態配對時間副詞】：現在簡單式（does）配習慣時間「on weekends」；at the moment 配現在進行式；next week 配未來式；two days ago 配過去式！",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",

@@ -4,6 +4,10 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.31] - 2026-12-20
+- **題庫擴充**：依使用者指定批量收錄「英文」科複習題本 p.186 第 12、17、18、19 題（共 4 題純文字選擇題，涵蓋對等連接詞 and 過去式一致、時間副詞子句 after 現在代未來、feel like ＋ V-ing、現在簡單式搭配習慣時間 on weekends），全數歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 927 題。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v738`，`index.html` 同步更新 `sw.js?v=513` 與 `js/data.js?v=739`，`sw.js` 升級為 `miley-pwa-cache-v7.02`。
+
 ## [v7.30] - 2026-12-20
 - **題庫擴充**：依使用者指定批量收錄「英文」科複習試卷第 3、10、15、18 題（共 4 題純文字選擇題，涵蓋天氣句型 There was ＋ snow、特定星期早晚介系詞 on Sunday mornings、節日日期序數表達 is on the twenty-fifth of December、字彙辨析 warm），全數歸入 `2026-12-14 (最新週次)` 錯題複習清單，累計總題數達 923 題。
 - **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v737`，`index.html` 同步更新 `sw.js?v=512` 與 `js/data.js?v=738`，`sw.js` 升級為 `miley-pwa-cache-v7.01`。
