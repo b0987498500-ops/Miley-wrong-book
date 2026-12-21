@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.42] - 2026-12-21
+- **全題庫逐選項解析 100% 補齊（歷史週次 544 題一次補齊，全庫 721 道非數學選擇題全覆蓋）**：
+  - 將 9 月～12 月上旬所有歷史週次尚待補齊的 **544 道非數學選擇題**（社會 188 題、自然/理化 125 題、國文 92 題、英文 49 題、自然 46 題、自然/生物 44 題）全面升級為「逐選項一句話精簡解析」，每個選項皆清楚說明為何對或錯／如何修正。
+  - 經腳本驗證：全題庫 721 道非數學選擇題（含本週 127 題與歷史 594 題）逐選項覆蓋率達 **100%（Still missing: 0）**。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v747`，`index.html` 同步更新 `sw.js?v=524` 與 `js/data.js?v=749`，`sw.js` 升級為 `miley-pwa-cache-v7.13`。
+
 ## [v7.41] - 2026-12-20
 - **緊急修復（社會／自然／英文題幹重複與卡死問題）**：
   - 根因：`INITIAL_SEED_DATA` 中部分新題目以 `question` 欄位儲存題幹而無 `stem` 欄位，`js/data.js` `init()` 同步種子時誤將 `q.stem` 覆蓋為 `undefined`，導致 `js/modules/review.js` 讀取 `q.stem.includes('【')` 拋出 `TypeError` 中斷渲染，使畫面停留在上一題造成後面題目全部重複的假象。
