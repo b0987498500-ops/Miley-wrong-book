@@ -98,8 +98,383 @@ window.ReviewModule = {
     this.bindWelcomeEvents();
     this.initScratchpad();
     this.bindBookmarkEvents();
+    this.bindStudyControlsEvents();
     this.initFloatingDiagramPip();
     this.loadReviewQueue(null, null);
+  },
+
+  // ========================================================
+  // ⭐ 標記這頁・📍 進度標籤・🔄 自動進度（比照麥麥筆記三合一）
+  // ========================================================
+  MARKED_PAGES_KEY: 'miley_wrong_marked_pages_v1',
+  PAGE_MEMOS_KEY: 'miley_wrong_page_memos_v1',
+  READING_PROGRESS_KEY: 'miley_wrong_reading_progress_v1',
+  AUTO_PROGRESS_KEY: 'miley_wrong_auto_progress_v1',
+
+  getMarkedPages: function() {
+    try {
+      const raw = localStorage.getItem(this.MARKED_PAGES_KEY);
+      const arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr : [];
+    } catch (e) { return []; }
+  },
+
+  isPageMarked: function(qId) {
+    if (!qId) return false;
+    return this.getMarkedPages().includes(qId);
+  },
+
+  getPageMemos: function() {
+    try {
+      const raw = localStorage.getItem(this.PAGE_MEMOS_KEY);
+      const obj = raw ? JSON.parse(raw) : {};
+      return obj && typeof obj === 'object' && !Array.isArray(obj) ? obj : {};
+    } catch (e) { return {}; }
+  },
+
+  getPageMemo: function(qId) {
+    if (!qId) return '';
+    const memos = this.getPageMemos();
+    return typeof memos[qId] === 'string' ? memos[qId].trim() : '';
+  },
+
+  savePageMarkAndMemo: function(qId, marked, memoText) {
+    if (!qId) return;
+    const list = this.getMarkedPages();
+    const idx = list.indexOf(qId);
+    if (marked && idx === -1) list.push(qId);
+    if (!marked && idx !== -1) list.splice(idx, 1);
+    try { localStorage.setItem(this.MARKED_PAGES_KEY, JSON.stringify(list)); } catch (e) {}
+
+    const memos = this.getPageMemos();
+    const cleanMemo = (memoText || '').trim();
+    if (marked && cleanMemo) {
+      memos[qId] = cleanMemo;
+    } else if (!marked || !cleanMemo) {
+      delete memos[qId];
+    }
+    try { localStorage.setItem(this.PAGE_MEMOS_KEY, JSON.stringify(memos)); } catch (e) {}
+    this.renderStudyControlsAndBanner();
+  },
+
+  escapeHtmlSafe: function(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  },
+
+  closePageMarkModal: function() {
+    const modal = document.getElementById('page-mark-modal');
+    if (modal) modal.remove();
+  },
+
+  openPageMarkModal: function(qId) {
+    if (!qId) return;
+    this.closePageMarkModal();
+    const q = (this.activeQuestions || []).find(item => item.id === qId) || window.dataManager?.getById?.(qId);
+    const marked = this.isPageMarked(qId);
+    const currentMemo = this.getPageMemo(qId);
+    const rawTitle = q ? (q.concept || String(q.stem || q.question || '').slice(0, 40)) : '這道錯題';
+    const self = this;
+
+    const modalHtml = `
+      <div id="page-mark-modal" class="page-mark-modal-backdrop">
+        <div class="page-mark-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="page-mark-modal-title">
+          <div class="page-mark-modal-header">
+            <h3 id="page-mark-modal-title"><i class="fa-solid fa-star"></i> 標記這頁＆寫個小註記</h3>
+            <button type="button" class="page-mark-close-btn" id="btn-close-page-mark-modal" aria-label="關閉"><i class="fa-solid fa-xmark"></i></button>
+          </div>
+          <div class="page-mark-modal-subtitle">${this.escapeHtmlSafe(rawTitle)}</div>
+          <label class="page-mark-input-label" for="page-mark-memo-input">📝 這一題大概在考什麼？（選填，最多 24 字，會顯示在上方重點快捷列）</label>
+          <input id="page-mark-memo-input" type="text" maxlength="24" class="page-mark-memo-input"
+            value="${this.escapeHtmlSafe(currentMemo)}"
+            placeholder="例如：牛頓定律易錯、這題考倒裝句..." />
+          <div class="page-mark-modal-actions">
+            ${marked ? `
+              <button type="button" class="page-mark-btn-remove" id="btn-remove-page-mark">
+                <i class="fa-solid fa-trash-can"></i> 取消標記
+              </button>
+            ` : ''}
+            <button type="button" class="page-mark-btn-cancel" id="btn-cancel-page-mark">關閉</button>
+            <button type="button" class="page-mark-btn-save" id="btn-save-page-mark">
+              <i class="fa-solid fa-check"></i> 儲存標記
+            </button>
+          </div>
+        </div>
+      </div>
+    `;
+    document.body.insertAdjacentHTML('beforeend', modalHtml);
+
+    const modal = document.getElementById('page-mark-modal');
+    modal?.addEventListener('click', (e) => {
+      if (e.target === modal) self.closePageMarkModal();
+    });
+    document.getElementById('btn-close-page-mark-modal')?.addEventListener('click', () => self.closePageMarkModal());
+    document.getElementById('btn-cancel-page-mark')?.addEventListener('click', () => self.closePageMarkModal());
+    document.getElementById('btn-remove-page-mark')?.addEventListener('click', () => {
+      self.savePageMarkAndMemo(qId, false, '');
+      self.closePageMarkModal();
+      self.showToast('已取消本題標記');
+    });
+    const doSave = () => {
+      const input = document.getElementById('page-mark-memo-input');
+      const memoText = input ? input.value : '';
+      self.savePageMarkAndMemo(qId, true, memoText);
+      self.closePageMarkModal();
+      self.showToast('⭐ 已標記這題重點！');
+    };
+    document.getElementById('btn-save-page-mark')?.addEventListener('click', doSave);
+
+    const input = document.getElementById('page-mark-memo-input');
+    if (input) {
+      input.focus();
+      input.select();
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') { e.preventDefault(); doSave(); }
+        else if (e.key === 'Escape') { e.preventDefault(); self.closePageMarkModal(); }
+      });
+    }
+  },
+
+  getProgressScopeKey: function() {
+    const mon = this.currentMondayFilter || 'ALL';
+    const subj = this.currentSubjectFilter || 'ALL';
+    const scope = this.currentScopeFilter || 'ALL';
+    return `${mon}::${subj}::${scope}`;
+  },
+
+  getReadingProgressMap: function() {
+    try {
+      const raw = localStorage.getItem(this.READING_PROGRESS_KEY);
+      const obj = raw ? JSON.parse(raw) : {};
+      return obj && typeof obj === 'object' && !Array.isArray(obj) ? obj : {};
+    } catch (e) { return {}; }
+  },
+
+  getCurrentProgressEntry: function() {
+    const map = this.getReadingProgressMap();
+    return map[this.getProgressScopeKey()] || null;
+  },
+
+  getSavedProgressQuestionIndex: function() {
+    const entry = this.getCurrentProgressEntry();
+    if (!entry || !entry.questionId || !Array.isArray(this.activeQuestions) || this.activeQuestions.length === 0) {
+      return -1;
+    }
+    return this.activeQuestions.findIndex(q => q && q.id === entry.questionId);
+  },
+
+  setReadingProgressForCurrentScope: function(q, idx) {
+    if (!q || !q.id) return;
+    const map = this.getReadingProgressMap();
+    const key = this.getProgressScopeKey();
+    const existing = map[key];
+    if (existing && existing.questionId === q.id && existing.index === idx) return;
+
+    map[key] = {
+      questionId: q.id,
+      index: typeof idx === 'number' ? idx : this.currentIndex,
+      title: q.concept || String(q.stem || q.question || '').slice(0, 36),
+      updatedAt: Date.now()
+    };
+    try { localStorage.setItem(this.READING_PROGRESS_KEY, JSON.stringify(map)); } catch (e) {}
+  },
+
+  toggleProgressBookmark: function(qId) {
+    if (!qId) return;
+    const map = this.getReadingProgressMap();
+    const key = this.getProgressScopeKey();
+    const existing = map[key];
+    if (existing && existing.questionId === qId) {
+      delete map[key];
+      try { localStorage.setItem(this.READING_PROGRESS_KEY, JSON.stringify(map)); } catch (e) {}
+      this.showToast('已取消目前進度標籤');
+    } else {
+      const idx = (this.activeQuestions || []).findIndex(q => q && q.id === qId);
+      const q = (idx !== -1 ? this.activeQuestions[idx] : null) || window.dataManager?.getById?.(qId);
+      map[key] = {
+        questionId: qId,
+        index: idx !== -1 ? idx : this.currentIndex,
+        title: q ? (q.concept || String(q.stem || q.question || '').slice(0, 36)) : '',
+        updatedAt: Date.now()
+      };
+      try { localStorage.setItem(this.READING_PROGRESS_KEY, JSON.stringify(map)); } catch (e) {}
+      this.showToast(`📍 已將進度標籤設在第 ${(idx !== -1 ? idx : this.currentIndex) + 1} 題！`);
+    }
+    this.renderStudyControlsAndBanner();
+  },
+
+  isAutoProgressEnabled: function() {
+    try {
+      return localStorage.getItem(this.AUTO_PROGRESS_KEY) === 'true';
+    } catch (e) { return false; }
+  },
+
+  toggleAutoProgress: function() {
+    const nextVal = !this.isAutoProgressEnabled();
+    try { localStorage.setItem(this.AUTO_PROGRESS_KEY, nextVal ? 'true' : 'false'); } catch (e) {}
+    if (nextVal) {
+      const curQ = this.activeQuestions && this.activeQuestions[this.currentIndex];
+      if (curQ) this.setReadingProgressForCurrentScope(curQ, this.currentIndex);
+      this.showToast('🔄 已開啟自動進度！看到哪一題就自動記到哪一題');
+    } else {
+      this.showToast('⏸️ 已關閉自動進度（仍可手動點「進度標籤」）');
+    }
+    this.renderStudyControlsAndBanner();
+  },
+
+  jumpToQuestionIndex: function(targetIdx) {
+    if (!Array.isArray(this.activeQuestions) || this.activeQuestions.length === 0) return;
+    const clamped = Math.min(Math.max(0, targetIdx), this.activeQuestions.length - 1);
+    if (clamped !== this.currentIndex) {
+      this.saveCurrentQuestionScratchState();
+      this.currentIndex = clamped;
+    }
+    if (this.isAutoProgressEnabled() && this.activeQuestions[this.currentIndex]) {
+      this.setReadingProgressForCurrentScope(this.activeQuestions[this.currentIndex], this.currentIndex);
+    }
+    this.renderCurrentCard();
+    this.scrollToCardTop();
+  },
+
+  renderStudyControlsAndBanner: function() {
+    const hasQuestions = Array.isArray(this.activeQuestions) && this.activeQuestions.length > 0;
+    const controlsBar = document.getElementById('card-study-controls-bar');
+    const bannerEl = document.getElementById('fc-reading-progress-banner');
+    const memoBanner = document.getElementById('fc-page-memo-banner');
+
+    if (!hasQuestions) {
+      controlsBar?.classList.add('hidden');
+      bannerEl?.classList.add('hidden');
+      memoBanner?.classList.add('hidden');
+      return;
+    }
+
+    controlsBar?.classList.remove('hidden');
+    const q = this.activeQuestions[this.currentIndex];
+    if (!q) return;
+
+    const currentMarked = this.isPageMarked(q.id);
+    const currentMemo = this.getPageMemo(q.id);
+    const progressEntry = this.getCurrentProgressEntry();
+    const progressQId = progressEntry ? progressEntry.questionId : null;
+    const isCurrentProgress = progressQId === q.id;
+    const autoOn = this.isAutoProgressEnabled();
+
+    // 1. 更新三個按鈕狀態
+    const markBtn = document.getElementById('btn-card-mark-page');
+    if (markBtn) {
+      markBtn.classList.toggle('is-marked', currentMarked);
+      markBtn.setAttribute('aria-pressed', currentMarked ? 'true' : 'false');
+      markBtn.innerHTML = `<i class="${currentMarked ? 'fa-solid' : 'fa-regular'} fa-star"></i> ${currentMarked ? (currentMemo ? `已標記：${this.escapeHtmlSafe(currentMemo)}` : '已標記重點') : '標記這頁'}`;
+    }
+
+    const progBtn = document.getElementById('btn-card-progress-pin');
+    if (progBtn) {
+      progBtn.classList.toggle('is-progress', isCurrentProgress);
+      progBtn.setAttribute('aria-pressed', isCurrentProgress ? 'true' : 'false');
+      progBtn.innerHTML = `<i class="fa-solid fa-location-dot"></i> ${isCurrentProgress ? '讀到這頁' : '進度標籤'}`;
+    }
+
+    const autoBtn = document.getElementById('btn-card-auto-progress');
+    if (autoBtn) {
+      autoBtn.classList.toggle('is-auto-on', autoOn);
+      autoBtn.setAttribute('aria-pressed', autoOn ? 'true' : 'false');
+      autoBtn.innerHTML = `<i class="fa-solid fa-rotate"></i> 自動進度：${autoOn ? '開' : '關'}`;
+    }
+
+    // 2. 更新題卡上的註記橫條
+    if (memoBanner) {
+      if (currentMemo) {
+        memoBanner.classList.remove('hidden');
+        memoBanner.innerHTML = `<span>📝</span> <span>本題註記：<b>${this.escapeHtmlSafe(currentMemo)}</b></span> <span class="memo-banner-edit"><i class="fa-solid fa-pen"></i> 編輯</span>`;
+      } else {
+        memoBanner.classList.add('hidden');
+        memoBanner.innerHTML = '';
+      }
+    }
+
+    // 3. 更新進度橫幅與重點題快捷跳轉列
+    if (bannerEl) {
+      const savedIdx = this.getSavedProgressQuestionIndex();
+      const markedItems = [];
+      this.activeQuestions.forEach((item, idx) => {
+        if (item && this.isPageMarked(item.id)) {
+          markedItems.push({ idx, item, memo: this.getPageMemo(item.id) });
+        }
+      });
+
+      if (savedIdx === -1 && markedItems.length === 0) {
+        bannerEl.classList.add('hidden');
+        bannerEl.innerHTML = '';
+      } else {
+        let html = '';
+        if (savedIdx !== -1) {
+          const savedQ = this.activeQuestions[savedIdx];
+          const savedTitle = savedQ ? (savedQ.concept || `第 ${savedIdx + 1} 題`) : `第 ${savedIdx + 1} 題`;
+          html += `
+            <div class="progress-banner-left">
+              <span class="progress-banner-badge"><i class="fa-solid fa-location-dot"></i> 目前讀到第 ${savedIdx + 1} 題</span>
+              <span class="progress-banner-title" title="${this.escapeHtmlSafe(savedTitle)}">${this.escapeHtmlSafe(savedTitle)}</span>
+              ${savedIdx !== this.currentIndex ? `
+                <button type="button" class="progress-jump-btn" data-jump-idx="${savedIdx}">
+                  <i class="fa-solid fa-bolt"></i> 回到上次進度（第 ${savedIdx + 1} 題）
+                </button>
+              ` : `<span class="progress-here-chip">✨ 正在此題</span>`}
+            </div>
+          `;
+        }
+        if (markedItems.length > 0) {
+          html += `
+            <div class="marked-quick-strip">
+              <span class="marked-strip-label">⭐ 重點題：</span>
+              ${markedItems.map(({ idx, memo }) => `
+                <button type="button" class="marked-quick-chip ${idx === this.currentIndex ? 'active' : ''}" data-jump-idx="${idx}">
+                  第 ${idx + 1} 題${memo ? ` · ${this.escapeHtmlSafe(memo)}` : ''}
+                </button>
+              `).join('')}
+            </div>
+          `;
+        }
+        bannerEl.innerHTML = html;
+        bannerEl.classList.remove('hidden');
+
+        const self = this;
+        bannerEl.querySelectorAll('[data-jump-idx]').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const tIdx = parseInt(btn.getAttribute('data-jump-idx'), 10);
+            if (!isNaN(tIdx)) self.jumpToQuestionIndex(tIdx);
+          });
+        });
+      }
+    }
+  },
+
+  bindStudyControlsEvents: function() {
+    const self = this;
+    document.getElementById('btn-card-mark-page')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const q = self.activeQuestions && self.activeQuestions[self.currentIndex];
+      if (q) self.openPageMarkModal(q.id);
+    });
+    document.getElementById('btn-card-progress-pin')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const q = self.activeQuestions && self.activeQuestions[self.currentIndex];
+      if (q) self.toggleProgressBookmark(q.id);
+    });
+    document.getElementById('btn-card-auto-progress')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      self.toggleAutoProgress();
+    });
+    document.getElementById('fc-page-memo-banner')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const q = self.activeQuestions && self.activeQuestions[self.currentIndex];
+      if (q) self.openPageMarkModal(q.id);
+    });
   },
 
   bindEvents: function() {
@@ -923,8 +1298,13 @@ window.ReviewModule = {
     if (targetIndex !== null && typeof targetIndex === 'number' && this.activeQuestions.length > 0) {
       this.currentIndex = Math.min(Math.max(0, targetIndex), this.activeQuestions.length - 1);
     } else {
-      // Direct focus onto the first unreviewed question
-      this.currentIndex = (reviewed.length < this.activeQuestions.length) ? reviewed.length : 0;
+      const savedProgIdx = this.getSavedProgressQuestionIndex();
+      if (savedProgIdx !== -1) {
+        this.currentIndex = savedProgIdx;
+      } else {
+        // Direct focus onto the first unreviewed question
+        this.currentIndex = (reviewed.length < this.activeQuestions.length) ? reviewed.length : 0;
+      }
     }
     this.updateMotivationalQuote();
     this.renderCurrentCard();
@@ -992,6 +1372,9 @@ window.ReviewModule = {
     if (this.activeQuestions.length === 0) return;
     this.saveCurrentQuestionScratchState();
     this.currentIndex = (this.currentIndex - 1 + this.activeQuestions.length) % this.activeQuestions.length;
+    if (this.isAutoProgressEnabled() && this.activeQuestions[this.currentIndex]) {
+      this.setReadingProgressForCurrentScope(this.activeQuestions[this.currentIndex], this.currentIndex);
+    }
     this.renderCurrentCard();
     this.scrollToCardTop();
   },
@@ -1000,6 +1383,9 @@ window.ReviewModule = {
     if (this.activeQuestions.length === 0) return;
     this.saveCurrentQuestionScratchState();
     this.currentIndex = (this.currentIndex + 1) % this.activeQuestions.length;
+    if (this.isAutoProgressEnabled() && this.activeQuestions[this.currentIndex]) {
+      this.setReadingProgressForCurrentScope(this.activeQuestions[this.currentIndex], this.currentIndex);
+    }
     this.renderCurrentCard();
     this.scrollToCardTop();
   },
@@ -1202,6 +1588,9 @@ window.ReviewModule = {
           if (!isNaN(targetIndex) && targetIndex !== this.currentIndex) {
             this.saveCurrentQuestionScratchState();
             this.currentIndex = targetIndex;
+            if (this.isAutoProgressEnabled() && this.activeQuestions[this.currentIndex]) {
+              this.setReadingProgressForCurrentScope(this.activeQuestions[this.currentIndex], this.currentIndex);
+            }
             this.renderCurrentCard();
             this.scrollToCardTop();
             
@@ -1274,6 +1663,9 @@ window.ReviewModule = {
 
       if (targetIndex !== self.currentIndex) {
         self.currentIndex = targetIndex;
+        if (self.isAutoProgressEnabled() && self.activeQuestions[self.currentIndex]) {
+          self.setReadingProgressForCurrentScope(self.activeQuestions[self.currentIndex], self.currentIndex);
+        }
         self.renderCurrentCard();
         
         // Trigger magnetic snap visual bump on thumb
@@ -1658,6 +2050,7 @@ window.ReviewModule = {
       this.isAnswerRevealed = false;
       this.hideFloatingDiagramPip();
       this.updateBookmarkHubUI();
+      this.renderStudyControlsAndBanner();
 
       return;
     }
@@ -1676,6 +2069,7 @@ window.ReviewModule = {
     // Update Progress Bar & Counter (0 / Total before answer reveal)
     this.updateProgressDisplay();
     this.updateBookmarkHubUI();
+    this.renderStudyControlsAndBanner();
     document.getElementById('review-ebbinghaus-stage').innerText = `艾賓浩斯週期: 第 ${q.ebbinghausStage || 1} 週次`;
 
     // Meta Tags & Mastery

@@ -56,7 +56,7 @@
       // Register Service Worker
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js?v=524').then(function (reg) {
+          navigator.serviceWorker.register('sw.js?v=525').then(function (reg) {
             if (typeof reg.update === 'function') {
               reg.update();
             }
@@ -122,7 +122,7 @@
   <meta http-equiv="Expires" content="0">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=288">
+  <link rel="stylesheet" href="styles.css?v=289">
 
   <!-- External CDNs: KaTeX, Chart.js, jsPDF, html2canvas -->
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
@@ -868,6 +868,9 @@
                   </div>
                 </div>
 
+                <!-- 閱讀進度橫幅 & 重點標記快捷跳轉列 -->
+                <div id="fc-reading-progress-banner" class="reading-progress-banner hidden"></div>
+
                 <!-- Main Card Component with Navigation Arrows -->
                 <div class="flashcard-stage-main">
                   <button id="fc-prev-btn" class="fc-nav-arrow arrow-left" title="上一題 (快捷鍵 ←)" aria-label="上一題">
@@ -906,10 +909,27 @@
                       </div>
                     </div>
 
+                    <!-- 標記這頁・進度標籤・自動進度 三合一控制列 -->
+                    <div id="card-study-controls-bar" class="card-study-controls-bar">
+                      <button type="button" id="btn-card-mark-page" class="study-ctrl-btn mark-page-btn"
+                        aria-pressed="false" title="標記這題並寫下簡短註記">
+                        <i class="fa-regular fa-star"></i> 標記這頁
+                      </button>
+                      <button type="button" id="btn-card-progress-pin" class="study-ctrl-btn progress-bookmark-btn"
+                        aria-pressed="false" title="設為目前讀到這題，下次直接從這題開始">
+                        <i class="fa-solid fa-location-dot"></i> 進度標籤
+                      </button>
+                      <button type="button" id="btn-card-auto-progress" class="study-ctrl-btn auto-progress-btn"
+                        aria-pressed="false" title="開啟後翻到哪一題就自動記為進度，關掉網站重開也會回到這題">
+                        <i class="fa-solid fa-rotate"></i> 自動進度：關
+                      </button>
+                    </div>
+
                     <!-- Split Content Grid: Left Question, Right Solution -->
                     <div class="card-grid-split">
                       <!-- Clean Stem & Diagram -->
                       <div class="card-body-stem">
+                        <button type="button" id="fc-page-memo-banner" class="page-memo-banner hidden" title="點擊編輯這題註記"></button>
                         <div id="fc-stem-text" class="stem-katex-text"></div>
                         <div id="fc-diagram-container" class="fc-diagram-container hidden">
                           <img id="fc-diagram-img" src="" alt="題目圖形">
@@ -1455,7 +1475,7 @@
   <script src="js/utils/pdf_export.js?v=216"></script>
   <script src="js/modules/upload.js?v=216"></script>
   <script src="js/modules/archive.js?v=216"></script>
-  <script src="js/modules/review.js?v=231"></script>
+  <script src="js/modules/review.js?v=232"></script>
   <script src="js/modules/sprint.js?v=216"></script>
   <script src="js/modules/analytics.js?v=216"></script>
   <script src="js/modules/calendar.js?v=216"></script>
