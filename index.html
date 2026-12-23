@@ -56,7 +56,7 @@
       // Register Service Worker
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js?v=525').then(function (reg) {
+          navigator.serviceWorker.register('sw.js?v=526').then(function (reg) {
             if (typeof reg.update === 'function') {
               reg.update();
             }
@@ -1470,7 +1470,7 @@
 
 
   <!-- Main JavaScript App Modules -->
-  <script src="js/data.js?v=749"></script>
+  <script src="js/data.js?v=750"></script>
   <script src="js/utils/katex_render.js?v=216"></script>
   <script src="js/utils/pdf_export.js?v=216"></script>
   <script src="js/modules/upload.js?v=216"></script>
