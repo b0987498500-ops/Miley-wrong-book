@@ -342,18 +342,14 @@ window.ReviewModule = {
 
   renderStudyControlsAndBanner: function() {
     const hasQuestions = Array.isArray(this.activeQuestions) && this.activeQuestions.length > 0;
-    const controlsBar = document.getElementById('card-study-controls-bar');
     const bannerEl = document.getElementById('fc-reading-progress-banner');
     const memoBanner = document.getElementById('fc-page-memo-banner');
 
     if (!hasQuestions) {
-      controlsBar?.classList.add('hidden');
       bannerEl?.classList.add('hidden');
       memoBanner?.classList.add('hidden');
       return;
     }
-
-    controlsBar?.classList.remove('hidden');
     const q = this.activeQuestions[this.currentIndex];
     if (!q) return;
 

@@ -56,7 +56,7 @@
       // Register Service Worker
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js?v=526').then(function (reg) {
+          navigator.serviceWorker.register('sw.js?v=527').then(function (reg) {
             if (typeof reg.update === 'function') {
               reg.update();
             }
@@ -122,7 +122,7 @@
   <meta http-equiv="Expires" content="0">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=289">
+  <link rel="stylesheet" href="styles.css?v=290">
 
   <!-- External CDNs: KaTeX, Chart.js, jsPDF, html2canvas -->
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
@@ -895,9 +895,17 @@
                           <i class="fa-solid fa-book-open" id="fc-scope-icon"></i>
                           <span id="fc-scope-label">九上</span>
                         </button>
-                        <button type="button" id="btn-card-pin-bookmark" class="btn-card-pin-bookmark"
-                          title="標記/收藏此題書籤">
-                          <i class="fa-regular fa-bookmark"></i> <span class="card-pin-label">標籤此題</span>
+                        <button type="button" id="btn-card-mark-page" class="study-ctrl-btn mark-page-btn"
+                          aria-pressed="false" title="標記這題並寫下簡短註記">
+                          <i class="fa-regular fa-star"></i> 標記這頁
+                        </button>
+                        <button type="button" id="btn-card-progress-pin" class="study-ctrl-btn progress-bookmark-btn"
+                          aria-pressed="false" title="設為目前讀到這題，下次直接從這題開始">
+                          <i class="fa-solid fa-location-dot"></i> 進度標籤
+                        </button>
+                        <button type="button" id="btn-card-auto-progress" class="study-ctrl-btn auto-progress-btn"
+                          aria-pressed="false" title="開啟後翻到哪一題就自動記為進度，關掉網站重開也會回到這題">
+                          <i class="fa-solid fa-rotate"></i> 自動進度：關
                         </button>
                         <span class="review-status-badge unreviewed" id="fc-review-status-badge" title="複習狀態">
                           <i class="fa-solid fa-hourglass-half"></i> 未複習
@@ -907,22 +915,6 @@
                           <i class="fa-solid fa-trash-can"></i> 僅在本週刪除
                         </button>
                       </div>
-                    </div>
-
-                    <!-- 標記這頁・進度標籤・自動進度 三合一控制列 -->
-                    <div id="card-study-controls-bar" class="card-study-controls-bar">
-                      <button type="button" id="btn-card-mark-page" class="study-ctrl-btn mark-page-btn"
-                        aria-pressed="false" title="標記這題並寫下簡短註記">
-                        <i class="fa-regular fa-star"></i> 標記這頁
-                      </button>
-                      <button type="button" id="btn-card-progress-pin" class="study-ctrl-btn progress-bookmark-btn"
-                        aria-pressed="false" title="設為目前讀到這題，下次直接從這題開始">
-                        <i class="fa-solid fa-location-dot"></i> 進度標籤
-                      </button>
-                      <button type="button" id="btn-card-auto-progress" class="study-ctrl-btn auto-progress-btn"
-                        aria-pressed="false" title="開啟後翻到哪一題就自動記為進度，關掉網站重開也會回到這題">
-                        <i class="fa-solid fa-rotate"></i> 自動進度：關
-                      </button>
                     </div>
 
                     <!-- Split Content Grid: Left Question, Right Solution -->
@@ -1475,7 +1467,7 @@
   <script src="js/utils/pdf_export.js?v=216"></script>
   <script src="js/modules/upload.js?v=216"></script>
   <script src="js/modules/archive.js?v=216"></script>
-  <script src="js/modules/review.js?v=232"></script>
+  <script src="js/modules/review.js?v=233"></script>
   <script src="js/modules/sprint.js?v=216"></script>
   <script src="js/modules/analytics.js?v=216"></script>
   <script src="js/modules/calendar.js?v=216"></script>
