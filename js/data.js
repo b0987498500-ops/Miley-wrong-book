@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v750';
+const STORAGE_KEY = 'miley_wrong_questions_v751';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -31,7 +31,7 @@ const INITIAL_SEED_DATA = [
   {
     "id": "q_math_incenter_angle_bisectors_643",
     "examPeriod": "一段",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "subject": "數學",
     "errorReason": "觀念不懂",
     "concept": "數學／幾何／尺規作圖／角平分線性質與內心（到兩邊等距）",
@@ -51,7 +51,7 @@ const INITIAL_SEED_DATA = [
   },
   {
     "examPeriod": "一段",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "subject": "數學",
     "errorReason": "觀念不懂",
     "uploadDate": "2026-12-05",
@@ -22319,7 +22319,7 @@ const INITIAL_SEED_DATA = [
   {
     "id": "q_math_parallel_triangle_area_midpoint_645",
     "examPeriod": "一段",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "subject": "數學",
     "errorReason": "觀念不懂",
     "concept": "數學／幾何／平行線同底等高與中點等積變形",
@@ -25266,7 +25266,7 @@ const INITIAL_SEED_DATA = [
   {
     "id": "q_math_bisector_eight_shape_angle_750",
     "subject": "數學",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "examPeriod": "一段",
     "uploadDate": "2026-12-17",
     "mondayDate": "2026-12-14",
@@ -25288,7 +25288,7 @@ const INITIAL_SEED_DATA = [
   {
     "id": "q_math_square_rotation_overlap_area_751",
     "subject": "數學",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "examPeriod": "一段",
     "uploadDate": "2026-12-17",
     "mondayDate": "2026-12-14",
@@ -25310,7 +25310,7 @@ const INITIAL_SEED_DATA = [
   {
     "id": "q_math_right_triangle_vertical_angles_752",
     "subject": "數學",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "examPeriod": "一段",
     "uploadDate": "2026-12-17",
     "mondayDate": "2026-12-14",
@@ -25332,7 +25332,7 @@ const INITIAL_SEED_DATA = [
   {
     "id": "q_math_parallelogram_sas_similarity_753",
     "subject": "數學",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "examPeriod": "一段",
     "uploadDate": "2026-12-17",
     "mondayDate": "2026-12-14",
@@ -25354,7 +25354,7 @@ const INITIAL_SEED_DATA = [
   {
     "id": "q_math_equilateral_sas_congruence_angle_754",
     "subject": "數學",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "examPeriod": "一段",
     "uploadDate": "2026-12-17",
     "mondayDate": "2026-12-14",
@@ -25552,7 +25552,7 @@ const INITIAL_SEED_DATA = [
   {
     "id": "q_math_bisector_sas_isosceles_angle_763",
     "subject": "數學",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "examPeriod": "一段",
     "uploadDate": "2026-12-18",
     "mondayDate": "2026-12-14",
@@ -25574,7 +25574,7 @@ const INITIAL_SEED_DATA = [
   {
     "id": "q_math_odd_even_algebra_764",
     "subject": "數學",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "examPeriod": "一段",
     "uploadDate": "2026-12-18",
     "mondayDate": "2026-12-14",
@@ -25596,7 +25596,7 @@ const INITIAL_SEED_DATA = [
   {
     "id": "q_math_factorization_multiple_765",
     "subject": "數學",
-    "curriculumScope": "review",
+    "curriculumScope": "9a",
     "examPeriod": "一段",
     "uploadDate": "2026-12-18",
     "mondayDate": "2026-12-14",
@@ -27459,11 +27459,9 @@ class DataManager {
 
   loadCustomScopeMap() {
     try {
-      const raw = localStorage.getItem(CUSTOM_SCOPE_MAP_STORAGE);
-      this.customScopeMap = raw ? (JSON.parse(raw) || {}) : {};
-    } catch (e) {
-      this.customScopeMap = {};
-    }
+      localStorage.removeItem(CUSTOM_SCOPE_MAP_STORAGE);
+    } catch (e) {}
+    this.customScopeMap = {};
   }
 
   saveCustomScopeMap() {
@@ -28235,9 +28233,6 @@ class DataManager {
   getQuestionScope(q) {
     if (!q) return '9a';
     const qid = String(q.id || '');
-    if (this.customScopeMap && (this.customScopeMap[qid] === '9a' || this.customScopeMap[qid] === 'review')) {
-      return this.customScopeMap[qid];
-    }
     if (q.curriculumScope === '9a' || q.curriculumScope === 'review') {
       return q.curriculumScope;
     }

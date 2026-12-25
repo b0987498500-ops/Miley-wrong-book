@@ -4,6 +4,13 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.50] - 2026-12-25
+- **全面清查題庫「九上／複習」分類並清除舊手動覆寫快取**：
+  - 修正 11 道誤歸類為 `review` 的九上數學題目（含 `2026-12-14` 幾何推理／SAS 與 AA 相似／代數奇偶與因式分解推理共 8 題、`2026-12-07` 等積變形證明 1 題、`2026-11-30` 外心與內心 2 題）改回 `"curriculumScope": "9a"`。
+  - 在 `js/data.js` 的 `getQuestionScope()` 移除舊版 `customScopeMap` 手動覆寫讀取，並於初始化時清除 `localStorage` 中殘留的 `miley_wrong_custom_scope_map_v1`，確保所有題目嚴格依系統評估結果顯示。
+  - 同步於 `AGENTS.md` 明訂「新題收錄前必先分析冊別與單元並設定 `curriculumScope`」規範。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v751`，`index.html` 同步更新 `sw.js?v=532` 與 `js/data.js?v=753`，`sw.js` 升級為 `miley-pwa-cache-v7.21`。
+
 ## [v7.49] - 2026-12-25
 - **將題卡頂部「九上／複習」改為唯讀狀態標識**：
   - 將 `btn-card-scope-toggle` 由可點擊 `<button>` 改為純顯示用 `<span>` 標識，移除點擊手動切換事件與 hover 手指游標效果，僅保留系統自動評估之歸類顯示。
