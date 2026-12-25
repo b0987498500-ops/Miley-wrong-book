@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.47] - 2026-12-25
+- **新增 2 道錯題收錄（社會／公民：中央銀行業務、匯率升貶判斷）**：
+  - 收錄 `q_soc_civ_central_bank_duties_794`（附漫畫對話圖，正解 `(B) 控制貨幣發行量`）與 `q_soc_civ_exchange_rate_table_795`（附匯率表，正解 `(C)`）至本週 `2026-12-21` 複習清單。
+  - 已裁切乾淨題圖並保存至 `assets/questions/`。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v750`，`index.html` 同步更新 `sw.js?v=529` 與 `js/data.js?v=752`，`sw.js` 升級為 `miley-pwa-cache-v7.18`。
+
 ## [v7.46] - 2026-12-25
 - **新增錯題收錄（社會／公民：英國君主肖像鈔票與法定貨幣判斷）**：
   - 收錄題目 `q_soc_civ_uk_banknotes_legal_tender_793`（純文字題，不放截圖）至本週 `2026-12-21` 複習清單，正解為 `(B) 予晞：舊的現金成為商品貨幣`。

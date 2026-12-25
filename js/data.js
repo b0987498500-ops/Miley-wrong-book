@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v749';
+const STORAGE_KEY = 'miley_wrong_questions_v750';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27384,6 +27384,50 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A) 正確：文中提及貨幣印有女王與新國王肖像。\n(B) 錯誤：舊版鈔票在期限前仍是「法定貨幣」，非商品貨幣。\n(C)(D) 正確：新鈔為英格蘭銀行發行之法定貨幣。",
     "mistakeNote": "法定貨幣由政府或央行規定強制流通；商品貨幣則是本身具實用價值的物品（如黃金、貝殼）。舊版鈔票在官方最後期限前仍屬法定貨幣。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_civ_central_bank_duties_794",
+    "subject": "社會",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-25",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "社會／公民（中央銀行業務與職權）",
+    "errorReason": "觀念不懂",
+    "question": "附圖中針對哲平的問題，宏浩的回答應為下列何者？\n\n○ (A) 受理民眾開戶\n○ (B) 控制貨幣發行量\n○ (C) 專辦民眾存提款\n○ (D) 提供個人消費借貸。",
+    "answer": "(B) 控制貨幣發行量",
+    "explanation": "(A)(C)(D) 錯誤：受理開戶、存提款、個人借貸皆屬商業銀行業務。\n(B) 正確：中央銀行負責發行與控制貨幣數量。",
+    "mistakeNote": "中央銀行是「銀行的銀行」，不直接對一般民眾辦理存提款與放款，主要負責發行貨幣、穩定物價與管理各商業銀行。",
+    "diagramUrl": "assets/questions/q_soc_civ_central_bank_duties_794.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_civ_exchange_rate_table_795",
+    "subject": "社會",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-25",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "社會／公民（匯率變動與升值貶值判斷）",
+    "errorReason": "觀念不懂",
+    "question": "附表為民國 110 年年初的匯率，根據此表判斷下列敘述何者正確？\n\n○ (A) 若美金匯率由 27.295 上漲至 28.012 表示臺幣升值\n○ (B) 若港幣匯率由 3.137 變動至 3.107 表示港幣升值\n○ (C) 若日圓匯率由 0.244 變動至 0.245 表示日幣升值 0.001 日圓\n○ (D) 若澳幣匯率由 20.662 變動至 20.673 表示澳幣貶值 0.011 澳元。",
+    "answer": "(C) 若日圓匯率由 0.244 變動至 0.245 表示日幣升值 0.001 日圓",
+    "explanation": "(A) 錯誤：美元換更多臺幣，為臺幣貶值。\n(B) 錯誤：港幣換較少臺幣，為港幣貶值。\n(C) 正確：日圓換更多臺幣，為日幣升值。\n(D) 錯誤：澳幣換更多臺幣，應為澳幣升值。",
+    "mistakeNote": "表列「1 單位外幣＝X 元新臺幣」時，數字變大代表「外幣升值、臺幣貶值」；數字變小代表「外幣貶值、臺幣升值」。",
+    "diagramUrl": "assets/questions/q_soc_civ_exchange_rate_table_795.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
     "isMastered": false,
