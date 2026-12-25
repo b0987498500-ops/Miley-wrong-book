@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v748';
+const STORAGE_KEY = 'miley_wrong_questions_v749';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27364,6 +27364,28 @@ const INITIAL_SEED_DATA = [
     "diagramUrl": "assets/questions/q_soc_geo_kurds_nomadic_pastoralism_792.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-14",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_civ_uk_banknotes_legal_tender_793",
+    "subject": "社會",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-25",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "社會／公民（法定貨幣與商品貨幣、中央銀行發行權）",
+    "errorReason": "審題不清",
+    "question": "以下為一則新聞報導，根據內容判斷，下列何人的解讀有誤？\n伊莉莎白二世過世，由查爾斯王子繼位成為國王。英國目前貨幣都有女王的頭像，未來將陸續更換為新國王「查爾斯三世」肖像的鈔票、硬幣。英國央行英格蘭銀行公布，首批印有國王查爾斯三世肖像的鈔票將於 2024 年開始流通。\n自 2016 年來，現行的英鎊塑膠鈔票逐漸取代紙幣。新版鈔票問世後，印有女王肖像的鈔票仍是法定貨幣，可繼續使用，直到官方公布最後期限為止。這意味從 2024 年中開始，兩位君主的肖像鈔票將一起流通。\n\n○ (A) 貞菱：英國法定貨幣印有君主肖像\n○ (B) 予晞：舊的現金成為商品貨幣\n○ (C) 仕淩：新版鈔票為法定貨幣\n○ (D) 柏傑：英格蘭銀行負責發行新鈔。",
+    "answer": "(B) 予晞：舊的現金成為商品貨幣",
+    "explanation": "(A) 正確：文中提及貨幣印有女王與新國王肖像。\n(B) 錯誤：舊版鈔票在期限前仍是「法定貨幣」，非商品貨幣。\n(C)(D) 正確：新鈔為英格蘭銀行發行之法定貨幣。",
+    "mistakeNote": "法定貨幣由政府或央行規定強制流通；商品貨幣則是本身具實用價值的物品（如黃金、貝殼）。舊版鈔票在官方最後期限前仍屬法定貨幣。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
     "isMastered": false,
     "reviewedMondays": []
   }

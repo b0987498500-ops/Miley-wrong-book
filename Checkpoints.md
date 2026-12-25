@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.46] - 2026-12-25
+- **新增錯題收錄（社會／公民：英國君主肖像鈔票與法定貨幣判斷）**：
+  - 收錄題目 `q_soc_civ_uk_banknotes_legal_tender_793`（純文字題，不放截圖）至本週 `2026-12-21` 複習清單，正解為 `(B) 予晞：舊的現金成為商品貨幣`。
+  - 解析嚴格控制在 50 字內精簡重點，釐清「法定貨幣」與「商品貨幣」之核心差異。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v749`，`index.html` 同步更新 `sw.js?v=528` 與 `js/data.js?v=751`，`sw.js` 升級為 `miley-pwa-cache-v7.17`。
+
 ## [v7.45] - 2026-12-23
 - **頂部控制列整合與錯題網站專屬配色調整**：
   - 將「標記這頁」、「進度標籤」、「自動進度」三個按鈕直接併入題卡最上方 `.card-top-actions` 同一排，移除原先額外獨立的 `.card-study-controls-bar` 第二排區塊。
