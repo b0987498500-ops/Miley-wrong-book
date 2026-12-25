@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.49] - 2026-12-25
+- **將題卡頂部「九上／複習」改為唯讀狀態標識**：
+  - 將 `btn-card-scope-toggle` 由可點擊 `<button>` 改為純顯示用 `<span>` 標識，移除點擊手動切換事件與 hover 手指游標效果，僅保留系統自動評估之歸類顯示。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=531`、`styles.css?v=291`、`js/modules/review.js?v=235`，`sw.js` 升級為 `miley-pwa-cache-v7.20`。
+
 ## [v7.48] - 2026-12-25
 - **移除「進度標籤／讀到這頁／自動進度」，保留「標記這頁」**：
   - 依使用者需求移除題卡頂部「進度標籤」（含「讀到這頁」狀態）與「自動進度」開關按鈕，並移除「目前讀到第 X 題」橫幅與載入自動跳轉邏輯。

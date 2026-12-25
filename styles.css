@@ -2163,7 +2163,7 @@ body.fullscreen-review-mode .sidebar-resizer {
   color: #ffffff;
 }
 
-/* 卡片頂部單題範圍標籤（點擊可一鍵切換 九上 ↔ 複習） */
+/* 卡片頂部單題範圍標識（唯讀標籤，不可手動切換） */
 .btn-card-scope-badge {
   display: inline-flex;
   align-items: center;
@@ -2172,8 +2172,8 @@ body.fullscreen-review-mode .sidebar-resizer {
   border-radius: 999px;
   font-size: 0.76rem;
   font-weight: 700;
-  cursor: pointer;
-  transition: all 0.18s ease;
+  cursor: default;
+  user-select: none;
   white-space: nowrap;
 }
 
@@ -2183,20 +2183,10 @@ body.fullscreen-review-mode .sidebar-resizer {
   color: #a5b4fc;
 }
 
-.btn-card-scope-badge.scope-9a:hover {
-  background: rgba(99, 102, 241, 0.3);
-  color: #ffffff;
-}
-
 .btn-card-scope-badge.scope-review {
   background: rgba(245, 158, 11, 0.16);
   border: 1px solid rgba(251, 191, 36, 0.45);
   color: #fcd34d;
-}
-
-.btn-card-scope-badge.scope-review:hover {
-  background: rgba(245, 158, 11, 0.3);
-  color: #ffffff;
 }
 
 /* 明亮主題適配 */

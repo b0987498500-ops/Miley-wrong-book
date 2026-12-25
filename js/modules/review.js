@@ -352,11 +352,6 @@ window.ReviewModule = {
       e.stopPropagation();
       self.toggleScopeFilter('review');
     });
-    document.getElementById('btn-card-scope-toggle')?.addEventListener('click', (e) => {
-      e.preventDefault();
-      e.stopPropagation();
-      self.handleToggleCurrentQuestionScope();
-    });
 
     // See Explanation Yellow Button & Card Body Click
     const revealBtn = document.getElementById('fc-reveal-btn');
@@ -1927,12 +1922,12 @@ window.ReviewModule = {
         scopeBtn.className = 'btn-card-scope-badge scope-9a';
         if (scopeIcon) scopeIcon.className = 'fa-solid fa-book-open';
         scopeLabel.innerText = '九上';
-        scopeBtn.title = '目前歸類：九上（段考進度）｜點擊可手動改為「複習」';
+        scopeBtn.title = '目前歸類：九上（段考進度）';
       } else {
         scopeBtn.className = 'btn-card-scope-badge scope-review';
         if (scopeIcon) scopeIcon.className = 'fa-solid fa-layer-group';
         scopeLabel.innerText = '複習';
-        scopeBtn.title = '目前歸類：複習（七上～八下模擬考）｜點擊可手動改為「九上」';
+        scopeBtn.title = '目前歸類：複習（七上～八下模擬考）';
       }
     }
     
