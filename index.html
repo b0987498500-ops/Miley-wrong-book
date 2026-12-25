@@ -56,7 +56,7 @@
       // Register Service Worker
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js?v=539').then(function (reg) {
+          navigator.serviceWorker.register('sw.js?v=540').then(function (reg) {
             if (typeof reg.update === 'function') {
               reg.update();
             }
@@ -122,7 +122,7 @@
   <meta http-equiv="Expires" content="0">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=296">
+  <link rel="stylesheet" href="styles.css?v=297">
 
   <!-- External CDNs: KaTeX, Chart.js, jsPDF, html2canvas -->
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
@@ -752,18 +752,6 @@
                 </div>
                 <!-- Ebbinghaus Progress Tracker -->
                 <div class="review-progress-bar-container">
-                  <div class="progress-info">
-                    <div class="progress-info-left">
-                      <span id="review-current-index">題目 1 / 5</span>
-                      <div id="bookmark-resume-chip" class="bookmark-resume-chip hidden">
-                        <i class="fa-solid fa-bookmark" style="color: #f59e0b;"></i>
-                        <span id="bookmark-resume-text">標籤記在第 1 題</span>
-                        <button type="button" id="btn-resume-jump" class="btn-resume-jump-link">跳轉 <i
-                            class="fa-solid fa-chevron-right"></i></button>
-                      </div>
-                    </div>
-                    <span id="review-ebbinghaus-stage" class="stage-tag">艾賓浩斯週期: 1 週次</span>
-                  </div>
                   <div class="progress-track-wrapper" id="review-progress-wrapper" title="拖曳或點擊可磁吸切換題目">
                     <div class="progress-track" id="review-progress-track">
                       <div id="review-progress-fill" class="progress-fill" style="width: 0%;"></div>
@@ -869,12 +857,22 @@
                     <!-- Question-bound Transparent Calculation Canvas -->
                     <canvas id="scratchpad-canvas" class="scratchpad-transparent-canvas"></canvas>
 
-                    <!-- Card Header -->
+                    <!-- Card Header (題數統計＋狀態標籤＋操作同一排) -->
                     <div class="card-top-bar">
                       <div class="card-meta-tags" style="display: none;">
                         <span class="tag-subject" id="fc-subject">理化</span>
                         <span class="tag-reason" id="fc-reason">觀念不懂</span>
                         <span class="tag-concept" id="fc-concept">連通管原理</span>
+                      </div>
+                      <div class="card-top-stats">
+                        <span id="review-current-index">1/5</span>
+                        <span id="review-ebbinghaus-stage" class="stage-tag" title="艾賓浩斯複習週期">第1週</span>
+                        <div id="bookmark-resume-chip" class="bookmark-resume-chip hidden">
+                          <i class="fa-solid fa-bookmark" style="color: #f59e0b;"></i>
+                          <span id="bookmark-resume-text">標籤記在第 1 題</span>
+                          <button type="button" id="btn-resume-jump" class="btn-resume-jump-link">跳轉 <i
+                              class="fa-solid fa-chevron-right"></i></button>
+                        </div>
                       </div>
                       <div class="card-top-actions">
                         <span id="btn-card-scope-toggle" class="btn-card-scope-badge scope-9a"
@@ -884,14 +882,14 @@
                         </span>
                         <button type="button" id="btn-card-mark-page" class="study-ctrl-btn mark-page-btn"
                           aria-pressed="false" title="標記這題並寫下簡短註記">
-                          <i class="fa-regular fa-star"></i> 標記這頁
+                          <i class="fa-regular fa-star"></i> 標記
                         </button>
                         <span class="review-status-badge unreviewed" id="fc-review-status-badge" title="複習狀態">
                           <i class="fa-solid fa-hourglass-half"></i> 未複習
                         </span>
-                        <span class="mastery-status unmastered" id="fc-mastery-badge">未擊敗 (1 次)</span>
+                        <span class="mastery-status unmastered" id="fc-mastery-badge">未擊敗(1)</span>
                         <button id="btn-delete-this-week" class="btn-delete-week" title="僅從本週移除此錯題">
-                          <i class="fa-solid fa-trash-can"></i> 僅在本週刪除
+                          <i class="fa-solid fa-trash-can"></i> 刪本週
                         </button>
                       </div>
                     </div>
@@ -1162,7 +1160,8 @@
             class="fa-solid fa-arrow-pointer"></i> 滑鼠</button>
         <button id="scratch-eraser-btn" class="scratch-btn scratch-tool-btn" title="切換橡皮擦（擦除局部筆劃）"><i
             class="fa-solid fa-eraser"></i> 擦除</button>
-        <button id="scratch-undo-btn" class="scratch-btn" title="復原上一筆"><i class="fa-solid fa-rotate-left"></i> 復原</button>
+        <button id="scratch-undo-btn" class="scratch-btn" title="上一筆畫（復原）"><i class="fa-solid fa-arrow-left"></i> 上一筆</button>
+        <button id="scratch-redo-btn" class="scratch-btn" title="下一筆畫（重做）"><i class="fa-solid fa-arrow-right"></i> 下一筆</button>
         <button id="scratch-clear-btn" class="scratch-btn" title="清除所有筆劃"><i class="fa-solid fa-trash-can"></i> 清空</button>
         <button id="scratch-close-btn" class="scratch-btn btn-close-scratch" title="關閉草稿區並清除所有筆劃（還原乾淨畫面）"><i
             class="fa-solid fa-xmark"></i> 關閉</button>
@@ -1446,7 +1445,7 @@
   <script src="js/utils/pdf_export.js?v=216"></script>
   <script src="js/modules/upload.js?v=216"></script>
   <script src="js/modules/archive.js?v=216"></script>
-  <script src="js/modules/review.js?v=238"></script>
+  <script src="js/modules/review.js?v=239"></script>
   <script src="js/modules/sprint.js?v=216"></script>
   <script src="js/modules/analytics.js?v=216"></script>
   <script src="js/modules/calendar.js?v=216"></script>

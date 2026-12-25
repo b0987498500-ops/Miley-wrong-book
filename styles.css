@@ -3556,9 +3556,50 @@ body.light-theme .btn-card-scope-badge.scope-review {
 
 .card-top-bar {
   display: flex;
-  justify-content: flex-end;
+  justify-content: space-between;
   align-items: center;
-  margin: 0 24px 4px 24px;
+  flex-wrap: nowrap;
+  gap: 8px;
+  margin: 0 14px 6px 14px;
+  max-width: calc(100% - 28px);
+  box-sizing: border-box;
+}
+
+.card-top-stats {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: nowrap;
+  min-width: 0;
+  flex-shrink: 0;
+}
+
+.card-top-stats #review-current-index {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-main);
+  white-space: nowrap;
+}
+
+.card-top-stats .review-status-counter-chips {
+  margin-left: 2px;
+  gap: 4px;
+}
+
+.card-top-stats .review-status-counter-chips .chip-reviewed,
+.card-top-stats .review-status-counter-chips .chip-unreviewed {
+  font-size: 0.72rem;
+  padding: 2px 7px;
+  white-space: nowrap;
+}
+
+.card-top-stats .stage-tag {
+  font-size: 0.72rem;
+  padding: 2px 7px;
+  white-space: nowrap;
 }
 
 .card-meta-tags {
@@ -3683,10 +3724,50 @@ body.light-theme .btn-card-scope-badge.scope-review {
 
 .card-top-actions {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: flex-end;
   align-items: center;
-  gap: 8px;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.card-top-actions .btn-card-scope-badge,
+.card-top-actions .study-ctrl-btn,
+.card-top-actions .review-status-badge,
+.card-top-actions .mastery-status,
+.card-top-actions .btn-delete-week {
+  font-size: 0.72rem;
+  padding: 3px 8px;
+  white-space: nowrap;
+}
+
+@container review-card (max-width: 820px) {
+  .card-top-bar {
+    gap: 4px;
+    margin: 0 8px 6px 8px;
+    max-width: calc(100% - 16px);
+  }
+  .card-top-stats {
+    gap: 3px;
+  }
+  .card-top-stats #review-current-index,
+  .card-top-stats .review-status-counter-chips .chip-reviewed,
+  .card-top-stats .review-status-counter-chips .chip-unreviewed,
+  .card-top-stats .stage-tag {
+    font-size: 0.65rem;
+    padding: 2px 5px;
+  }
+  .card-top-actions {
+    gap: 3px;
+  }
+  .card-top-actions .btn-card-scope-badge,
+  .card-top-actions .study-ctrl-btn,
+  .card-top-actions .review-status-badge,
+  .card-top-actions .mastery-status,
+  .card-top-actions .btn-delete-week {
+    font-size: 0.65rem;
+    padding: 2px 6px;
+  }
 }
 
 .btn-delete-week {

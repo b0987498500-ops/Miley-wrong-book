@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.58] - 2026-12-25
+- **草稿新增「← 上一筆 / → 下一筆」雙向還原，並將進度統計與題卡狀態列整併為單排**：
+  - 草稿區原先「復原」按鈕升級為「`← 上一筆`」（`#scratch-undo-btn`）與「`→ 下一筆`」（`#scratch-redo-btn`），支援雙向復原與重做筆跡。
+  - 將原本位於進度條上方的「題數、已複習、待複習、週期」整併至題卡頂部 `.card-top-bar` 左側，與右側「九上／複習、標記、未複習、未擊敗、刪本週」排在同一排，精簡標籤字數並透過 Container Query 自動等比縮放，確保不超出題卡外框。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=540`、`styles.css?v=297`、`js/modules/review.js?v=239`，`sw.js` 升級為 `miley-pwa-cache-v7.29`。
+
 ## [v7.57] - 2026-12-25
 - **左側科目欄展開時自動等比微縮頂部控制列（Container Query 自適應）**：
   - 為 `.review-card-container` 啟用 `container-type: inline-size`（`review-card`），當左側科目欄展開導致題卡寬度小於 `820px` 時，自動等比例縮小「每週錯題複習、九上／複習、字體調整、全螢幕、草稿區、出類似題」的字級與內距，確保單行整齊收在格子內、不再讓「出類似題」超出右邊框。

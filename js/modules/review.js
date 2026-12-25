@@ -16,6 +16,7 @@ window.ReviewModule = {
   scratchCtx: null,
   isScratchDrawing: false,
   scratchHistory: [],
+  scratchRedoHistory: [],
   savedScratchMap: {},
   sessionReviewedIds: new Set(),
   SKIPPED_STORAGE_KEY: 'miley_skipped_questions_order',
@@ -269,7 +270,8 @@ window.ReviewModule = {
     if (markBtn) {
       markBtn.classList.toggle('is-marked', currentMarked);
       markBtn.setAttribute('aria-pressed', currentMarked ? 'true' : 'false');
-      markBtn.innerHTML = `<i class="${currentMarked ? 'fa-solid' : 'fa-regular'} fa-star"></i> ${currentMarked ? (currentMemo ? `已標記：${this.escapeHtmlSafe(currentMemo)}` : '已標記重點') : '標記這頁'}`;
+      markBtn.innerHTML = `<i class="${currentMarked ? 'fa-solid' : 'fa-regular'} fa-star"></i> ${currentMarked ? '已標記' : '標記'}`;
+      markBtn.title = currentMemo ? `已標記：${currentMemo}（點擊編輯）` : '標記這題並寫下簡短註記';
     }
 
     // 2. 更新題卡上的註記橫條
@@ -617,6 +619,7 @@ window.ReviewModule = {
     document.getElementById('scratch-close-btn')?.addEventListener('click', () => self.closeScratchpad());
     document.getElementById('scratch-clear-btn')?.addEventListener('click', () => self.clearScratchpad());
     document.getElementById('scratch-undo-btn')?.addEventListener('click', () => self.undoScratchpad());
+    document.getElementById('scratch-redo-btn')?.addEventListener('click', () => self.redoScratchpad());
 
     // Similar Question Interactive Challenge Modal Actions
     document.getElementById('btn-generate-similar-q')?.addEventListener('click', () => self.openSimilarQuestionModal());
@@ -1360,10 +1363,10 @@ window.ReviewModule = {
 
     if (currentIndexEl) {
       currentIndexEl.innerHTML = `
-        <span class="idx-text">題目 ${currentNum} / ${total}</span>
+        <span class="idx-text" title="目前第 ${currentNum} 題／共 ${total} 題">${currentNum}/${total}</span>
         <span class="review-status-counter-chips">
-          <span class="chip-reviewed" title="已完成複習"><i class="fa-solid fa-circle-check"></i> 已複習 ${reviewedCount}</span>
-          <span class="chip-unreviewed" title="尚未作答複習"><i class="fa-solid fa-hourglass-half"></i> 待複習 ${unreviewedCount}</span>
+          <span class="chip-reviewed" title="已複習 ${reviewedCount} 題"><i class="fa-solid fa-circle-check"></i> 已複習 ${reviewedCount}</span>
+          <span class="chip-unreviewed" title="待複習 ${unreviewedCount} 題"><i class="fa-solid fa-hourglass-half"></i> 待複習 ${unreviewedCount}</span>
         </span>
       `;
     }
@@ -1905,7 +1908,8 @@ window.ReviewModule = {
     this.updateProgressDisplay();
     this.updateBookmarkHubUI();
     this.renderStudyControlsAndBanner();
-    document.getElementById('review-ebbinghaus-stage').innerText = `艾賓浩斯週期: 第 ${q.ebbinghausStage || 1} 週次`;
+    const stEl = document.getElementById('review-ebbinghaus-stage');
+    if (stEl) { stEl.innerText = `第${q.ebbinghausStage || 1}週`; stEl.title = `艾賓浩斯週期: 第 ${q.ebbinghausStage || 1} 週次`; }
 
     // Meta Tags & Mastery
     document.getElementById('fc-subject').innerText = q.subject;
@@ -1962,7 +1966,7 @@ window.ReviewModule = {
       } else {
         const times = q.errorCount || 1;
         badgeEl.className = 'mastery-status unmastered';
-        badgeEl.innerHTML = `<i class="fa-solid fa-circle-exclamation"></i> 未擊敗 (${times} 次)`;
+        badgeEl.innerHTML = `<i class="fa-solid fa-circle-exclamation"></i> 未擊敗(${times})`;
       }
     }
 
@@ -2381,6 +2385,7 @@ window.ReviewModule = {
 
     if (!questionId) {
       this.scratchHistory = [];
+    this.scratchRedoHistory = [];
       return;
     }
 
@@ -2393,12 +2398,14 @@ window.ReviewModule = {
             this.scratchCtx.drawImage(img, 0, 0, this.scratchCanvas.width, this.scratchCanvas.height);
           } catch(e) {}
           this.scratchHistory = [];
+    this.scratchRedoHistory = [];
           this.saveScratchState();
         }
       };
       img.src = savedDataUrl;
     } else {
       this.scratchHistory = [];
+    this.scratchRedoHistory = [];
     }
   },
 
@@ -2731,6 +2738,7 @@ window.ReviewModule = {
       this.scratchCtx.clearRect(0, 0, canvas.width, canvas.height);
     }
     this.scratchHistory = [];
+    this.scratchRedoHistory = [];
 
     // 2. 清除所有題目暫存的草稿記錄，回歸純淨無筆跡狀態
     const q = this.activeQuestions && this.activeQuestions[this.currentIndex];
@@ -2761,6 +2769,7 @@ window.ReviewModule = {
         delete this.savedScratchMap[q.id];
       }
       this.scratchHistory = [];
+    this.scratchRedoHistory = [];
       this.saveScratchState();
     }
   },
@@ -2769,20 +2778,43 @@ window.ReviewModule = {
     if (!this.scratchCtx) return;
     try {
       this.scratchHistory.push(this.scratchCtx.getImageData(0, 0, this.scratchCanvas.width, this.scratchCanvas.height));
-      if (this.scratchHistory.length > 10) this.scratchHistory.shift();
+      if (this.scratchHistory.length > 20) this.scratchHistory.shift();
+      this.scratchRedoHistory = [];
     } catch(e) {
       console.warn('Scratch state save note:', e);
     }
   },
 
   undoScratchpad: function() {
+    if (!this.scratchCtx || !this.scratchCanvas) return;
     if (this.scratchHistory.length > 1) {
+      try {
+        this.scratchRedoHistory.push(this.scratchCtx.getImageData(0, 0, this.scratchCanvas.width, this.scratchCanvas.height));
+        if (this.scratchRedoHistory.length > 20) this.scratchRedoHistory.shift();
+      } catch(e) {}
       this.scratchHistory.pop();
       const state = this.scratchHistory[this.scratchHistory.length - 1];
       this.scratchCtx.putImageData(state, 0, 0);
       this.saveCurrentQuestionScratchState();
     } else if (this.scratchHistory.length === 1) {
+      try {
+        this.scratchRedoHistory.push(this.scratchCtx.getImageData(0, 0, this.scratchCanvas.width, this.scratchCanvas.height));
+        if (this.scratchRedoHistory.length > 20) this.scratchRedoHistory.shift();
+      } catch(e) {}
       this.scratchCtx.clearRect(0, 0, this.scratchCanvas.width, this.scratchCanvas.height);
+      this.saveCurrentQuestionScratchState();
+    }
+  },
+
+  redoScratchpad: function() {
+    if (!this.scratchCtx || !this.scratchCanvas || !this.scratchRedoHistory || this.scratchRedoHistory.length === 0) return;
+    try {
+      this.scratchHistory.push(this.scratchCtx.getImageData(0, 0, this.scratchCanvas.width, this.scratchCanvas.height));
+      if (this.scratchHistory.length > 20) this.scratchHistory.shift();
+    } catch(e) {}
+    const nextState = this.scratchRedoHistory.pop();
+    if (nextState) {
+      this.scratchCtx.putImageData(nextState, 0, 0);
       this.saveCurrentQuestionScratchState();
     }
   },
