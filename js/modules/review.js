@@ -2398,8 +2398,7 @@ window.ReviewModule = {
             this.scratchCtx.drawImage(img, 0, 0, this.scratchCanvas.width, this.scratchCanvas.height);
           } catch(e) {}
           this.scratchHistory = [];
-    this.scratchRedoHistory = [];
-          this.saveScratchState();
+          this.scratchRedoHistory = [];
         }
       };
       img.src = savedDataUrl;
@@ -2422,13 +2421,21 @@ window.ReviewModule = {
       let isDragging = false;
       let startX = 0, startY = 0, origLeft = 0, origTop = 0;
 
-      const clampToolbarPos = (left, top) => {
+      const getPageZoom = () => {
+        return parseFloat(getComputedStyle(document.documentElement).zoom)
+          || parseFloat(getComputedStyle(document.body).zoom)
+          || 1;
+      };
+
+      const clampToolbarPos = (cssLeft, cssTop, zoom) => {
+        const z = zoom || getPageZoom();
         const rect = toolbar.getBoundingClientRect();
-        const maxL = Math.max(8, window.innerWidth - rect.width - 8);
-        const maxT = Math.max(8, window.innerHeight - rect.height - 8);
+        const pad = 8 / z;
+        const maxL = Math.max(pad, (window.innerWidth - rect.width - 8) / z);
+        const maxT = Math.max(pad, (window.innerHeight - rect.height - 8) / z);
         return {
-          left: Math.min(Math.max(8, left), maxL),
-          top: Math.min(Math.max(8, top), maxT)
+          left: Math.min(Math.max(pad, cssLeft), maxL),
+          top: Math.min(Math.max(pad, cssTop), maxT)
         };
       };
 
@@ -2437,8 +2444,9 @@ window.ReviewModule = {
         if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
         e.preventDefault();
         e.stopPropagation();
+        const z = getPageZoom();
         const rect = toolbar.getBoundingClientRect();
-        const pos = clampToolbarPos(rect.left, rect.top);
+        const pos = clampToolbarPos(rect.left / z, rect.top / z, z);
         toolbar.classList.add('is-custom-pos', 'is-dragging');
         toolbar.style.right = 'auto';
         toolbar.style.bottom = 'auto';
@@ -2457,9 +2465,10 @@ window.ReviewModule = {
 
       document.addEventListener('pointermove', (e) => {
         if (!isDragging) return;
-        const dx = e.clientX - startX;
-        const dy = e.clientY - startY;
-        const pos = clampToolbarPos(origLeft + dx, origTop + dy);
+        const z = getPageZoom();
+        const dx = (e.clientX - startX) / z;
+        const dy = (e.clientY - startY) / z;
+        const pos = clampToolbarPos(origLeft + dx, origTop + dy, z);
         toolbar.style.left = pos.left + 'px';
         toolbar.style.top = pos.top + 'px';
       });
@@ -2474,8 +2483,9 @@ window.ReviewModule = {
 
       window.addEventListener('resize', () => {
         if (!toolbar.classList.contains('is-custom-pos')) return;
+        const z = getPageZoom();
         const rect = toolbar.getBoundingClientRect();
-        const pos = clampToolbarPos(rect.left, rect.top);
+        const pos = clampToolbarPos(rect.left / z, rect.top / z, z);
         toolbar.style.left = pos.left + 'px';
         toolbar.style.top = pos.top + 'px';
       });
@@ -2769,8 +2779,7 @@ window.ReviewModule = {
         delete this.savedScratchMap[q.id];
       }
       this.scratchHistory = [];
-    this.scratchRedoHistory = [];
-      this.saveScratchState();
+      this.scratchRedoHistory = [];
     }
   },
 
@@ -2786,22 +2795,14 @@ window.ReviewModule = {
   },
 
   undoScratchpad: function() {
-    if (!this.scratchCtx || !this.scratchCanvas) return;
-    if (this.scratchHistory.length > 1) {
-      try {
-        this.scratchRedoHistory.push(this.scratchCtx.getImageData(0, 0, this.scratchCanvas.width, this.scratchCanvas.height));
-        if (this.scratchRedoHistory.length > 20) this.scratchRedoHistory.shift();
-      } catch(e) {}
-      this.scratchHistory.pop();
-      const state = this.scratchHistory[this.scratchHistory.length - 1];
-      this.scratchCtx.putImageData(state, 0, 0);
-      this.saveCurrentQuestionScratchState();
-    } else if (this.scratchHistory.length === 1) {
-      try {
-        this.scratchRedoHistory.push(this.scratchCtx.getImageData(0, 0, this.scratchCanvas.width, this.scratchCanvas.height));
-        if (this.scratchRedoHistory.length > 20) this.scratchRedoHistory.shift();
-      } catch(e) {}
-      this.scratchCtx.clearRect(0, 0, this.scratchCanvas.width, this.scratchCanvas.height);
+    if (!this.scratchCtx || !this.scratchCanvas || !this.scratchHistory || this.scratchHistory.length === 0) return;
+    try {
+      this.scratchRedoHistory.push(this.scratchCtx.getImageData(0, 0, this.scratchCanvas.width, this.scratchCanvas.height));
+      if (this.scratchRedoHistory.length > 20) this.scratchRedoHistory.shift();
+    } catch(e) {}
+    const prevState = this.scratchHistory.pop();
+    if (prevState) {
+      this.scratchCtx.putImageData(prevState, 0, 0);
       this.saveCurrentQuestionScratchState();
     }
   },
