@@ -2420,15 +2420,49 @@ window.ReviewModule = {
       window.scrollBy({ top: e.deltaY, behavior: 'instant' });
     }, { passive: true });
 
+    const cursorBtn = document.getElementById('scratch-cursor-btn');
     const eraserBtn = document.getElementById('scratch-eraser-btn');
+    const flashcard = document.getElementById('main-flashcard');
     const colorDots = overlay.querySelectorAll('.color-dot');
     const customColorInput = document.getElementById('scratch-color-custom');
+
+    const activatePenMode = () => {
+      if (cursorBtn) cursorBtn.classList.remove('active');
+      if (eraserBtn) eraserBtn.classList.remove('active');
+      if (flashcard) flashcard.classList.remove('scratchpad-cursor-mode');
+      canvas.classList.remove('scratchpad-erasing-active');
+      self.scratchMode = 'pen';
+    };
+
+    // Cursor / Pointer Mode Button handler (pauses drawing, keeps all strokes visible)
+    if (cursorBtn) {
+      cursorBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (self.scratchMode === 'cursor') {
+          activatePenMode();
+          // Restore active color highlight
+          const matchDot = Array.from(colorDots).find(d => d.dataset.color === self.scratchColor);
+          (matchDot || colorDots[0])?.classList.add('active');
+          self.showToast('✏️ 已切換回畫筆模式');
+        } else {
+          colorDots.forEach(d => d.classList.remove('active'));
+          if (eraserBtn) eraserBtn.classList.remove('active');
+          canvas.classList.remove('scratchpad-erasing-active');
+          cursorBtn.classList.add('active');
+          if (flashcard) flashcard.classList.add('scratchpad-cursor-mode');
+          self.scratchMode = 'cursor';
+          self.showToast('🖱️ 滑鼠模式：可直接點擊畫面按鈕，草稿筆跡會保留');
+        }
+      });
+    }
 
     // Eraser Button handler
     if (eraserBtn) {
       eraserBtn.addEventListener('click', (e) => {
         e.stopPropagation();
         colorDots.forEach(d => d.classList.remove('active'));
+        if (cursorBtn) cursorBtn.classList.remove('active');
+        if (flashcard) flashcard.classList.remove('scratchpad-cursor-mode');
         if (customColorInput) customColorInput.value = '#ffffff';
         eraserBtn.classList.add('active');
         self.scratchMode = 'eraser';
@@ -2441,11 +2475,9 @@ window.ReviewModule = {
       dot.addEventListener('click', (e) => {
         e.stopPropagation();
         colorDots.forEach(d => d.classList.remove('active'));
-        if (eraserBtn) eraserBtn.classList.remove('active');
-        canvas.classList.remove('scratchpad-erasing-active');
+        activatePenMode();
         dot.classList.add('active');
         self.scratchColor = dot.dataset.color;
-        self.scratchMode = 'pen';
       });
     });
 
@@ -2453,9 +2485,7 @@ window.ReviewModule = {
       customColorInput.addEventListener('input', (e) => {
         self.scratchColor = e.target.value;
         colorDots.forEach(d => d.classList.remove('active'));
-        if (eraserBtn) eraserBtn.classList.remove('active');
-        canvas.classList.remove('scratchpad-erasing-active');
-        self.scratchMode = 'pen';
+        activatePenMode();
       });
     }
 
@@ -2509,6 +2539,7 @@ window.ReviewModule = {
     };
 
     const startDraw = (e) => {
+      if (self.scratchMode === 'cursor') return;
       // Allow 2-finger touch scroll or non-primary touches
       if (e.touches && e.touches.length > 1) return;
       if (e.cancelable) e.preventDefault();
@@ -2599,6 +2630,10 @@ window.ReviewModule = {
 
     overlay.classList.remove('hidden');
     flashcard.classList.add('scratchpad-active');
+    flashcard.classList.remove('scratchpad-cursor-mode');
+    this.scratchMode = 'pen';
+    document.getElementById('scratch-cursor-btn')?.classList.remove('active');
+    document.getElementById('scratch-eraser-btn')?.classList.remove('active');
     this.resizeCanvas();
 
     if (!this._hasResizeListener) {
@@ -2642,9 +2677,12 @@ window.ReviewModule = {
     if (overlay) overlay.classList.add('hidden');
     if (flashcard) flashcard.classList.remove('scratchpad-active');
 
-    // 4. 重設橡皮擦狀態
+    // 4. 重設橡皮擦與滑鼠模式狀態
+    if (flashcard) flashcard.classList.remove('scratchpad-cursor-mode');
     if (canvas) canvas.classList.remove('scratchpad-erasing-active');
     document.getElementById('scratch-eraser-btn')?.classList.remove('active');
+    document.getElementById('scratch-cursor-btn')?.classList.remove('active');
+    this.scratchMode = 'pen';
 
     this.showToast('🧹 已關閉草稿並清除所有筆劃！');
   },

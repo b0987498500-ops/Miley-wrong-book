@@ -5126,6 +5126,11 @@ body.light-theme .notes-cross-link-btn:hover {
   cursor: cell; /* Erasing mode cursor */
 }
 
+.scratchpad-active.scratchpad-cursor-mode .scratchpad-transparent-canvas {
+  pointer-events: none !important; /* Allow clicking page buttons while keeping drawings visible */
+  cursor: default;
+}
+
 .scratchpad-tools {
   display: flex;
   align-items: center;
