@@ -2431,14 +2431,21 @@ window.ReviewModule = {
         e.preventDefault();
         e.stopPropagation();
         const rect = toolbar.getBoundingClientRect();
+        const pos = clampToolbarPos(rect.left, rect.top);
         toolbar.classList.add('is-custom-pos', 'is-dragging');
-        toolbar.style.left = rect.left + 'px';
-        toolbar.style.top = rect.top + 'px';
+        toolbar.style.right = 'auto';
+        toolbar.style.bottom = 'auto';
+        toolbar.style.transform = 'none';
+        toolbar.style.left = pos.left + 'px';
+        toolbar.style.top = pos.top + 'px';
+        if (typeof toolbar.setPointerCapture === 'function' && e.pointerId !== undefined) {
+          try { toolbar.setPointerCapture(e.pointerId); } catch (err) {}
+        }
         isDragging = true;
         startX = e.clientX;
         startY = e.clientY;
-        origLeft = rect.left;
-        origTop = rect.top;
+        origLeft = pos.left;
+        origTop = pos.top;
       });
 
       document.addEventListener('pointermove', (e) => {
