@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.57] - 2026-12-25
+- **左側科目欄展開時自動等比微縮頂部控制列（Container Query 自適應）**：
+  - 為 `.review-card-container` 啟用 `container-type: inline-size`（`review-card`），當左側科目欄展開導致題卡寬度小於 `820px` 時，自動等比例縮小「每週錯題複習、九上／複習、字體調整、全螢幕、草稿區、出類似題」的字級與內距，確保單行整齊收在格子內、不再讓「出類似題」超出右邊框。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=539` 與 `styles.css?v=296`，`sw.js` 升級為 `miley-pwa-cache-v7.28`。
+
 ## [v7.56] - 2026-12-25
 - **移除「匯出 PDF」按鈕，將「每週錯題複習」頂部控制列收斂為單行顯示**：
   - 依使用者需求移除複習區頂部用不到的「匯出 PDF」下拉按鈕（`.export-pdf-dropdown`）。

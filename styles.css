@@ -2071,13 +2071,19 @@ body.fullscreen-review-mode .sidebar-resizer {
   box-sizing: border-box !important;
 }
 
+.review-card-container {
+  container-type: inline-size;
+  container-name: review-card;
+}
+
 .review-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: nowrap;
-  gap: 8px;
+  gap: 6px;
   margin-bottom: 12px;
+  width: 100%;
   max-width: 100%;
   box-sizing: border-box;
 }
@@ -2085,9 +2091,9 @@ body.fullscreen-review-mode .sidebar-resizer {
 .review-mode-info {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   flex-wrap: nowrap;
-  flex-shrink: 0;
+  min-width: 0;
 }
 
 .review-scope-filter-group {
@@ -2241,17 +2247,17 @@ body.light-theme .btn-card-scope-badge.scope-review {
 .review-mode-info h3 {
   white-space: nowrap !important;
   margin: 0;
-  font-size: 1rem;
+  font-size: 0.94rem;
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
 }
 
 .review-top-actions {
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: 6px;
+  gap: 5px;
   flex-wrap: nowrap;
   flex-shrink: 0;
 }
@@ -2264,8 +2270,59 @@ body.light-theme .btn-card-scope-badge.scope-review {
 .review-top-actions .export-pdf-dropdown button {
   white-space: nowrap !important;
   flex-shrink: 0;
-  padding: 4px 9px;
-  font-size: 0.76rem;
+  padding: 4px 8px;
+  font-size: 0.73rem;
+}
+
+@container review-card (max-width: 820px) {
+  .review-header {
+    gap: 4px;
+  }
+  .review-mode-info {
+    gap: 4px;
+  }
+  .review-mode-info h3 {
+    font-size: 0.84rem;
+    gap: 4px;
+  }
+  .review-scope-filter-group {
+    gap: 3px;
+    padding: 2px;
+  }
+  .btn-scope-filter {
+    padding: 3px 6px;
+    font-size: 0.69rem;
+    gap: 3px;
+  }
+  .scope-count-pill {
+    min-width: 15px;
+    height: 15px;
+    padding: 0 4px;
+    font-size: 0.65rem;
+  }
+  .review-top-actions {
+    gap: 4px;
+  }
+  .review-font-control-inline {
+    padding: 1px 3px;
+    height: 24px;
+    gap: 2px;
+  }
+  .font-quick-btn {
+    min-width: 18px !important;
+    height: 18px !important;
+    font-size: 0.66rem !important;
+  }
+  .review-font-tag {
+    font-size: 0.66rem !important;
+  }
+  .review-top-actions button,
+  .review-top-actions .btn-secondary,
+  .review-top-actions .btn-accent-sm,
+  .review-top-actions .btn-similar-question {
+    padding: 3px 7px;
+    font-size: 0.69rem;
+  }
 }
 
 .export-pdf-dropdown {
