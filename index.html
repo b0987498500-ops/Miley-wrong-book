@@ -56,7 +56,7 @@
       // Register Service Worker
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js?v=535').then(function (reg) {
+          navigator.serviceWorker.register('sw.js?v=536').then(function (reg) {
             if (typeof reg.update === 'function') {
               reg.update();
             }
@@ -122,7 +122,7 @@
   <meta http-equiv="Expires" content="0">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=292">
+  <link rel="stylesheet" href="styles.css?v=293">
 
   <!-- External CDNs: KaTeX, Chart.js, jsPDF, html2canvas -->
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
@@ -1141,8 +1141,8 @@
   <!-- Transparent Floating Controls Toolbar for Question Canvas (Module 3) -->
   <div id="scratchpad-overlay" class="scratchpad-overlay hidden">
     <!-- Floating Controls Toolbar -->
-    <div class="scratchpad-floating-toolbar">
-      <div class="toolbar-title"><i class="fa-solid fa-pen-ruler" style="color: var(--accent-primary);"></i> 隨身草稿畫筆
+    <div id="scratchpad-floating-toolbar" class="scratchpad-floating-toolbar">
+      <div class="toolbar-title" title="按住拖曳移動草稿工具列位置"><i class="fa-solid fa-grip-vertical" style="opacity: 0.65;"></i> <i class="fa-solid fa-pen-ruler" style="color: var(--accent-primary);"></i> 草稿
       </div>
       <div class="toolbar-divider"></div>
 
@@ -1461,7 +1461,7 @@
   <script src="js/utils/pdf_export.js?v=216"></script>
   <script src="js/modules/upload.js?v=216"></script>
   <script src="js/modules/archive.js?v=216"></script>
-  <script src="js/modules/review.js?v=236"></script>
+  <script src="js/modules/review.js?v=237"></script>
   <script src="js/modules/sprint.js?v=216"></script>
   <script src="js/modules/analytics.js?v=216"></script>
   <script src="js/modules/calendar.js?v=216"></script>

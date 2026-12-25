@@ -2408,6 +2408,65 @@ window.ReviewModule = {
     const canvas = document.getElementById('scratchpad-canvas');
     if (!canvas || !overlay) return;
 
+    // Make scratchpad floating toolbar draggable (mouse & touch)
+    const toolbar = document.getElementById('scratchpad-floating-toolbar') || overlay.querySelector('.scratchpad-floating-toolbar');
+    if (toolbar && !toolbar._dragBound) {
+      toolbar._dragBound = true;
+      let isDragging = false;
+      let startX = 0, startY = 0, origLeft = 0, origTop = 0;
+
+      const clampToolbarPos = (left, top) => {
+        const rect = toolbar.getBoundingClientRect();
+        const maxL = Math.max(8, window.innerWidth - rect.width - 8);
+        const maxT = Math.max(8, window.innerHeight - rect.height - 8);
+        return {
+          left: Math.min(Math.max(8, left), maxL),
+          top: Math.min(Math.max(8, top), maxT)
+        };
+      };
+
+      toolbar.addEventListener('pointerdown', (e) => {
+        if (e.target.closest('button, input, a, select')) return;
+        if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
+        e.preventDefault();
+        e.stopPropagation();
+        const rect = toolbar.getBoundingClientRect();
+        toolbar.classList.add('is-custom-pos', 'is-dragging');
+        toolbar.style.left = rect.left + 'px';
+        toolbar.style.top = rect.top + 'px';
+        isDragging = true;
+        startX = e.clientX;
+        startY = e.clientY;
+        origLeft = rect.left;
+        origTop = rect.top;
+      });
+
+      document.addEventListener('pointermove', (e) => {
+        if (!isDragging) return;
+        const dx = e.clientX - startX;
+        const dy = e.clientY - startY;
+        const pos = clampToolbarPos(origLeft + dx, origTop + dy);
+        toolbar.style.left = pos.left + 'px';
+        toolbar.style.top = pos.top + 'px';
+      });
+
+      const stopDrag = () => {
+        if (!isDragging) return;
+        isDragging = false;
+        toolbar.classList.remove('is-dragging');
+      };
+      document.addEventListener('pointerup', stopDrag);
+      document.addEventListener('pointercancel', stopDrag);
+
+      window.addEventListener('resize', () => {
+        if (!toolbar.classList.contains('is-custom-pos')) return;
+        const rect = toolbar.getBoundingClientRect();
+        const pos = clampToolbarPos(rect.left, rect.top);
+        toolbar.style.left = pos.left + 'px';
+        toolbar.style.top = pos.top + 'px';
+      });
+    }
+
     this.scratchCanvas = canvas;
     this.scratchCtx = canvas.getContext('2d', { willReadFrequently: true });
     this.scratchMode = 'pen'; // 'pen' | 'eraser'

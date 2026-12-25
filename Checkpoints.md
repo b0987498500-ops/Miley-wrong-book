@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.54] - 2026-12-25
+- **隨身草稿工具列改為右側停靠並支援自由拖曳**：
+  - 將 `.scratchpad-floating-toolbar` 由上方置中改為預設停靠於螢幕右側（`right: 16px; top: 50%;` 直式精簡排列），避免遮擋題幹與頂部按鈕。
+  - 新增滑鼠／觸控拖曳功能（含拖曳握把提示與螢幕邊界防呆限制），遮擋時可隨時拖移至畫面任意位置。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=536`、`styles.css?v=293`、`js/modules/review.js?v=237`，`sw.js` 升級為 `miley-pwa-cache-v7.25`。
+
 ## [v7.53] - 2026-12-25
 - **隨身草稿畫筆新增「滑鼠模式」切換按鈕**：
   - 於草稿工具列新增「🖱️ 滑鼠模式」（`#scratch-cursor-btn`），開啟後畫布暫停接收繪圖事件（`pointer-events: none`），使用者可直接點擊題卡上的「查看解答」、選項、標記或切換題目按鈕，同時**完整保留已繪製的草稿筆跡**。
