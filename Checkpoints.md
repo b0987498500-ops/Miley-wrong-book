@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.56] - 2026-12-25
+- **移除「匯出 PDF」按鈕，將「每週錯題複習」頂部控制列收斂為單行顯示**：
+  - 依使用者需求移除複習區頂部用不到的「匯出 PDF」下拉按鈕（`.export-pdf-dropdown`）。
+  - 將 `.review-header`、`.review-mode-info` 與 `.review-top-actions` 設為單行不換行（`flex-wrap: nowrap`），並精簡字級與按鈕內距，確保「每週錯題複習、九上／複習、字體調整、全螢幕、草稿區、出類似題」整齊排在同一排且不超出外框。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=538` 與 `styles.css?v=295`，`sw.js` 升級為 `miley-pwa-cache-v7.27`。
+
 ## [v7.55] - 2026-12-25
 - **修復草稿工具列拖曳消失問題、精簡右側單排樣式，並修正頂部操作列溢位**：
   - 移除 `.scratchpad-floating-toolbar` 的 `translateY(-50%)` 置中變換與 `overflow-y: auto`，改以 `top: 110px; right: 12px;` 精簡直排（寬 `84px`、按鈕全面改為單行簡短字詞），並於拖曳時加入 `setPointerCapture` 與 inline `right: auto; transform: none;`，徹底根除拖曳瞬間消失的瀏覽器座標錯位問題。

@@ -2075,8 +2075,8 @@ body.fullscreen-review-mode .sidebar-resizer {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 10px 12px;
+  flex-wrap: nowrap;
+  gap: 8px;
   margin-bottom: 12px;
   max-width: 100%;
   box-sizing: border-box;
@@ -2085,9 +2085,9 @@ body.fullscreen-review-mode .sidebar-resizer {
 .review-mode-info {
   display: flex;
   align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-  min-width: 0;
+  gap: 8px;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
 }
 
 .review-scope-filter-group {
@@ -2241,10 +2241,10 @@ body.light-theme .btn-card-scope-badge.scope-review {
 .review-mode-info h3 {
   white-space: nowrap !important;
   margin: 0;
-  font-size: 1.05rem;
+  font-size: 1rem;
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
 }
 
 .review-top-actions {
@@ -2252,8 +2252,8 @@ body.light-theme .btn-card-scope-badge.scope-review {
   align-items: center;
   justify-content: flex-end;
   gap: 6px;
-  flex-wrap: wrap;
-  max-width: 100%;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
 }
 
 .review-top-actions button,
@@ -2264,8 +2264,8 @@ body.light-theme .btn-card-scope-badge.scope-review {
 .review-top-actions .export-pdf-dropdown button {
   white-space: nowrap !important;
   flex-shrink: 0;
-  padding: 5px 10px;
-  font-size: 0.78rem;
+  padding: 4px 9px;
+  font-size: 0.76rem;
 }
 
 .export-pdf-dropdown {
