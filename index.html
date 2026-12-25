@@ -56,7 +56,7 @@
       // Register Service Worker
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js?v=529').then(function (reg) {
+          navigator.serviceWorker.register('sw.js?v=530').then(function (reg) {
             if (typeof reg.update === 'function') {
               reg.update();
             }
@@ -899,14 +899,6 @@
                           aria-pressed="false" title="標記這題並寫下簡短註記">
                           <i class="fa-regular fa-star"></i> 標記這頁
                         </button>
-                        <button type="button" id="btn-card-progress-pin" class="study-ctrl-btn progress-bookmark-btn"
-                          aria-pressed="false" title="設為目前讀到這題，下次直接從這題開始">
-                          <i class="fa-solid fa-location-dot"></i> 進度標籤
-                        </button>
-                        <button type="button" id="btn-card-auto-progress" class="study-ctrl-btn auto-progress-btn"
-                          aria-pressed="false" title="開啟後翻到哪一題就自動記為進度，關掉網站重開也會回到這題">
-                          <i class="fa-solid fa-rotate"></i> 自動進度：關
-                        </button>
                         <span class="review-status-badge unreviewed" id="fc-review-status-badge" title="複習狀態">
                           <i class="fa-solid fa-hourglass-half"></i> 未複習
                         </span>
@@ -1467,7 +1459,7 @@
   <script src="js/utils/pdf_export.js?v=216"></script>
   <script src="js/modules/upload.js?v=216"></script>
   <script src="js/modules/archive.js?v=216"></script>
-  <script src="js/modules/review.js?v=233"></script>
+  <script src="js/modules/review.js?v=234"></script>
   <script src="js/modules/sprint.js?v=216"></script>
   <script src="js/modules/analytics.js?v=216"></script>
   <script src="js/modules/calendar.js?v=216"></script>

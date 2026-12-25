@@ -104,12 +104,10 @@ window.ReviewModule = {
   },
 
   // ========================================================
-  // ⭐ 標記這頁・📍 進度標籤・🔄 自動進度（比照麥麥筆記三合一）
+  // ⭐ 標記這頁（重點題標記與短註記）
   // ========================================================
   MARKED_PAGES_KEY: 'miley_wrong_marked_pages_v1',
   PAGE_MEMOS_KEY: 'miley_wrong_page_memos_v1',
-  READING_PROGRESS_KEY: 'miley_wrong_reading_progress_v1',
-  AUTO_PROGRESS_KEY: 'miley_wrong_auto_progress_v1',
 
   getMarkedPages: function() {
     try {
@@ -239,102 +237,12 @@ window.ReviewModule = {
     }
   },
 
-  getProgressScopeKey: function() {
-    const mon = this.currentMondayFilter || 'ALL';
-    const subj = this.currentSubjectFilter || 'ALL';
-    const scope = this.currentScopeFilter || 'ALL';
-    return `${mon}::${subj}::${scope}`;
-  },
-
-  getReadingProgressMap: function() {
-    try {
-      const raw = localStorage.getItem(this.READING_PROGRESS_KEY);
-      const obj = raw ? JSON.parse(raw) : {};
-      return obj && typeof obj === 'object' && !Array.isArray(obj) ? obj : {};
-    } catch (e) { return {}; }
-  },
-
-  getCurrentProgressEntry: function() {
-    const map = this.getReadingProgressMap();
-    return map[this.getProgressScopeKey()] || null;
-  },
-
-  getSavedProgressQuestionIndex: function() {
-    const entry = this.getCurrentProgressEntry();
-    if (!entry || !entry.questionId || !Array.isArray(this.activeQuestions) || this.activeQuestions.length === 0) {
-      return -1;
-    }
-    return this.activeQuestions.findIndex(q => q && q.id === entry.questionId);
-  },
-
-  setReadingProgressForCurrentScope: function(q, idx) {
-    if (!q || !q.id) return;
-    const map = this.getReadingProgressMap();
-    const key = this.getProgressScopeKey();
-    const existing = map[key];
-    if (existing && existing.questionId === q.id && existing.index === idx) return;
-
-    map[key] = {
-      questionId: q.id,
-      index: typeof idx === 'number' ? idx : this.currentIndex,
-      title: q.concept || String(q.stem || q.question || '').slice(0, 36),
-      updatedAt: Date.now()
-    };
-    try { localStorage.setItem(this.READING_PROGRESS_KEY, JSON.stringify(map)); } catch (e) {}
-  },
-
-  toggleProgressBookmark: function(qId) {
-    if (!qId) return;
-    const map = this.getReadingProgressMap();
-    const key = this.getProgressScopeKey();
-    const existing = map[key];
-    if (existing && existing.questionId === qId) {
-      delete map[key];
-      try { localStorage.setItem(this.READING_PROGRESS_KEY, JSON.stringify(map)); } catch (e) {}
-      this.showToast('已取消目前進度標籤');
-    } else {
-      const idx = (this.activeQuestions || []).findIndex(q => q && q.id === qId);
-      const q = (idx !== -1 ? this.activeQuestions[idx] : null) || window.dataManager?.getById?.(qId);
-      map[key] = {
-        questionId: qId,
-        index: idx !== -1 ? idx : this.currentIndex,
-        title: q ? (q.concept || String(q.stem || q.question || '').slice(0, 36)) : '',
-        updatedAt: Date.now()
-      };
-      try { localStorage.setItem(this.READING_PROGRESS_KEY, JSON.stringify(map)); } catch (e) {}
-      this.showToast(`📍 已將進度標籤設在第 ${(idx !== -1 ? idx : this.currentIndex) + 1} 題！`);
-    }
-    this.renderStudyControlsAndBanner();
-  },
-
-  isAutoProgressEnabled: function() {
-    try {
-      return localStorage.getItem(this.AUTO_PROGRESS_KEY) === 'true';
-    } catch (e) { return false; }
-  },
-
-  toggleAutoProgress: function() {
-    const nextVal = !this.isAutoProgressEnabled();
-    try { localStorage.setItem(this.AUTO_PROGRESS_KEY, nextVal ? 'true' : 'false'); } catch (e) {}
-    if (nextVal) {
-      const curQ = this.activeQuestions && this.activeQuestions[this.currentIndex];
-      if (curQ) this.setReadingProgressForCurrentScope(curQ, this.currentIndex);
-      this.showToast('🔄 已開啟自動進度！看到哪一題就自動記到哪一題');
-    } else {
-      this.showToast('⏸️ 已關閉自動進度（仍可手動點「進度標籤」）');
-    }
-    this.renderStudyControlsAndBanner();
-  },
-
   jumpToQuestionIndex: function(targetIdx) {
     if (!Array.isArray(this.activeQuestions) || this.activeQuestions.length === 0) return;
     const clamped = Math.min(Math.max(0, targetIdx), this.activeQuestions.length - 1);
     if (clamped !== this.currentIndex) {
       this.saveCurrentQuestionScratchState();
       this.currentIndex = clamped;
-    }
-    if (this.isAutoProgressEnabled() && this.activeQuestions[this.currentIndex]) {
-      this.setReadingProgressForCurrentScope(this.activeQuestions[this.currentIndex], this.currentIndex);
     }
     this.renderCurrentCard();
     this.scrollToCardTop();
@@ -355,31 +263,13 @@ window.ReviewModule = {
 
     const currentMarked = this.isPageMarked(q.id);
     const currentMemo = this.getPageMemo(q.id);
-    const progressEntry = this.getCurrentProgressEntry();
-    const progressQId = progressEntry ? progressEntry.questionId : null;
-    const isCurrentProgress = progressQId === q.id;
-    const autoOn = this.isAutoProgressEnabled();
 
-    // 1. 更新三個按鈕狀態
+    // 1. 更新標記這頁按鈕狀態
     const markBtn = document.getElementById('btn-card-mark-page');
     if (markBtn) {
       markBtn.classList.toggle('is-marked', currentMarked);
       markBtn.setAttribute('aria-pressed', currentMarked ? 'true' : 'false');
       markBtn.innerHTML = `<i class="${currentMarked ? 'fa-solid' : 'fa-regular'} fa-star"></i> ${currentMarked ? (currentMemo ? `已標記：${this.escapeHtmlSafe(currentMemo)}` : '已標記重點') : '標記這頁'}`;
-    }
-
-    const progBtn = document.getElementById('btn-card-progress-pin');
-    if (progBtn) {
-      progBtn.classList.toggle('is-progress', isCurrentProgress);
-      progBtn.setAttribute('aria-pressed', isCurrentProgress ? 'true' : 'false');
-      progBtn.innerHTML = `<i class="fa-solid fa-location-dot"></i> ${isCurrentProgress ? '讀到這頁' : '進度標籤'}`;
-    }
-
-    const autoBtn = document.getElementById('btn-card-auto-progress');
-    if (autoBtn) {
-      autoBtn.classList.toggle('is-auto-on', autoOn);
-      autoBtn.setAttribute('aria-pressed', autoOn ? 'true' : 'false');
-      autoBtn.innerHTML = `<i class="fa-solid fa-rotate"></i> 自動進度：${autoOn ? '開' : '關'}`;
     }
 
     // 2. 更新題卡上的註記橫條
@@ -393,9 +283,8 @@ window.ReviewModule = {
       }
     }
 
-    // 3. 更新進度橫幅與重點題快捷跳轉列
+    // 3. 更新重點題快捷跳轉列
     if (bannerEl) {
-      const savedIdx = this.getSavedProgressQuestionIndex();
       const markedItems = [];
       this.activeQuestions.forEach((item, idx) => {
         if (item && this.isPageMarked(item.id)) {
@@ -403,39 +292,20 @@ window.ReviewModule = {
         }
       });
 
-      if (savedIdx === -1 && markedItems.length === 0) {
+      if (markedItems.length === 0) {
         bannerEl.classList.add('hidden');
         bannerEl.innerHTML = '';
       } else {
-        let html = '';
-        if (savedIdx !== -1) {
-          const savedQ = this.activeQuestions[savedIdx];
-          const savedTitle = savedQ ? (savedQ.concept || `第 ${savedIdx + 1} 題`) : `第 ${savedIdx + 1} 題`;
-          html += `
-            <div class="progress-banner-left">
-              <span class="progress-banner-badge"><i class="fa-solid fa-location-dot"></i> 目前讀到第 ${savedIdx + 1} 題</span>
-              <span class="progress-banner-title" title="${this.escapeHtmlSafe(savedTitle)}">${this.escapeHtmlSafe(savedTitle)}</span>
-              ${savedIdx !== this.currentIndex ? `
-                <button type="button" class="progress-jump-btn" data-jump-idx="${savedIdx}">
-                  <i class="fa-solid fa-bolt"></i> 回到上次進度（第 ${savedIdx + 1} 題）
-                </button>
-              ` : `<span class="progress-here-chip">✨ 正在此題</span>`}
-            </div>
-          `;
-        }
-        if (markedItems.length > 0) {
-          html += `
-            <div class="marked-quick-strip">
-              <span class="marked-strip-label">⭐ 重點題：</span>
-              ${markedItems.map(({ idx, memo }) => `
-                <button type="button" class="marked-quick-chip ${idx === this.currentIndex ? 'active' : ''}" data-jump-idx="${idx}">
-                  第 ${idx + 1} 題${memo ? ` · ${this.escapeHtmlSafe(memo)}` : ''}
-                </button>
-              `).join('')}
-            </div>
-          `;
-        }
-        bannerEl.innerHTML = html;
+        bannerEl.innerHTML = `
+          <div class="marked-quick-strip">
+            <span class="marked-strip-label">⭐ 重點題：</span>
+            ${markedItems.map(({ idx, memo }) => `
+              <button type="button" class="marked-quick-chip ${idx === this.currentIndex ? 'active' : ''}" data-jump-idx="${idx}">
+                第 ${idx + 1} 題${memo ? ` · ${this.escapeHtmlSafe(memo)}` : ''}
+              </button>
+            `).join('')}
+          </div>
+        `;
         bannerEl.classList.remove('hidden');
 
         const self = this;
@@ -456,15 +326,6 @@ window.ReviewModule = {
       e.stopPropagation();
       const q = self.activeQuestions && self.activeQuestions[self.currentIndex];
       if (q) self.openPageMarkModal(q.id);
-    });
-    document.getElementById('btn-card-progress-pin')?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const q = self.activeQuestions && self.activeQuestions[self.currentIndex];
-      if (q) self.toggleProgressBookmark(q.id);
-    });
-    document.getElementById('btn-card-auto-progress')?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      self.toggleAutoProgress();
     });
     document.getElementById('fc-page-memo-banner')?.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -1294,13 +1155,8 @@ window.ReviewModule = {
     if (targetIndex !== null && typeof targetIndex === 'number' && this.activeQuestions.length > 0) {
       this.currentIndex = Math.min(Math.max(0, targetIndex), this.activeQuestions.length - 1);
     } else {
-      const savedProgIdx = this.getSavedProgressQuestionIndex();
-      if (savedProgIdx !== -1) {
-        this.currentIndex = savedProgIdx;
-      } else {
-        // Direct focus onto the first unreviewed question
-        this.currentIndex = (reviewed.length < this.activeQuestions.length) ? reviewed.length : 0;
-      }
+      // Direct focus onto the first unreviewed question
+      this.currentIndex = (reviewed.length < this.activeQuestions.length) ? reviewed.length : 0;
     }
     this.updateMotivationalQuote();
     this.renderCurrentCard();
@@ -1368,9 +1224,6 @@ window.ReviewModule = {
     if (this.activeQuestions.length === 0) return;
     this.saveCurrentQuestionScratchState();
     this.currentIndex = (this.currentIndex - 1 + this.activeQuestions.length) % this.activeQuestions.length;
-    if (this.isAutoProgressEnabled() && this.activeQuestions[this.currentIndex]) {
-      this.setReadingProgressForCurrentScope(this.activeQuestions[this.currentIndex], this.currentIndex);
-    }
     this.renderCurrentCard();
     this.scrollToCardTop();
   },
@@ -1379,9 +1232,6 @@ window.ReviewModule = {
     if (this.activeQuestions.length === 0) return;
     this.saveCurrentQuestionScratchState();
     this.currentIndex = (this.currentIndex + 1) % this.activeQuestions.length;
-    if (this.isAutoProgressEnabled() && this.activeQuestions[this.currentIndex]) {
-      this.setReadingProgressForCurrentScope(this.activeQuestions[this.currentIndex], this.currentIndex);
-    }
     this.renderCurrentCard();
     this.scrollToCardTop();
   },
@@ -1584,9 +1434,6 @@ window.ReviewModule = {
           if (!isNaN(targetIndex) && targetIndex !== this.currentIndex) {
             this.saveCurrentQuestionScratchState();
             this.currentIndex = targetIndex;
-            if (this.isAutoProgressEnabled() && this.activeQuestions[this.currentIndex]) {
-              this.setReadingProgressForCurrentScope(this.activeQuestions[this.currentIndex], this.currentIndex);
-            }
             this.renderCurrentCard();
             this.scrollToCardTop();
             
@@ -1659,9 +1506,6 @@ window.ReviewModule = {
 
       if (targetIndex !== self.currentIndex) {
         self.currentIndex = targetIndex;
-        if (self.isAutoProgressEnabled() && self.activeQuestions[self.currentIndex]) {
-          self.setReadingProgressForCurrentScope(self.activeQuestions[self.currentIndex], self.currentIndex);
-        }
         self.renderCurrentCard();
         
         // Trigger magnetic snap visual bump on thumb
