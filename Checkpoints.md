@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.76] - 2026-12-26
+- **新增錯題收錄（自然／理化／九上：電池串並聯與燈泡亮度）**：
+  - 收錄 `q_sci_phys_battery_series_parallel_brightness_813`（附 `(A)(B)(C)(D)` 四選項電路圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(D)`，依原截圖解析一句話精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v764`，`index.html` 同步更新 `sw.js?v=558` 與 `js/data.js?v=766`，`sw.js` 升級為 `miley-pwa-cache-v7.47`。
+
 ## [v7.75] - 2026-12-26
 - **新增 3 道錯題收錄（自然／理化／九上：電位與電池電流方向、伏特計接法、電子流方向）**：
   - 收錄 `q_sci_phys_battery_bulb_potential_current_810`（附電路圖，正解 `(D)`）、`q_sci_phys_voltmeter_battery_usage_811`（純文字，正解 `(D)`）與 `q_sci_phys_electron_flow_qp_voltage_812`（附電路圖，正解 `(B)`）至本週 `2026-12-21` 複習清單（九上 `9a`），皆依原截圖解析精準照錄。

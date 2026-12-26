@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v763';
+const STORAGE_KEY = 'miley_wrong_questions_v764';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27814,6 +27814,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "電子流由電池負極經導線流向正極，流經燈泡方向：Q→P，其驅動力來自電池的電壓。故選(B)。",
     "mistakeNote": "先看清電池正負極（左邊「－」、右邊「＋」），電子流從「－」極出發經 Q→燈泡→P→「＋」極，動力來源是電池提供的電壓（電位差）。",
     "diagramUrl": "assets/questions/q_sci_phys_electron_flow_qp_voltage_812.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_battery_series_parallel_brightness_813",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／電池串聯、並聯與正反接總電壓比較",
+    "errorReason": "觀念不懂",
+    "question": "使用同一組電池與燈泡，分別以不同的方式連結，且電池無內電阻，則下列哪一種電路的連結方式，可以讓燈泡最明亮？\n（請對照附圖中左上 (A)、右上 (B)、左下 (C)、右下 (D) 四個電路圖）\n\n○ (A) 如附圖 (A) 所示電路\n○ (B) 如附圖 (B) 所示電路\n○ (C) 如附圖 (C) 所示電路\n○ (D) 如附圖 (D) 所示電路",
+    "answer": "(D) 如附圖 (D) 所示電路",
+    "explanation": "若一個電池為 1.5 伏特，則 (A) 為 1.5 伏特，(B) 為 0，(C) 為 1.5 伏特，(D) 為 3 伏特，故選 (D)。",
+    "mistakeNote": "電池串聯時必須「正接負」電壓才會相加；若同極性「正接正／負接負」反接會互相抵銷！圖 (D) 左側兩顆並聯（1.5V）再與下方同向串聯（＋1.5V）得 3V 最大。",
+    "diagramUrl": "assets/questions/q_sci_phys_battery_series_parallel_brightness_813.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
     "isMastered": false,
