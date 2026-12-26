@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.71] - 2026-12-26
+- **新增錯題收錄（自然／理化／九上：三金屬球靜電感應與接地）**：
+  - 收錄 `q_sci_phys_three_spheres_induction_802`（附裁切乾淨之金屬球 A、B、C 示意圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(C) 負、不帶電`，依原截圖解析精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v759`，`index.html` 同步更新 `sw.js?v=553` 與 `js/data.js?v=761`，`sw.js` 升級為 `miley-pwa-cache-v7.42`。
+
 ## [v7.70] - 2026-12-26
 - **新增錯題收錄（自然／理化／九上：庫侖靜電力與排斥力比較）**：
   - 收錄 `q_sci_phys_coulomb_repulsion_force_801`（純文字題，不放截圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(C)`，依原截圖附帶解析一句話精準照錄。

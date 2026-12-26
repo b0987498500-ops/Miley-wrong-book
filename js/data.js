@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v758';
+const STORAGE_KEY = 'miley_wrong_questions_v759';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27572,6 +27572,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "庫侖作用力與兩電量乘積成正比，與距離平方成反比；(B)(D)為相吸的力，故選 (C)。",
     "mistakeNote": "題目問「排斥力」，必須先淘汰異性相吸的 (B)(D)！別被 (D) 較大的電量乘積騙了。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_three_spheres_induction_802",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／三金屬球靜電感應與接地起電",
+    "errorReason": "觀念不懂",
+    "question": "金屬球 A、B、C，如右圖所示，A 球帶正電靠近 B 球，且停留在左側但不接觸，再以手觸摸 C 球後移開手，然後移開 C 球，最後移開 A 球，則 B 球、C 球的帶電情形分別為何？\n\n○ (A) 正、負\n○ (B) 負、正\n○ (C) 負、不帶電\n○ (D) 都不帶電",
+    "answer": "(C) 負、不帶電",
+    "explanation": "A 靠近時，B 感應帶負電，C 感應帶正電；接地後，C 不帶電，B 仍帶負電；將 C 移走，故 C 不帶電，而 B 帶負電，故選 (C)。",
+    "mistakeNote": "用手觸摸 C 球（接地）時，地球電子會流入把遠端 C 球的正電中和掉，使 C 變成不帶電；近端 B 球則因 A 球正電吸引而保留負電。",
+    "diagramUrl": "assets/questions/q_sci_phys_three_spheres_induction_802.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
     "isMastered": false,
