@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.67] - 2026-12-26
+- **新增錯題收錄（自然／理化／九上：摩擦起電與電子轉移）**：
+  - 收錄 `q_sci_phys_friction_charging_electron_transfer_797`（純文字題，不放截圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(A) 絲絹得到電子，故帶負電`。
+  - 依原截圖附帶解析一句話精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v755`，`index.html` 同步更新 `sw.js?v=549` 與 `js/data.js?v=757`，`sw.js` 升級為 `miley-pwa-cache-v7.38`。
+
 ## [v7.66] - 2026-12-26
 - **新增錯題收錄（自然／理化／九上：基本電荷與電量整數倍）**：
   - 收錄 `q_sci_phys_elementary_charge_multiple_796`（純文字題，不放截圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(B) 3.0 × 10⁻¹⁹ 庫侖`。

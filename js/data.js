@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v754';
+const STORAGE_KEY = 'miley_wrong_questions_v755';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27461,6 +27461,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 3.0 × 10⁻¹⁹ 庫侖",
     "explanation": "1 個基本電荷＝1.6 × 10⁻¹⁹ 庫侖，電量應為此數的整數倍，故選 (B)。",
     "mistakeNote": "任何帶電體的電量都必須是 1 個基本電荷（1.6×10⁻¹⁹ 庫侖）的整數倍；－2.3 庫侖數量級遠大於 10⁻¹⁹，可視為整數倍。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_friction_charging_electron_transfer_797",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／摩擦起電與電子轉移",
+    "errorReason": "觀念不懂",
+    "question": "絲絹與玻璃摩擦之後，絲絹帶負電，玻璃棒帶正電，則下列敘述何者正確？\n\n○ (A) 絲絹得到電子，故帶負電\n○ (B) 絲絹失去電子，故帶負電\n○ (C) 玻璃得到質子，故帶正電\n○ (D) 玻璃失去質子，故帶正電",
+    "answer": "(A) 絲絹得到電子，故帶負電",
+    "explanation": "物體會帶電，皆因電子的轉移所致。故選(A)。",
+    "mistakeNote": "原子核內的質子不會移動！摩擦起電只會發生「電子」轉移：得到電子帶負電、失去電子帶正電。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
