@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.65] - 2026-12-26
+- **調整題卡頂部刪除按鈕文字**：
+  - 將 `#btn-delete-this-week` 按鈕顯示文字由「刪本週」改為「刪除」。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=547`，`sw.js` 升級為 `miley-pwa-cache-v7.36`。
+
 ## [v7.64] - 2026-12-26
 - **主題卡附圖與懸浮「題目附圖」小窗筆跡雙向即時同步**：
   - 新增 `syncMainDiagramToPip()` 與 `syncPipDiagramToMain()`，當使用者在主題卡的題目圖片上畫記號後，往下捲動頁面展開右上角懸浮小圖時，小圖上會自動保留並等比例顯示所有原本畫好的記號，無須重畫。
