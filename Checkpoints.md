@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.74] - 2026-12-26
+- **新增錯題收錄（自然／理化／九上：電壓單位與焦耳／庫侖換算）**：
+  - 收錄 `q_sci_phys_voltage_unit_joule_coulomb_809`（純文字題，不放截圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(B) 伏特＝焦耳／庫侖`，依原截圖解析一句話精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v762`，`index.html` 同步更新 `sw.js?v=556` 與 `js/data.js?v=764`，`sw.js` 升級為 `miley-pwa-cache-v7.45`。
+
 ## [v7.73] - 2026-12-26
 - **新增 4 道錯題收錄（自然／理化／九上：串並聯電路、安培計接法、電流與電子流）**：
   - 收錄 `q_sci_phys_series_ammeter_polarity_805`（附串聯電路圖，正解 `(C)`）、`q_sci_phys_parallel_bulb_burnout_806`（附並聯電路圖，正解 `(A)`）、`q_sci_phys_current_direction_def_807`（純文字，正解 `(B)`）與 `q_sci_phys_current_vs_electron_flow_808`（純文字，正解 `(D)`）至本週 `2026-12-21` 複習清單（九上 `9a`），皆依原截圖解析精準照錄。

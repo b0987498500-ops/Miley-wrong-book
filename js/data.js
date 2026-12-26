@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v761';
+const STORAGE_KEY = 'miley_wrong_questions_v762';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27725,6 +27725,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 通電導線中電子瞬間穿越某一截面時，等同於等量正電荷的反向穿越",
     "explanation": "(A)(D) 電流是假想的正電荷流動，電子流是實質的電子流動，因電性相反，兩者移動方向相反，但為通路中的等效移動，故「電流」一詞沿用至今；(B)(C) 通電的導線中才會出現有秩序電荷移動，形成電流和電子流。故選(D)。",
     "mistakeNote": "未通電時導線內自由電子只作雜亂無章的熱運動，沒有「電流」也沒有「電子流」；只有形成通路通電時才會有秩序移動。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_voltage_unit_joule_coulomb_809",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／電壓定義與單位換算（伏特＝焦耳／庫侖）",
+    "errorReason": "觀念不懂",
+    "question": "「科學家將電荷在電池或導體兩端的能量差稱為電壓，單位為伏特。」依此敘述判斷有關電壓單位——伏特的單位轉換式，下列何者正確？\n\n○ (A) 伏特＝焦耳／秒\n○ (B) 伏特＝焦耳／庫侖\n○ (C) 伏特＝庫侖／秒\n○ (D) 伏特＝安培×秒",
+    "answer": "(B) 伏特＝焦耳／庫侖",
+    "explanation": "電壓＝能量差／電量，對應單位的關係式：伏特＝焦耳／庫侖。故選(B)。",
+    "mistakeNote": "區分常見電學單位：伏特(V)＝焦耳／庫侖；瓦特(W)＝焦耳／秒；安培(A)＝庫侖／秒；庫侖(C)＝安培×秒。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
