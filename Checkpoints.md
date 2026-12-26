@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.73] - 2026-12-26
+- **新增 4 道錯題收錄（自然／理化／九上：串並聯電路、安培計接法、電流與電子流）**：
+  - 收錄 `q_sci_phys_series_ammeter_polarity_805`（附串聯電路圖，正解 `(C)`）、`q_sci_phys_parallel_bulb_burnout_806`（附並聯電路圖，正解 `(A)`）、`q_sci_phys_current_direction_def_807`（純文字，正解 `(B)`）與 `q_sci_phys_current_vs_electron_flow_808`（純文字，正解 `(D)`）至本週 `2026-12-21` 複習清單（九上 `9a`），皆依原截圖解析精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v761`，`index.html` 同步更新 `sw.js?v=555` 與 `js/data.js?v=763`，`sw.js` 升級為 `miley-pwa-cache-v7.44`。
+
 ## [v7.72] - 2026-12-26
 - **新增 2 道錯題收錄（自然／理化／九上：電流大小與電子數換算）**：
   - 收錄 `q_sci_phys_current_electrons_803`（正解 `0.4 安培`）與 `q_sci_phys_current_electrons_804`（正解 `2×10¹⁸ 個電子`），均為純文字題（`diagramUrl: ""`）並歸入本週 `2026-12-21`（九上 `9a`），依原截圖解析精準照錄。

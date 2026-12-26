@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v760';
+const STORAGE_KEY = 'miley_wrong_questions_v761';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27637,6 +27637,94 @@ const INITIAL_SEED_DATA = [
     "answer": "2×10¹⁸ 個電子",
     "explanation": "電量＝電流×時間＝0.32 安培×1 秒＝0.32 庫侖；∴ 電子數＝0.32 ÷ (1.6×10⁻¹⁹)＝2×10¹⁸ 個電子。",
     "mistakeNote": "💡 易錯筆記：「截面積 0.1 平方公分」是多餘干擾條件！直接算 Q＝I×t 再除以 1.6×10⁻¹⁹ 即可，並記得將 0.2×10¹⁹ 調成 2×10¹⁸。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_series_ammeter_polarity_805",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／串聯電流相等與安培計正負極接法",
+    "errorReason": "觀念不懂",
+    "question": "已知在右圖的電路中，P、Q、R 為 3 個安培計，安培計 P 的電流讀數為 0.5 安培，試問安培計 R 的讀數及其「＋」接頭應接在它的哪一邊？\n\n○ (A) 1.5A，左邊\n○ (B) 1.0A，右邊\n○ (C) 0.5A，左邊\n○ (D) 0.5A，右邊",
+    "answer": "(C) 0.5A，左邊",
+    "explanation": "串聯電路中，任一處的電流均相等，為 0.5A；安培計使用時，其「＋」的接頭必須與靠近電池正極的一端相接，因此「＋」在左邊，故選 (C)。",
+    "mistakeNote": "安培計的「＋」接線柱必須沿導線接到「電池正極」那側（圖中電池長線在左邊，沿左側導線接下來正是 R 的左邊）。",
+    "diagramUrl": "assets/questions/q_sci_phys_series_ammeter_polarity_805.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_parallel_bulb_burnout_806",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／並聯電路獨立運作與燈泡亮度",
+    "errorReason": "觀念不懂",
+    "question": "如右圖，若圖中並聯的兩個燈泡中有一個損壞了，另一個燈泡的亮度有何變化？\n\n○ (A) 亮度不變\n○ (B) 完全不亮\n○ (C) 亮度變暗\n○ (D) 無法判斷",
+    "answer": "(A) 亮度不變",
+    "explanation": "並聯線路各自獨立運作，亮度不變，故選 (A)。",
+    "mistakeNote": "並聯各分支兩端電壓都等於電池電壓，互不影響；其中一顆燈泡燒毀只會讓總電流減小，另一顆燈泡電壓不變、亮度不變。",
+    "diagramUrl": "assets/questions/q_sci_phys_parallel_bulb_burnout_806.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_current_direction_def_807",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／電流方向的定義（正電荷流動方向）",
+    "errorReason": "觀念不懂",
+    "question": "下列何者為電流方向的定義？\n\n○ (A) 負電荷流動的方向\n○ (B) 正電荷流動的方向\n○ (C) 由電量多處流向電量少處的方向\n○ (D) 由電池負極經導線流向正極的方向",
+    "answer": "(B) 正電荷流動的方向",
+    "explanation": "電流方向定義為正電荷的流動方向，與實際的電子流動方向相反，故選 (B)。",
+    "mistakeNote": "「電流」方向＝假想正電荷流動方向（電池正極→負極）；「電子流」才是實際負電荷流動方向（電池負極→正極）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_current_vs_electron_flow_808",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／電流與電子流的等效比較",
+    "errorReason": "觀念不懂",
+    "question": "有關電流與電子流的比較，下列敘述何者正確？\n\n○ (A) 隨著時代演進，科學家最終證實電流即為電子流\n○ (B) 導線通電時出現的是電流，斷電時則回復電子流\n○ (C) 無論通電與否，導線中的電流與電子流同時存在，只是流動方向相反\n○ (D) 通電導線中電子瞬間穿越某一截面時，等同於等量正電荷的反向穿越",
+    "answer": "(D) 通電導線中電子瞬間穿越某一截面時，等同於等量正電荷的反向穿越",
+    "explanation": "(A)(D) 電流是假想的正電荷流動，電子流是實質的電子流動，因電性相反，兩者移動方向相反，但為通路中的等效移動，故「電流」一詞沿用至今；(B)(C) 通電的導線中才會出現有秩序電荷移動，形成電流和電子流。故選(D)。",
+    "mistakeNote": "未通電時導線內自由電子只作雜亂無章的熱運動，沒有「電流」也沒有「電子流」；只有形成通路通電時才會有秩序移動。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
