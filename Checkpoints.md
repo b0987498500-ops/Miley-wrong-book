@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.61] - 2026-12-26
+- **放大寬版模式第一排與第三排字級，並強化左側科目欄展開時的兩段式自適應緊湊縮放**：
+  - 當左側科目欄收合（寬版空間充裕）時，將最上面一排（`.review-header`）字級放大至 `0.86rem`（標題 `1.12rem`）、最下面一排（`.card-top-bar`）放大至 `0.82rem`～`0.86rem` 並擴展水平滿版對齊，視覺更飽滿清晰。
+  - 當左側科目欄展開（`<= 880px` 與 `<= 740px` 雙階 Container Query）時，自動同步縮緊字級、內距與間距，確保兩排按鈕皆整齊收在方框內不超框。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=543` 與 `styles.css?v=299`，`sw.js` 升級為 `miley-pwa-cache-v7.32`。
+
 ## [v7.60] - 2026-12-26
 - **將「上一題／下一題」左右切換鈕移至題卡垂直中央兩側，避免遮擋頂部資訊列**：
   - 將 `.fc-nav-arrow` 由頂部 `top: 18px` 移至左右兩側垂直置中（`top: 50%; transform: translateY(-50%);`）並微調為 `44×48px`、`left/right: 8px`，同時保留題卡兩側 `58px` 內距，使頂部 `.card-top-bar`（`1/6`～`刪本週`）完全不被遮擋、題目文字亦不受影響。
