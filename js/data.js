@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v756';
+const STORAGE_KEY = 'miley_wrong_questions_v757';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27505,6 +27505,50 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 電子由地面經導線流向金屬球",
     "explanation": "只有電子可移動，金屬球中的負電向玻璃棒那一端移動，地球上的電子會經導線進入金屬球，故選 (A)。",
     "mistakeNote": "正電（質子）不會移動！帶正電玻璃棒靠近金屬球並接地時，會吸引地面的「電子」經導線流向金屬球。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_induction_vs_contact_charging_799",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／靜電感應、感應起電與接觸起電比較",
+    "errorReason": "觀念不懂",
+    "question": "有關靜電感應、感應起電及接觸起電的敘述，下列何者錯誤？\n\n○ (A) 帶電體不經接觸，而使其他物體內正、負電荷分離的現象，稱之為靜電感應\n○ (B) 感應起電後，帶電體的電量增加\n○ (C) 接觸起電後，帶電體的電量減少\n○ (D) 接觸起電後，帶電體與被接觸的物體間所帶之電荷電性相同",
+    "answer": "(B) 感應起電後，帶電體的電量增加",
+    "explanation": "感應起電後，帶電體的電量不變，故選 (B)。",
+    "mistakeNote": "感應起電全程未接觸，原帶電體的電量不變，被感應物體帶異性電；接觸起電才會分走原帶電體電量，且兩者帶同性電。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_attract_then_repel_charging_800",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／靜電感應相吸與接觸起電相斥",
+    "errorReason": "觀念不懂",
+    "question": "以絕緣線懸掛一細小的中性導體，並以一帶電導體逐漸接近並接觸中性導體，則兩者之間有什麼現象？\n\n○ (A) 排斥現象\n○ (B) 相吸現象\n○ (C) 先排斥後相吸的現象\n○ (D) 先相吸後排斥的現象",
+    "answer": "(D) 先相吸後排斥的現象",
+    "explanation": "帶電體及導體因靜電感應而相吸，接觸後因帶相同電性而相斥，故選 (D)。",
+    "mistakeNote": "接近時先「靜電感應」使近端帶異性電而「相吸」；接觸瞬間發生「接觸起電」使兩者帶同性電而「相斥」。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
