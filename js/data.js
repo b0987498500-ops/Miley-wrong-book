@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v762';
+const STORAGE_KEY = 'miley_wrong_questions_v763';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27748,6 +27748,72 @@ const INITIAL_SEED_DATA = [
     "explanation": "電壓＝能量差／電量，對應單位的關係式：伏特＝焦耳／庫侖。故選(B)。",
     "mistakeNote": "區分常見電學單位：伏特(V)＝焦耳／庫侖；瓦特(W)＝焦耳／秒；安培(A)＝庫侖／秒；庫侖(C)＝安培×秒。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_battery_bulb_potential_current_810",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／電位高低與電池內外電流方向",
+    "errorReason": "觀念不懂",
+    "question": "右圖中的乾電池接上燈泡而形成通路，則下列敘述何者正確？\n\n○ (A) A 點的電位較 B 點低\n○ (B) C 點的電位較 B 點低\n○ (C) 燈泡中電流的方向由 B 向 A\n○ (D) 電池中電流的方向由 D 向 C",
+    "answer": "(D) 電池中電流的方向由 D 向 C",
+    "explanation": "(A)(B) 電位高低：C＝A＞B＝D；(C) 燈泡中的電流方向由 A 向 B。故選(D)。",
+    "mistakeNote": "外電路電流由正極經燈泡流向負極（C→A→B→D）；但在「電池內部」，電流是由負極流向正極（D→C）才能形成完整迴路！",
+    "diagramUrl": "assets/questions/q_sci_phys_battery_bulb_potential_current_810.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_voltmeter_battery_usage_811",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／伏特計與安培計使用規則比較",
+    "errorReason": "觀念不懂",
+    "question": "關於電壓的相關敘述，下列何者錯誤？\n\n○ (A) 測量電壓的儀器為伏特計\n○ (B) 電池的功用是造成電位差來驅動電子流動\n○ (C) 伏特計使用時，應跨接在待測電路的兩端\n○ (D) 伏特計使用時，不可直接與電池連接",
+    "answer": "(D) 伏特計使用時，不可直接與電池連接",
+    "explanation": "伏特計可直接與電池連接，測量電池的電壓。安培計則不可。故選(D)。",
+    "mistakeNote": "伏特計電阻極大（須並聯），可直接接電池兩端測電壓；安培計電阻極小（須串聯），絕不可直接接電池以免短路燒毀！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_electron_flow_qp_voltage_812",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／電子流方向與電池電壓驅動力",
+    "errorReason": "觀念不懂",
+    "question": "右圖中開關接通時，流經燈泡的電子流方向為何？又驅使電子流的動力源自何者？\n\n○ (A) P→Q；電池的電壓\n○ (B) Q→P；電池的電壓\n○ (C) P→Q；燈泡的電壓\n○ (D) Q→P；燈泡的電壓",
+    "answer": "(B) Q→P；電池的電壓",
+    "explanation": "電子流由電池負極經導線流向正極，流經燈泡方向：Q→P，其驅動力來自電池的電壓。故選(B)。",
+    "mistakeNote": "先看清電池正負極（左邊「－」、右邊「＋」），電子流從「－」極出發經 Q→燈泡→P→「＋」極，動力來源是電池提供的電壓（電位差）。",
+    "diagramUrl": "assets/questions/q_sci_phys_electron_flow_qp_voltage_812.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
     "isMastered": false,
