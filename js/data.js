@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v755';
+const STORAGE_KEY = 'miley_wrong_questions_v756';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27483,6 +27483,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 絲絹得到電子，故帶負電",
     "explanation": "物體會帶電，皆因電子的轉移所致。故選(A)。",
     "mistakeNote": "原子核內的質子不會移動！摩擦起電只會發生「電子」轉移：得到電子帶負電、失去電子帶正電。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_electrostatic_induction_grounding_798",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／靜電感應與感應起電（接地電子流向）",
+    "errorReason": "觀念不懂",
+    "question": "將帶正電的玻璃棒接近一金屬球，再以導線連接金屬球與地面，則有何變化？\n\n○ (A) 電子由地面經導線流向金屬球\n○ (B) 電子由金屬球經導線流向地面\n○ (C) 質子由地面經導線流向金屬球\n○ (D) 質子由金屬球流入地面",
+    "answer": "(A) 電子由地面經導線流向金屬球",
+    "explanation": "只有電子可移動，金屬球中的負電向玻璃棒那一端移動，地球上的電子會經導線進入金屬球，故選 (A)。",
+    "mistakeNote": "正電（質子）不會移動！帶正電玻璃棒靠近金屬球並接地時，會吸引地面的「電子」經導線流向金屬球。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
