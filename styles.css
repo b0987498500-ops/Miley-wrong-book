@@ -8925,6 +8925,7 @@ body.light-theme .btn-sidebar-install:hover {
 
 /* 中間圖片檢視區（解除高度限制，100% 隨視窗拉大拉小同步動態縮放！） */
 .pip-body {
+  position: relative;
   flex: 1;
   min-height: 0;
   min-width: 0;
@@ -8936,6 +8937,26 @@ body.light-theme .btn-sidebar-install:hover {
   justify-content: center;
   cursor: grab;
   overflow: hidden;
+}
+
+.pip-scratch-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 6;
+  background: transparent !important;
+  pointer-events: none;
+  touch-action: none;
+}
+
+body.scratchpad-drawing-active .pip-scratch-canvas {
+  pointer-events: auto;
+  cursor: crosshair;
+}
+
+body.scratchpad-drawing-active.scratchpad-erasing-active .pip-scratch-canvas {
+  cursor: cell;
 }
 
 .floating-diagram-pip.is-dragging .pip-body {

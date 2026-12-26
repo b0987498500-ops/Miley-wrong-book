@@ -2493,7 +2493,10 @@ window.ReviewModule = {
 
     this.scratchCanvas = canvas;
     this.scratchCtx = canvas.getContext('2d', { willReadFrequently: true });
-    this.scratchMode = 'pen'; // 'pen' | 'eraser'
+    const pipCanvas = document.getElementById('pip-scratch-canvas');
+    this.pipScratchCanvas = pipCanvas || null;
+    this.pipScratchCtx = pipCanvas ? pipCanvas.getContext('2d', { willReadFrequently: true }) : null;
+    this.scratchMode = 'pen'; // 'pen' | 'eraser' | 'cursor'
 
     const self = this;
     let drawing = false;
@@ -2514,6 +2517,10 @@ window.ReviewModule = {
       if (eraserBtn) eraserBtn.classList.remove('active');
       if (flashcard) flashcard.classList.remove('scratchpad-cursor-mode');
       canvas.classList.remove('scratchpad-erasing-active');
+      document.body.classList.remove('scratchpad-erasing-active');
+      if (flashcard && flashcard.classList.contains('scratchpad-active')) {
+        document.body.classList.add('scratchpad-drawing-active');
+      }
       self.scratchMode = 'pen';
     };
 
@@ -2523,7 +2530,6 @@ window.ReviewModule = {
         e.stopPropagation();
         if (self.scratchMode === 'cursor') {
           activatePenMode();
-          // Restore active color highlight
           const matchDot = Array.from(colorDots).find(d => d.dataset.color === self.scratchColor);
           (matchDot || colorDots[0])?.classList.add('active');
           self.showToast('✏️ 已切換回畫筆模式');
@@ -2531,10 +2537,11 @@ window.ReviewModule = {
           colorDots.forEach(d => d.classList.remove('active'));
           if (eraserBtn) eraserBtn.classList.remove('active');
           canvas.classList.remove('scratchpad-erasing-active');
+          document.body.classList.remove('scratchpad-drawing-active', 'scratchpad-erasing-active');
           cursorBtn.classList.add('active');
           if (flashcard) flashcard.classList.add('scratchpad-cursor-mode');
           self.scratchMode = 'cursor';
-          self.showToast('🖱️ 滑鼠模式：可直接點擊畫面按鈕，草稿筆跡會保留');
+          self.showToast('🖱️ 滑鼠模式：可點擊按鈕、拖曳或縮放題目附圖');
         }
       });
     }
@@ -2550,6 +2557,7 @@ window.ReviewModule = {
         eraserBtn.classList.add('active');
         self.scratchMode = 'eraser';
         canvas.classList.add('scratchpad-erasing-active');
+        document.body.classList.add('scratchpad-drawing-active', 'scratchpad-erasing-active');
       });
     }
 
@@ -2679,6 +2687,80 @@ window.ReviewModule = {
     canvas.ontouchstart = startDraw;
     canvas.ontouchend = stopDraw;
     canvas.ontouchmove = draw;
+
+    // Bind drawing events for Floating Diagram PiP Canvas (#pip-scratch-canvas)
+    if (pipCanvas && this.pipScratchCtx && !pipCanvas._drawBound) {
+      pipCanvas._drawBound = true;
+      let pipDrawing = false;
+
+      const getPipCoords = (e) => {
+        const rect = pipCanvas.getBoundingClientRect();
+        const scaleX = rect.width ? (pipCanvas.width / rect.width) : 1;
+        const scaleY = rect.height ? (pipCanvas.height / rect.height) : 1;
+        return {
+          x: (e.clientX - rect.left) * scaleX,
+          y: (e.clientY - rect.top) * scaleY
+        };
+      };
+
+      const applyPipStyle = () => {
+        const ctx = self.pipScratchCtx;
+        if (self.scratchMode === 'eraser') {
+          ctx.globalCompositeOperation = 'destination-out';
+          ctx.lineWidth = Math.max(16, self.scratchSize * 3.5);
+        } else {
+          ctx.globalCompositeOperation = 'source-over';
+          ctx.lineWidth = self.scratchSize;
+          ctx.strokeStyle = self.scratchColor;
+        }
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+      };
+
+      pipCanvas.addEventListener('pointerdown', (e) => {
+        if (self.scratchMode === 'cursor') return;
+        if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
+        if (e.cancelable) e.preventDefault();
+        e.stopPropagation();
+        if (pipCanvas.width === 0 || pipCanvas.height === 0) {
+          self.resizePipCanvas();
+        }
+        pipDrawing = true;
+        self.saveScratchState('pip');
+        if (typeof pipCanvas.setPointerCapture === 'function' && e.pointerId !== undefined) {
+          try { pipCanvas.setPointerCapture(e.pointerId); } catch (err) {}
+        }
+        const pos = getPipCoords(e);
+        applyPipStyle();
+        self.pipScratchCtx.beginPath();
+        self.pipScratchCtx.moveTo(pos.x, pos.y);
+        self.pipScratchCtx.lineTo(pos.x + 0.01, pos.y + 0.01);
+        self.pipScratchCtx.stroke();
+        self.pipScratchCtx.beginPath();
+        self.pipScratchCtx.moveTo(pos.x, pos.y);
+      });
+
+      pipCanvas.addEventListener('pointermove', (e) => {
+        if (!pipDrawing) return;
+        if (e.cancelable) e.preventDefault();
+        e.stopPropagation();
+        const pos = getPipCoords(e);
+        applyPipStyle();
+        self.pipScratchCtx.lineTo(pos.x, pos.y);
+        self.pipScratchCtx.stroke();
+        self.pipScratchCtx.beginPath();
+        self.pipScratchCtx.moveTo(pos.x, pos.y);
+      });
+
+      const stopPipDraw = (e) => {
+        if (!pipDrawing) return;
+        if (e) e.stopPropagation();
+        pipDrawing = false;
+        self.pipScratchCtx.beginPath();
+      };
+      pipCanvas.addEventListener('pointerup', stopPipDraw);
+      pipCanvas.addEventListener('pointercancel', stopPipDraw);
+    }
   },
 
   resizeCanvas: function() {
@@ -2706,6 +2788,30 @@ window.ReviewModule = {
     }
   },
 
+  resizePipCanvas: function() {
+    const pipCanvas = this.pipScratchCanvas || document.getElementById('pip-scratch-canvas');
+    const pipBody = document.getElementById('pip-diagram-body');
+    if (!pipCanvas || !pipBody) return;
+    const w = Math.round(pipBody.clientWidth || 0);
+    const h = Math.round(pipBody.clientHeight || 0);
+    if (w <= 0 || h <= 0) return;
+    if (pipCanvas.width !== w || pipCanvas.height !== h) {
+      let offscreen = null;
+      if (pipCanvas.width > 0 && pipCanvas.height > 0) {
+        offscreen = document.createElement('canvas');
+        offscreen.width = pipCanvas.width;
+        offscreen.height = pipCanvas.height;
+        const octx = offscreen.getContext('2d');
+        if (octx) octx.drawImage(pipCanvas, 0, 0);
+      }
+      pipCanvas.width = w;
+      pipCanvas.height = h;
+      if (offscreen && this.pipScratchCtx) {
+        this.pipScratchCtx.drawImage(offscreen, 0, 0, w, h);
+      }
+    }
+  },
+
   openScratchpad: function() {
     const overlay = document.getElementById('scratchpad-overlay');
     const flashcard = document.getElementById('main-flashcard');
@@ -2714,10 +2820,13 @@ window.ReviewModule = {
     overlay.classList.remove('hidden');
     flashcard.classList.add('scratchpad-active');
     flashcard.classList.remove('scratchpad-cursor-mode');
+    document.body.classList.add('scratchpad-drawing-active');
+    document.body.classList.remove('scratchpad-erasing-active');
     this.scratchMode = 'pen';
     document.getElementById('scratch-cursor-btn')?.classList.remove('active');
     document.getElementById('scratch-eraser-btn')?.classList.remove('active');
     this.resizeCanvas();
+    this.resizePipCanvas();
 
     if (!this._hasResizeListener) {
       this._hasResizeListener = true;
@@ -2732,6 +2841,13 @@ window.ReviewModule = {
           }
         });
         this._flashcardResizeObserver.observe(flashcard);
+        const pipBody = document.getElementById('pip-diagram-body');
+        if (pipBody) {
+          this._pipBodyResizeObserver = new ResizeObserver(() => {
+            self.resizePipCanvas();
+          });
+          this._pipBodyResizeObserver.observe(pipBody);
+        }
       }
     }
 
@@ -2752,9 +2868,12 @@ window.ReviewModule = {
     const flashcard = document.getElementById('main-flashcard');
     const canvas = this.scratchCanvas || document.getElementById('scratchpad-canvas');
 
-    // 1. 完全清除當前畫布上的所有草稿筆劃與繪圖步驟，還原乾淨原始畫面
+    // 1. 完全清除當前畫布（含題目附圖畫布）上的所有草稿筆劃與繪圖步驟，還原乾淨原始畫面
     if (canvas && this.scratchCtx) {
       this.scratchCtx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+    if (this.pipScratchCanvas && this.pipScratchCtx) {
+      this.pipScratchCtx.clearRect(0, 0, this.pipScratchCanvas.width, this.pipScratchCanvas.height);
     }
     this.scratchHistory = [];
     this.scratchRedoHistory = [];
@@ -2773,6 +2892,7 @@ window.ReviewModule = {
     // 4. 重設橡皮擦與滑鼠模式狀態
     if (flashcard) flashcard.classList.remove('scratchpad-cursor-mode');
     if (canvas) canvas.classList.remove('scratchpad-erasing-active');
+    document.body.classList.remove('scratchpad-drawing-active', 'scratchpad-erasing-active');
     document.getElementById('scratch-eraser-btn')?.classList.remove('active');
     document.getElementById('scratch-cursor-btn')?.classList.remove('active');
     this.scratchMode = 'pen';
@@ -2783,19 +2903,25 @@ window.ReviewModule = {
   clearScratchpad: function() {
     if (this.scratchCanvas && this.scratchCtx) {
       this.scratchCtx.clearRect(0, 0, this.scratchCanvas.width, this.scratchCanvas.height);
-      const q = this.activeQuestions && this.activeQuestions[this.currentIndex];
-      if (q && q.id && this.savedScratchMap) {
-        delete this.savedScratchMap[q.id];
-      }
-      this.scratchHistory = [];
-      this.scratchRedoHistory = [];
     }
+    if (this.pipScratchCanvas && this.pipScratchCtx) {
+      this.pipScratchCtx.clearRect(0, 0, this.pipScratchCanvas.width, this.pipScratchCanvas.height);
+    }
+    const q = this.activeQuestions && this.activeQuestions[this.currentIndex];
+    if (q && q.id && this.savedScratchMap) {
+      delete this.savedScratchMap[q.id];
+    }
+    this.scratchHistory = [];
+    this.scratchRedoHistory = [];
   },
 
-  saveScratchState: function() {
-    if (!this.scratchCtx) return;
+  saveScratchState: function(target = 'main') {
+    const isPip = target === 'pip';
+    const c = isPip ? this.pipScratchCanvas : this.scratchCanvas;
+    const ctx = isPip ? this.pipScratchCtx : this.scratchCtx;
+    if (!ctx || !c || c.width === 0 || c.height === 0) return;
     try {
-      this.scratchHistory.push(this.scratchCtx.getImageData(0, 0, this.scratchCanvas.width, this.scratchCanvas.height));
+      this.scratchHistory.push({ target: isPip ? 'pip' : 'main', data: ctx.getImageData(0, 0, c.width, c.height) });
       if (this.scratchHistory.length > 20) this.scratchHistory.shift();
       this.scratchRedoHistory = [];
     } catch(e) {
@@ -2804,31 +2930,37 @@ window.ReviewModule = {
   },
 
   undoScratchpad: function() {
-    if (!this.scratchCtx || !this.scratchCanvas || !this.scratchHistory || this.scratchHistory.length === 0) return;
+    if (!this.scratchHistory || this.scratchHistory.length === 0) return;
+    const entry = this.scratchHistory.pop();
+    if (!entry) return;
+    const isPip = entry.target === 'pip';
+    const c = isPip ? this.pipScratchCanvas : this.scratchCanvas;
+    const ctx = isPip ? this.pipScratchCtx : this.scratchCtx;
+    if (!c || !ctx) return;
     try {
-      this.scratchRedoHistory.push(this.scratchCtx.getImageData(0, 0, this.scratchCanvas.width, this.scratchCanvas.height));
+      this.scratchRedoHistory.push({ target: entry.target, data: ctx.getImageData(0, 0, c.width, c.height) });
       if (this.scratchRedoHistory.length > 20) this.scratchRedoHistory.shift();
     } catch(e) {}
-    const prevState = this.scratchHistory.pop();
-    if (prevState) {
-      this.scratchCtx.clearRect(0, 0, this.scratchCanvas.width, this.scratchCanvas.height);
-      this.scratchCtx.putImageData(prevState, 0, 0);
-      this.saveCurrentQuestionScratchState();
-    }
+    ctx.clearRect(0, 0, c.width, c.height);
+    if (entry.data) ctx.putImageData(entry.data, 0, 0);
+    if (!isPip) this.saveCurrentQuestionScratchState();
   },
 
   redoScratchpad: function() {
-    if (!this.scratchCtx || !this.scratchCanvas || !this.scratchRedoHistory || this.scratchRedoHistory.length === 0) return;
+    if (!this.scratchRedoHistory || this.scratchRedoHistory.length === 0) return;
+    const entry = this.scratchRedoHistory.pop();
+    if (!entry) return;
+    const isPip = entry.target === 'pip';
+    const c = isPip ? this.pipScratchCanvas : this.scratchCanvas;
+    const ctx = isPip ? this.pipScratchCtx : this.scratchCtx;
+    if (!c || !ctx) return;
     try {
-      this.scratchHistory.push(this.scratchCtx.getImageData(0, 0, this.scratchCanvas.width, this.scratchCanvas.height));
+      this.scratchHistory.push({ target: entry.target, data: ctx.getImageData(0, 0, c.width, c.height) });
       if (this.scratchHistory.length > 20) this.scratchHistory.shift();
     } catch(e) {}
-    const nextState = this.scratchRedoHistory.pop();
-    if (nextState) {
-      this.scratchCtx.clearRect(0, 0, this.scratchCanvas.width, this.scratchCanvas.height);
-      this.scratchCtx.putImageData(nextState, 0, 0);
-      this.saveCurrentQuestionScratchState();
-    }
+    ctx.clearRect(0, 0, c.width, c.height);
+    if (entry.data) ctx.putImageData(entry.data, 0, 0);
+    if (!isPip) this.saveCurrentQuestionScratchState();
   },
 
   /* ==================== SIMILAR QUESTION INTERACTIVE CHALLENGE MODULE ==================== */
@@ -3736,6 +3868,7 @@ window.ReviewModule = {
 
     pipEl.addEventListener('pointerdown', (e) => {
       if (e.button !== undefined && e.button !== 0) return;
+      if (e.target.closest('#pip-scratch-canvas') && document.body.classList.contains('scratchpad-drawing-active')) return;
 
       const handleEl = e.target.closest('.pip-resize-handle');
       startClientX = e.clientX;
@@ -4154,6 +4287,9 @@ window.ReviewModule = {
 
     const isNewQuestion = (this._pipCurrentQuestionId !== q.id);
     if (isNewQuestion) {
+      if (this.pipScratchCanvas && this.pipScratchCtx) {
+        this.pipScratchCtx.clearRect(0, 0, this.pipScratchCanvas.width, this.pipScratchCanvas.height);
+      }
       this._pipCurrentQuestionId = q.id;
       this._pipIsCollapsed = false;
       this._pipExpandedAnchor = null;

@@ -4,6 +4,13 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.63] - 2026-12-26
+- **懸浮「題目附圖」視窗支援草稿畫筆直接塗鴉標記，切換滑鼠模式即可拖曳／縮放**：
+  - 於 `#floating-diagram-pip` 附圖檢視區內新增透明繪圖畫布 `#pip-scratch-canvas`。
+  - 開啟草稿（畫筆或擦除模式）時，可直接在懸浮題目附圖上畫記號、並與主畫布共用「上一筆／下一筆／清空／關閉」操作。
+  - 切換為「🖱️ 滑鼠」模式或關閉草稿後，畫筆記號仍保留在附圖上，且可正常拖曳移動或拉動邊角縮放附圖視窗（縮放時筆跡亦等比例跟隨）。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=545`、`styles.css?v=300`、`js/modules/review.js?v=242`，`sw.js` 升級為 `miley-pwa-cache-v7.34`。
+
 ## [v7.62] - 2026-12-26
 - **修復點擊答案展開解析後，草稿筆跡往下位移／拉伸的問題**：
   - 為 `#main-flashcard` 加上 `ResizeObserver` 監聽卡片高度變化（例如作答後展開結果橫幅與詳解區塊），即時同步呼叫 `resizeCanvas()` 重新對齊畫布點陣尺寸，避免 CSS `height: 100%` 將舊畫布往下拉伸導致筆跡跑位。
