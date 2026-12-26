@@ -2657,6 +2657,7 @@ window.ReviewModule = {
         drawing = false;
         self.scratchCtx.beginPath();
         self.saveCurrentQuestionScratchState();
+        self.syncMainDiagramToPip();
       }
     };
 
@@ -2757,6 +2758,7 @@ window.ReviewModule = {
         if (e) e.stopPropagation();
         pipDrawing = false;
         self.pipScratchCtx.beginPath();
+        self.syncPipDiagramToMain();
       };
       pipCanvas.addEventListener('pointerup', stopPipDraw);
       pipCanvas.addEventListener('pointercancel', stopPipDraw);
@@ -2810,6 +2812,90 @@ window.ReviewModule = {
         this.pipScratchCtx.drawImage(offscreen, 0, 0, w, h);
       }
     }
+    this.syncMainDiagramToPip();
+  },
+
+  _getMainAndPipDiagramRects: function() {
+    const mainCanvas = this.scratchCanvas || document.getElementById('scratchpad-canvas');
+    const mainImg = document.getElementById('fc-diagram-img');
+    const mainContainer = document.getElementById('fc-diagram-container');
+    const pipCanvas = this.pipScratchCanvas || document.getElementById('pip-scratch-canvas');
+    const pipImg = document.getElementById('pip-diagram-img');
+    const pipEl = document.getElementById('floating-diagram-pip');
+
+    if (!mainCanvas || !mainImg || !mainContainer || mainContainer.classList.contains('hidden')) return null;
+    if (!pipCanvas || !pipImg || !pipEl || pipEl.classList.contains('hidden')) return null;
+    if (mainCanvas.width === 0 || mainCanvas.height === 0 || pipCanvas.width === 0 || pipCanvas.height === 0) return null;
+
+    const mainRect = mainCanvas.getBoundingClientRect();
+    const imgRect = mainImg.getBoundingClientRect();
+    const bodyRect = pipCanvas.getBoundingClientRect();
+    const pImgRect = pipImg.getBoundingClientRect();
+    if (!mainRect.width || !mainRect.height || !imgRect.width || !imgRect.height || !bodyRect.width || !bodyRect.height || !pImgRect.width || !pImgRect.height) {
+      return null;
+    }
+
+    const mScaleX = mainCanvas.width / mainRect.width;
+    const mScaleY = mainCanvas.height / mainRect.height;
+    const sx = (imgRect.left - mainRect.left) * mScaleX;
+    const sy = (imgRect.top - mainRect.top) * mScaleY;
+    const sw = imgRect.width * mScaleX;
+    const sh = imgRect.height * mScaleY;
+
+    let dx = pImgRect.left - bodyRect.left;
+    let dy = pImgRect.top - bodyRect.top;
+    let dw = pImgRect.width;
+    let dh = pImgRect.height;
+    if (pipImg.naturalWidth && pipImg.naturalHeight) {
+      const boxRatio = pImgRect.width / pImgRect.height;
+      const natRatio = pipImg.naturalWidth / pipImg.naturalHeight;
+      if (natRatio > boxRatio) {
+        dh = pImgRect.width / natRatio;
+        dy += (pImgRect.height - dh) / 2;
+      } else {
+        dw = pImgRect.height * natRatio;
+        dx += (pImgRect.width - dw) / 2;
+      }
+    }
+
+    const pScaleX = pipCanvas.width / bodyRect.width;
+    const pScaleY = pipCanvas.height / bodyRect.height;
+    return {
+      mainCanvas,
+      pipCanvas,
+      sx, sy, sw, sh,
+      dx: dx * pScaleX,
+      dy: dy * pScaleY,
+      dw: dw * pScaleX,
+      dh: dh * pScaleY
+    };
+  },
+
+  syncMainDiagramToPip: function() {
+    if (!this.pipScratchCtx) return;
+    const r = this._getMainAndPipDiagramRects();
+    if (!r || r.sw <= 0 || r.sh <= 0 || r.dw <= 0 || r.dh <= 0) return;
+    this.pipScratchCtx.clearRect(0, 0, r.pipCanvas.width, r.pipCanvas.height);
+    try {
+      this.pipScratchCtx.save();
+      this.pipScratchCtx.globalCompositeOperation = 'source-over';
+      this.pipScratchCtx.drawImage(r.mainCanvas, r.sx, r.sy, r.sw, r.sh, r.dx, r.dy, r.dw, r.dh);
+      this.pipScratchCtx.restore();
+    } catch (e) {}
+  },
+
+  syncPipDiagramToMain: function() {
+    if (!this.scratchCtx) return;
+    const r = this._getMainAndPipDiagramRects();
+    if (!r || r.sw <= 0 || r.sh <= 0 || r.dw <= 0 || r.dh <= 0) return;
+    try {
+      this.scratchCtx.save();
+      this.scratchCtx.globalCompositeOperation = 'source-over';
+      this.scratchCtx.clearRect(r.sx, r.sy, r.sw, r.sh);
+      this.scratchCtx.drawImage(r.pipCanvas, r.dx, r.dy, r.dw, r.dh, r.sx, r.sy, r.sw, r.sh);
+      this.scratchCtx.restore();
+      this.saveCurrentQuestionScratchState();
+    } catch (e) {}
   },
 
   openScratchpad: function() {
@@ -2943,7 +3029,7 @@ window.ReviewModule = {
     } catch(e) {}
     ctx.clearRect(0, 0, c.width, c.height);
     if (entry.data) ctx.putImageData(entry.data, 0, 0);
-    if (!isPip) this.saveCurrentQuestionScratchState();
+    if (!isPip) { this.saveCurrentQuestionScratchState(); this.syncMainDiagramToPip(); } else { this.syncPipDiagramToMain(); }
   },
 
   redoScratchpad: function() {
@@ -2960,7 +3046,7 @@ window.ReviewModule = {
     } catch(e) {}
     ctx.clearRect(0, 0, c.width, c.height);
     if (entry.data) ctx.putImageData(entry.data, 0, 0);
-    if (!isPip) this.saveCurrentQuestionScratchState();
+    if (!isPip) { this.saveCurrentQuestionScratchState(); this.syncMainDiagramToPip(); } else { this.syncPipDiagramToMain(); }
   },
 
   /* ==================== SIMILAR QUESTION INTERACTIVE CHALLENGE MODULE ==================== */
@@ -4303,6 +4389,9 @@ window.ReviewModule = {
     if (this._pipIsVisible && !this._pipIsCollapsed) {
       this.applyPipSize();
       this.clampPipToViewport();
+      requestAnimationFrame(() => {
+        this.resizePipCanvas();
+      });
     }
 
     this.updateFloatingDiagramVisibility();

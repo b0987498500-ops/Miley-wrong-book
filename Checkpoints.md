@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.64] - 2026-12-26
+- **主題卡附圖與懸浮「題目附圖」小窗筆跡雙向即時同步**：
+  - 新增 `syncMainDiagramToPip()` 與 `syncPipDiagramToMain()`，當使用者在主題卡的題目圖片上畫記號後，往下捲動頁面展開右上角懸浮小圖時，小圖上會自動保留並等比例顯示所有原本畫好的記號，無須重畫。
+  - 在懸浮小圖上直接補畫或擦除的記號，亦會同步回主畫布；上一筆／下一筆皆保持雙向同步。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=546` 與 `js/modules/review.js?v=243`，`sw.js` 升級為 `miley-pwa-cache-v7.35`。
+
 ## [v7.63] - 2026-12-26
 - **懸浮「題目附圖」視窗支援草稿畫筆直接塗鴉標記，切換滑鼠模式即可拖曳／縮放**：
   - 於 `#floating-diagram-pip` 附圖檢視區內新增透明繪圖畫布 `#pip-scratch-canvas`。
