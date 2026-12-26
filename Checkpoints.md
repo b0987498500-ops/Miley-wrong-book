@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.60] - 2026-12-26
+- **將「上一題／下一題」左右切換鈕移至題卡垂直中央兩側，避免遮擋頂部資訊列**：
+  - 將 `.fc-nav-arrow` 由頂部 `top: 18px` 移至左右兩側垂直置中（`top: 50%; transform: translateY(-50%);`）並微調為 `44×48px`、`left/right: 8px`，同時保留題卡兩側 `58px` 內距，使頂部 `.card-top-bar`（`1/6`～`刪本週`）完全不被遮擋、題目文字亦不受影響。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=542` 與 `styles.css?v=298`，`sw.js` 升級為 `miley-pwa-cache-v7.31`。
+
 ## [v7.59] - 2026-12-25
 - **精準修復草稿「上一筆」連刪兩筆問題，並修正 `zoom: 1.25` 下拖曳偏移問題**：
   - 修正 `scratchHistory` 僅於落筆前儲存「前一刻畫面」且載入／清空時不再多存重複空白快照，確保每次點擊「上一筆」精準退回剛好 1 筆、「下一筆」精準前進 1 筆。
