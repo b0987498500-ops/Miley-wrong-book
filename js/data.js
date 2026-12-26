@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v757';
+const STORAGE_KEY = 'miley_wrong_questions_v758';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27549,6 +27549,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 先相吸後排斥的現象",
     "explanation": "帶電體及導體因靜電感應而相吸，接觸後因帶相同電性而相斥，故選 (D)。",
     "mistakeNote": "接近時先「靜電感應」使近端帶異性電而「相吸」；接觸瞬間發生「接觸起電」使兩者帶同性電而「相斥」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_coulomb_repulsion_force_801",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／庫侖靜電力（電量乘積與距離平方反比）",
+    "errorReason": "審題不清",
+    "question": "下列哪一選項中的甲、乙帶電體間具有最大的排斥力？\n\n○ (A) 甲帶電量＋5 庫侖，乙帶電量＋5 庫侖，且兩者相距 2 公尺\n○ (B) 甲帶電量＋10 庫侖，乙帶電量－5 庫侖，且兩者相距 2 公尺\n○ (C) 甲帶電量－10 庫侖，乙帶電量－10 庫侖，且兩者相距 1 公尺\n○ (D) 甲帶電量＋20 庫侖，乙帶電量－10 庫侖，且兩者相距 1 公尺",
+    "answer": "(C) 甲帶電量－10 庫侖，乙帶電量－10 庫侖，且兩者相距 1 公尺",
+    "explanation": "庫侖作用力與兩電量乘積成正比，與距離平方成反比；(B)(D)為相吸的力，故選 (C)。",
+    "mistakeNote": "題目問「排斥力」，必須先淘汰異性相吸的 (B)(D)！別被 (D) 較大的電量乘積騙了。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",

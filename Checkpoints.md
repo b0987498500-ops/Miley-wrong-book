@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.70] - 2026-12-26
+- **新增錯題收錄（自然／理化／九上：庫侖靜電力與排斥力比較）**：
+  - 收錄 `q_sci_phys_coulomb_repulsion_force_801`（純文字題，不放截圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(C)`，依原截圖附帶解析一句話精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v758`，`index.html` 同步更新 `sw.js?v=552` 與 `js/data.js?v=760`，`sw.js` 升級為 `miley-pwa-cache-v7.41`。
+
 ## [v7.69] - 2026-12-26
 - **新增 2 道錯題收錄（自然／理化／九上：靜電感應與接觸起電）**：
   - 收錄 `q_sci_phys_induction_vs_contact_charging_799`（正解 `(B)`）與 `q_sci_phys_attract_then_repel_charging_800`（正解 `(D)`），均為純文字題（`diagramUrl: ""`）並歸入本週 `2026-12-21`（九上 `9a`），依原截圖附帶解析一句話精準照錄。
