@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v753';
+const STORAGE_KEY = 'miley_wrong_questions_v754';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27440,6 +27440,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A) 錯誤：美元換更多臺幣，為臺幣貶值。\n(B) 錯誤：港幣換較少臺幣，為港幣貶值。\n(C) 正確：日圓換更多臺幣，為日幣升值。\n(D) 錯誤：澳幣換更多臺幣，應為澳幣升值。",
     "mistakeNote": "表列「1 單位外幣＝X 元新臺幣」時，數字變大代表「外幣升值、臺幣貶值」；數字變小代表「外幣貶值、臺幣升值」。",
     "diagramUrl": "assets/questions/q_soc_civ_exchange_rate_table_795.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_elementary_charge_multiple_796",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／基本電荷與電量量子化（1.6×10⁻¹⁹ 庫侖整數倍）",
+    "errorReason": "觀念不懂",
+    "question": "下列所列的帶電量何者是不合理的？\n\n○ (A) －2.3 庫侖\n○ (B) 3.0 × 10⁻¹⁹ 庫侖\n○ (C) 101 個基本電荷\n○ (D) 23 個基本電荷",
+    "answer": "(B) 3.0 × 10⁻¹⁹ 庫侖",
+    "explanation": "1 個基本電荷＝1.6 × 10⁻¹⁹ 庫侖，電量應為此數的整數倍，故選 (B)。",
+    "mistakeNote": "任何帶電體的電量都必須是 1 個基本電荷（1.6×10⁻¹⁹ 庫侖）的整數倍；－2.3 庫侖數量級遠大於 10⁻¹⁹，可視為整數倍。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
     "isMastered": false,
