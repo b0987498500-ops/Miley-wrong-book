@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v759';
+const STORAGE_KEY = 'miley_wrong_questions_v760';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27594,6 +27594,50 @@ const INITIAL_SEED_DATA = [
     "explanation": "A 靠近時，B 感應帶負電，C 感應帶正電；接地後，C 不帶電，B 仍帶負電；將 C 移走，故 C 不帶電，而 B 帶負電，故選 (C)。",
     "mistakeNote": "用手觸摸 C 球（接地）時，地球電子會流入把遠端 C 球的正電中和掉，使 C 變成不帶電；近端 B 球則因 A 球正電吸引而保留負電。",
     "diagramUrl": "assets/questions/q_sci_phys_three_spheres_induction_802.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_current_electrons_803",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／電流大小計算（電子數與時間換算）",
+    "errorReason": "觀念不懂",
+    "question": "在一電路中，若每分鐘有 1.5×10²⁰ 個電子通過電池的正極，則電路中的電流為多少安培？（1 個電子之電量＝1.6×10⁻¹⁹ 庫侖）",
+    "answer": "0.4 安培",
+    "explanation": "1.6×10⁻¹⁹ × 1.5×10²⁰＝24 庫侖，24 庫侖 ÷ 60 秒＝0.4 安培。",
+    "mistakeNote": "💡 易錯筆記：計算電流 I＝Q÷t 時，時間單位一定要把「分鐘」換成「60 秒」，千萬別直接拿 24 當作安培數！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_current_electrons_804",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-26",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／電流與通過導線橫截面電子數計算",
+    "errorReason": "觀念不懂",
+    "question": "有一截面積為 0.1 平方公分的導線，通過 0.32 安培的電流，已知一個電子的電量為 1.6×10⁻¹⁹ 庫侖，則一秒鐘內通過該導線橫截面的電子數量為多少個？",
+    "answer": "2×10¹⁸ 個電子",
+    "explanation": "電量＝電流×時間＝0.32 安培×1 秒＝0.32 庫侖；∴ 電子數＝0.32 ÷ (1.6×10⁻¹⁹)＝2×10¹⁸ 個電子。",
+    "mistakeNote": "💡 易錯筆記：「截面積 0.1 平方公分」是多餘干擾條件！直接算 Q＝I×t 再除以 1.6×10⁻¹⁹ 即可，並記得將 0.2×10¹⁹ 調成 2×10¹⁸。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
     "isMastered": false,

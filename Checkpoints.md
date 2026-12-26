@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.72] - 2026-12-26
+- **新增 2 道錯題收錄（自然／理化／九上：電流大小與電子數換算）**：
+  - 收錄 `q_sci_phys_current_electrons_803`（正解 `0.4 安培`）與 `q_sci_phys_current_electrons_804`（正解 `2×10¹⁸ 個電子`），均為純文字題（`diagramUrl: ""`）並歸入本週 `2026-12-21`（九上 `9a`），依原截圖解析精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v760`，`index.html` 同步更新 `sw.js?v=554` 與 `js/data.js?v=762`，`sw.js` 升級為 `miley-pwa-cache-v7.43`。
+
 ## [v7.71] - 2026-12-26
 - **新增錯題收錄（自然／理化／九上：三金屬球靜電感應與接地）**：
   - 收錄 `q_sci_phys_three_spheres_induction_802`（附裁切乾淨之金屬球 A、B、C 示意圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(C) 負、不帶電`，依原截圖解析精準照錄。
