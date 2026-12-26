@@ -2724,6 +2724,15 @@ window.ReviewModule = {
       window.addEventListener('resize', () => {
         this.resizeCanvas();
       });
+      if (typeof ResizeObserver !== 'undefined') {
+        const self = this;
+        this._flashcardResizeObserver = new ResizeObserver(() => {
+          if (flashcard.classList.contains('scratchpad-active')) {
+            self.resizeCanvas();
+          }
+        });
+        this._flashcardResizeObserver.observe(flashcard);
+      }
     }
 
     if (document.body.classList.contains('light-theme')) {
@@ -2802,6 +2811,7 @@ window.ReviewModule = {
     } catch(e) {}
     const prevState = this.scratchHistory.pop();
     if (prevState) {
+      this.scratchCtx.clearRect(0, 0, this.scratchCanvas.width, this.scratchCanvas.height);
       this.scratchCtx.putImageData(prevState, 0, 0);
       this.saveCurrentQuestionScratchState();
     }
@@ -2815,6 +2825,7 @@ window.ReviewModule = {
     } catch(e) {}
     const nextState = this.scratchRedoHistory.pop();
     if (nextState) {
+      this.scratchCtx.clearRect(0, 0, this.scratchCanvas.width, this.scratchCanvas.height);
       this.scratchCtx.putImageData(nextState, 0, 0);
       this.saveCurrentQuestionScratchState();
     }

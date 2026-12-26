@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.62] - 2026-12-26
+- **修復點擊答案展開解析後，草稿筆跡往下位移／拉伸的問題**：
+  - 為 `#main-flashcard` 加上 `ResizeObserver` 監聽卡片高度變化（例如作答後展開結果橫幅與詳解區塊），即時同步呼叫 `resizeCanvas()` 重新對齊畫布點陣尺寸，避免 CSS `height: 100%` 將舊畫布往下拉伸導致筆跡跑位。
+  - 同步於 `undoScratchpad()`／`redoScratchpad()` 還原畫面時先執行 `clearRect` 確保跨高度筆跡乾淨清除。
+- **快取與版本升級**：`index.html` 同步更新 `sw.js?v=544` 與 `js/modules/review.js?v=241`，`sw.js` 升級為 `miley-pwa-cache-v7.33`。
+
 ## [v7.61] - 2026-12-26
 - **放大寬版模式第一排與第三排字級，並強化左側科目欄展開時的兩段式自適應緊湊縮放**：
   - 當左側科目欄收合（寬版空間充裕）時，將最上面一排（`.review-header`）字級放大至 `0.86rem`（標題 `1.12rem`）、最下面一排（`.card-top-bar`）放大至 `0.82rem`～`0.86rem` 並擴展水平滿版對齊，視覺更飽滿清晰。
