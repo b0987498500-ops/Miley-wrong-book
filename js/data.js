@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v764';
+const STORAGE_KEY = 'miley_wrong_questions_v765';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27836,6 +27836,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "若一個電池為 1.5 伏特，則 (A) 為 1.5 伏特，(B) 為 0，(C) 為 1.5 伏特，(D) 為 3 伏特，故選 (D)。",
     "mistakeNote": "電池串聯時必須「正接負」電壓才會相加；若同極性「正接正／負接負」反接會互相抵銷！圖 (D) 左側兩顆並聯（1.5V）再與下方同向串聯（＋1.5V）得 3V 最大。",
     "diagramUrl": "assets/questions/q_sci_phys_battery_series_parallel_brightness_813.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_ohms_law_resistance_constant_temp_814",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-27",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／歐姆定律與定溫下導體電阻特性（電阻不隨電壓改變）",
+    "errorReason": "觀念不懂",
+    "question": "定溫下，將一鐵片連接 12 伏特的電壓，測得通過的電流為 4 安培，當電壓提高到 24 伏特時，則此鐵片的電阻大小為何？\n\n○ (A) 6 歐姆\n○ (B) 3 歐姆\n○ (C) 2 歐姆\n○ (D) 1 歐姆",
+    "answer": "(B) 3 歐姆",
+    "explanation": "電阻不隨電壓而變，電阻 ＝ 電壓／電流 ＝ 12／4 ＝ 3（歐姆），故選 (B)。",
+    "mistakeNote": "定溫下同一導體的電阻為定值，不隨外加電壓或電流改變！常誤以為電壓加倍、電阻就跟著變 2 倍而錯選 (A) 6 歐姆；其實電壓變 2 倍時，電流也變 2 倍（8 安培），電阻仍維持 3 歐姆。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
     "isMastered": false,

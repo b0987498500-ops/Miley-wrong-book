@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.77] - 2026-12-27
+- **新增錯題收錄（自然／理化／九上：歐姆定律與定溫下電阻特性）**：
+  - 收錄 `q_sci_phys_ohms_law_resistance_constant_temp_814`（純文字題，不放截圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(B) 3 歐姆`，依原截圖解析一句話精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v765`，`index.html` 同步更新 `sw.js?v=559` 與 `js/data.js?v=767`，`sw.js` 升級為 `miley-pwa-cache-v7.48`。
+
 ## [v7.76] - 2026-12-26
 - **新增錯題收錄（自然／理化／九上：電池串並聯與燈泡亮度）**：
   - 收錄 `q_sci_phys_battery_series_parallel_brightness_813`（附 `(A)(B)(C)(D)` 四選項電路圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(D)`，依原截圖解析一句話精準照錄。
