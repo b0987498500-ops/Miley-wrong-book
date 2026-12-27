@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.79] - 2026-12-27
+- **新增錯題收錄（數學／會考複習：三角形中線與邊角大小關係）**：
+  - 收錄 `q_math_triangle_median_angle_comparison_817`（純文字題，原圖右方為解答輔助線圖故不附截圖避免劇透）至本週 `2026-12-21` 複習清單（複習 `review`），正解為 `(C) ∠BAM＜∠CAM`，解析精簡於 100 字內。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v767`，`index.html` 同步更新 `sw.js?v=561` 與 `js/data.js?v=769`，`sw.js` 升級為 `miley-pwa-cache-v7.50`。
+
 ## [v7.78] - 2026-12-27
 - **新增 2 道錯題收錄（自然／理化／九上：串並聯電路伏特計與安培計讀數變化）**：
   - 收錄 `q_sci_phys_series_voltmeter_ammeter_reading_815`（附圖(一)(二)串聯電路圖，正解 `(B)`）與 `q_sci_phys_parallel_voltmeter_ammeter_reading_816`（附圖(三)(四)並聯電路圖，正解 `(B)`）至本週 `2026-12-21` 複習清單（九上 `9a`），皆依原截圖解析精準照錄。

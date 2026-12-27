@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v766';
+const STORAGE_KEY = 'miley_wrong_questions_v767';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27902,6 +27902,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "伏特計測量到電池的總電壓，故不變。多並聯一個相同燈泡，則多出一股等大的分支電流，而使總電流增加，故安培計讀數變大。",
     "mistakeNote": "並聯電路的各分支互不影響且電壓皆等於電池總電壓，故伏特計讀數不變；多並聯一顆燈泡等於多開一條通路，總電流＝各分支電流相加（I總＝I₁＋I₂），安培計讀數變大（變為 2 倍）。",
     "diagramUrl": "assets/questions/q_sci_phys_parallel_voltmeter_ammeter_reading_816.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_triangle_median_angle_comparison_817",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-27",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "數學／幾何／三角形大角對大邊、中線延長（倍長中線）與 SAS 全等",
+    "errorReason": "觀念不懂",
+    "question": "在 △ABC 中，∠C＞∠B，AM 是 BC 邊上的中線，則 ∠BAM 和 ∠CAM 的大小關係為何？\n\n○ (A) ∠BAM＞∠CAM\n○ (B) ∠BAM＝∠CAM\n○ (C) ∠BAM＜∠CAM\n○ (D) 無法判斷",
+    "answer": "(C) ∠BAM＜∠CAM",
+    "explanation": "由∠C＞∠B得AB＞AC。延長中線AM使AM＝MM'，連CM'，則△ABM≅△M'CM(SAS)，故CM'＝AB＞AC且∠BAM＝∠CM'A。在△ACM'中，大邊對大角得∠CAM＞∠CM'A＝∠BAM，選(C)。",
+    "mistakeNote": "易錯盲點：中線只平分對邊（BM＝CM），不會平分頂角！遇到「中線比角度」直接用「倍長中線法」（延長 AM 使 AM＝MM' 構造 SAS 全等），把遠處的邊 AB 搬到 CM'，再與 AC 用「大邊對大角」比大小。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
     "isMastered": false,
