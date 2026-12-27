@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v767';
+const STORAGE_KEY = 'miley_wrong_questions_v768';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27924,6 +27924,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "由∠C＞∠B得AB＞AC。延長中線AM使AM＝MM'，連CM'，則△ABM≅△M'CM(SAS)，故CM'＝AB＞AC且∠BAM＝∠CM'A。在△ACM'中，大邊對大角得∠CAM＞∠CM'A＝∠BAM，選(C)。",
     "mistakeNote": "易錯盲點：中線只平分對邊（BM＝CM），不會平分頂角！遇到「中線比角度」直接用「倍長中線法」（延長 AM 使 AM＝MM' 構造 SAS 全等），把遠處的邊 AB 搬到 CM'，再與 AC 用「大邊對大角」比大小。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_parallelogram_triangle_area_ratio_818",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-27",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "數學／幾何／平行四邊形與同高三角形面積比等於底邊比",
+    "errorReason": "觀念不懂",
+    "question": "如右圖，在平行四邊形 ABCD 中，E 為 AD 上一點，F 在 AB 的延長線上，若四邊形 AFEC 的面積和 △ACD 的面積相等，且 AD＝BF，AB＝AE＝3，BC＝5，則 △ACE 和 △DEF 的面積比為何？\n\n○ (A) 2：1\n○ (B) 4：3\n○ (C) 7：5\n○ (D) 9：4",
+    "answer": "(D) 9：4",
+    "explanation": "AD＝BC＝5，DE＝5－3＝2，故AE：DE＝3：2。四邊形AFEC＝△ACD，同減△ACE得△AEF＝△CDE＝a。同高面積比＝底邊比，△ACE＝(3/2)a、△DEF＝(2/3)a，故面積比為(3/2)：(2/3)＝9：4，選(D)。",
+    "mistakeNote": "審題關鍵：題幹給的 AD＝BF 與 AB＝3 在面積推導中屬於干擾條件！只要抓住「兩圖形同減重疊的 △ACE」得出 △AEF＝△CDE，再兩度使用「同高面積比＝底邊比（3：2）」，即可輕鬆算出 9：4。",
+    "diagramUrl": "assets/questions/q_math_parallelogram_triangle_area_ratio_818.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
     "isMastered": false,

@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.80] - 2026-12-27
+- **新增錯題收錄（數學／會考複習：平行四邊形與同高三角形面積比）**：
+  - 收錄 `q_math_parallelogram_triangle_area_ratio_818`（附純淨幾何圖）至本週 `2026-12-21` 複習清單（複習 `review`），正解為 `(D) 9：4`，解析精簡於 100 字內。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v768`，`index.html` 同步更新 `sw.js?v=562` 與 `js/data.js?v=770`，`sw.js` 升級為 `miley-pwa-cache-v7.51`。
+
 ## [v7.79] - 2026-12-27
 - **新增錯題收錄（數學／會考複習：三角形中線與邊角大小關係）**：
   - 收錄 `q_math_triangle_median_angle_comparison_817`（純文字題，原圖右方為解答輔助線圖故不附截圖避免劇透）至本週 `2026-12-21` 複習清單（複習 `review`），正解為 `(C) ∠BAM＜∠CAM`，解析精簡於 100 字內。
