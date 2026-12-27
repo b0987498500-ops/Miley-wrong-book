@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v765';
+const STORAGE_KEY = 'miley_wrong_questions_v766';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27858,6 +27858,50 @@ const INITIAL_SEED_DATA = [
     "explanation": "電阻不隨電壓而變，電阻 ＝ 電壓／電流 ＝ 12／4 ＝ 3（歐姆），故選 (B)。",
     "mistakeNote": "定溫下同一導體的電阻為定值，不隨外加電壓或電流改變！常誤以為電壓加倍、電阻就跟著變 2 倍而錯選 (A) 6 歐姆；其實電壓變 2 倍時，電流也變 2 倍（8 安培），電阻仍維持 3 歐姆。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_series_voltmeter_ammeter_reading_815",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-27",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／燈泡串聯總電阻、總電壓與安培計伏特計讀數變化",
+    "errorReason": "觀念不懂",
+    "question": "小光將電池、燈泡、伏特計和安培計連接成圖(一)的電路，若他再拿一相同的燈泡連接如圖(二)，則此時電路上的伏特計、安培計讀數將有何變化？\n\n○ (A) 伏特計讀數不變，安培計讀數不變\n○ (B) 伏特計讀數不變，安培計讀數變小\n○ (C) 伏特計讀數變小，安培計讀數不變\n○ (D) 伏特計讀數變小，安培計讀數變小",
+    "answer": "(B) 伏特計讀數不變，安培計讀數變小",
+    "explanation": "伏特計量測到電池的總電壓，故不變。而總電阻變大，安培計測量到的電流變小。故選 (B)。",
+    "mistakeNote": "兩燈泡串聯後，伏特計依然跨接在電池兩端（量測總電壓），讀數不變；但串聯使總電阻變為 2 倍，依 I＝V÷R 總電流減半，因此安培計讀數變小。",
+    "diagramUrl": "assets/questions/q_sci_phys_series_voltmeter_ammeter_reading_815.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_parallel_voltmeter_ammeter_reading_816",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-27",
+    "mondayDate": "2026-12-21",
+    "mondayDates": [
+      "2026-12-21"
+    ],
+    "concept": "自然／理化／九上／燈泡並聯總電流、分支電流與安培計伏特計讀數變化",
+    "errorReason": "觀念不懂",
+    "question": "小羅將電池、燈泡、伏特計和安培計連接成圖(三)的電路，若他再拿一相同的燈泡連接如圖(四)，則此時電路上的伏特計、安培計讀數將有何變化？\n\n○ (A) 伏特計讀數不變，安培計讀數變小\n○ (B) 伏特計讀數不變，安培計讀數變大\n○ (C) 伏特計讀數變小，安培計讀數不變\n○ (D) 伏特計讀數變小，安培計讀數變小",
+    "answer": "(B) 伏特計讀數不變，安培計讀數變大",
+    "explanation": "伏特計測量到電池的總電壓，故不變。多並聯一個相同燈泡，則多出一股等大的分支電流，而使總電流增加，故安培計讀數變大。",
+    "mistakeNote": "並聯電路的各分支互不影響且電壓皆等於電池總電壓，故伏特計讀數不變；多並聯一顆燈泡等於多開一條通路，總電流＝各分支電流相加（I總＝I₁＋I₂），安培計讀數變大（變為 2 倍）。",
+    "diagramUrl": "assets/questions/q_sci_phys_parallel_voltmeter_ammeter_reading_816.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
     "isMastered": false,

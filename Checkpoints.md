@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.78] - 2026-12-27
+- **新增 2 道錯題收錄（自然／理化／九上：串並聯電路伏特計與安培計讀數變化）**：
+  - 收錄 `q_sci_phys_series_voltmeter_ammeter_reading_815`（附圖(一)(二)串聯電路圖，正解 `(B)`）與 `q_sci_phys_parallel_voltmeter_ammeter_reading_816`（附圖(三)(四)並聯電路圖，正解 `(B)`）至本週 `2026-12-21` 複習清單（九上 `9a`），皆依原截圖解析精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v766`，`index.html` 同步更新 `sw.js?v=560` 與 `js/data.js?v=768`，`sw.js` 升級為 `miley-pwa-cache-v7.49`。
+
 ## [v7.77] - 2026-12-27
 - **新增錯題收錄（自然／理化／九上：歐姆定律與定溫下電阻特性）**：
   - 收錄 `q_sci_phys_ohms_law_resistance_constant_temp_814`（純文字題，不放截圖）至本週 `2026-12-21` 複習清單（九上 `9a`），正解為 `(B) 3 歐姆`，依原截圖解析一句話精準照錄。
