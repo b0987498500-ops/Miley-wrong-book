@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v769';
+const STORAGE_KEY = 'miley_wrong_questions_v770';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28011,6 +28011,226 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 1",
     "explanation": "由 11 的倍數判別法：(3＋3＋□)－(4＋3＋2)＝□－3 為 11 的倍數，故 □＝3。將 343332 質因數分解得 2²×3³×11×17²，即 a＝2、b＝3、c＝2，故 a－b＋c＝2－3＋2＝1，選 (B)。",
     "mistakeNote": "易錯盲點：先用「11 的倍數判別法（奇數位和與偶數位和之差為 11 的倍數）」秒求 □＝3，再進行短除法質因數分解；注意最後求 a－b＋c 的正負號運算（2－3＋2＝1），切勿粗心加錯。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_pronunciation_taotie_822",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／字音／高頻成語字音（饕餮 ㄊㄠ ㄊㄧㄝˋ）",
+    "errorReason": "觀念不懂",
+    "question": "下列「饕餮」的正確注音為何？\n\n○ (A) ㄊㄠ ㄊㄧㄝˋ\n○ (B) ㄊㄠ ㄊㄧㄢˋ\n○ (C) ㄊㄠˊ ㄊㄧㄝˋ\n○ (D) ㄘㄢ ㄊㄧㄝˋ",
+    "answer": "(A) ㄊㄠ ㄊㄧㄝˋ",
+    "explanation": "「饕餮」讀作 ㄊㄠ ㄊㄧㄝˋ，比喻貪吃或貪婪凶惡之人（如「饕餮大餐」）。選 (A)。",
+    "mistakeNote": "「饕」讀作 ㄊㄠ（一聲），切勿誤讀為 ㄊㄠˊ；「餮」讀作 ㄊㄧㄝˋ（四聲），下方為「食」，不要與「殄（ㄊㄧㄢˇ）」混淆。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_pronunciation_tanqiuwuyan_823",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／字音／高頻成語字音（貪求無饜 ㄧㄢˋ）",
+    "errorReason": "觀念不懂",
+    "question": "「貪求無『饜』」中，引號內國字的正確注音為何？\n\n○ (A) ㄧㄢ\n○ (B) ㄧㄢˇ\n○ (C) ㄧㄢˋ\n○ (D) ㄧㄝˋ",
+    "answer": "(C) ㄧㄢˋ",
+    "explanation": "「貪求無饜」讀作 ㄧㄢˋ，指貪心不知滿足（「饜」同「厭」）。選 (C)。",
+    "mistakeNote": "「饜」讀作 ㄧㄢˋ（四聲），意思是飽足、滿足（食字旁）；切勿誤讀為三聲 ㄧㄢˇ 或平聲 ㄧㄢ。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_pronunciation_lejia_824",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／字音／一字多音辨析（勒戒 ㄌㄜˋ）",
+    "errorReason": "觀念不懂",
+    "question": "「『勒』戒」中，引號內國字的正確注音為何？\n\n○ (A) ㄌㄜ\n○ (B) ㄌㄜˋ\n○ (C) ㄌㄟ\n○ (D) ㄌㄟˋ",
+    "answer": "(B) ㄌㄜˋ",
+    "explanation": "「勒戒」讀作 ㄌㄜˋ，意為強制約束戒除；口語「勒緊」才讀 ㄌㄟ。選 (B)。",
+    "mistakeNote": "「勒」為一字多音高頻考點：書面語與成語（勒戒、勒令、懸崖勒馬、勾勒）一律讀 ㄌㄜˋ；僅口語「把繩子勒緊、勒脖子」時才讀 ㄌㄟ。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_pronunciation_chenghuqihou_825",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／字音／易誤讀成語（瞠乎其後 ㄔㄥ）",
+    "errorReason": "觀念不懂",
+    "question": "「『瞠』乎其後」中，引號內國字的正確注音為何？\n\n○ (A) ㄊㄤˊ\n○ (B) ㄔㄥ\n○ (C) ㄔㄥˊ\n○ (D) ㄊㄤ",
+    "answer": "(B) ㄔㄥ",
+    "explanation": "「瞠乎其後」讀作 ㄔㄥ，形容在後面瞪大眼睛追趕不上（瞠目結舌亦同）。選 (B)。",
+    "mistakeNote": "「瞠」有邊讀邊大陷阱！右邊雖是「堂」，但「瞠」讀作 ㄔㄥ（一聲），絕不讀 ㄊㄤˊ！「瞠乎其後」、「瞠目結舌」皆讀 ㄔㄥ。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_character_chanzui_826",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／國字正體／形近字部首辨析（饞嘴）",
+    "errorReason": "觀念不懂",
+    "question": "「ㄔㄢˊ 嘴」的正確國字為何？\n\n○ (A) 饞\n○ (B) 讒\n○ (C) 巉\n○ (D) 毚",
+    "answer": "(A) 饞",
+    "explanation": "「ㄔㄢˊ 嘴」寫作「饞」（食部），指貪吃。讒（言部）指說壞話；巉（山部）指山勢險峻。選 (A)。",
+    "mistakeNote": "形近字部首分辨：貪吃與食物有關用「食」部（饞嘴）；進讒言與說話有關用「言」部（讒言）；山崖險峻用「山」部（巉巖）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_character_hulun_827",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／國字正體／高頻成語錯別字（囫圇）",
+    "errorReason": "觀念不懂",
+    "question": "「ㄏㄨˊ ㄌㄨㄣˊ」吞棗的正確國字為何？\n\n○ (A) 胡倫\n○ (B) 糊淪\n○ (C) 囫圇\n○ (D) 狐輪",
+    "answer": "(C) 囫圇",
+    "explanation": "「ㄏㄨˊ ㄌㄨㄣˊ」寫作「囫圇」（皆為「囗」部），指完整、不咬碎直接吞下。選 (C)。",
+    "mistakeNote": "「囫圇」兩字都是外圍一個「囗」部，代表「整個、完整」的意思；讀書不求甚解叫「囫圇吞棗」，不可誤寫為「胡倫」或「糊淪」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_character_manhuan_828",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／國字正體／形近字與成語字形（漫漶）",
+    "errorReason": "觀念不懂",
+    "question": "「漫 ㄏㄨㄢˋ」不可辨的正確國字為何？\n\n○ (A) 煥\n○ (B) 渙\n○ (C) 漶\n○ (D) 幻",
+    "answer": "(C) 漶",
+    "explanation": "「漫 ㄏㄨㄢˋ」寫作「漫漶」（水部＋患），指字跡模糊不可辨識。選 (C)。",
+    "mistakeNote": "「漫漶」兩字皆為「水」部！切勿與「渙散（水＋奐）」、「煥發（火＋奐）」混淆，右邊是「患」字，讀音為 ㄏㄨㄢˋ。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_character_mabi_829",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／國字正體／生活常用字詞字形（麻痺）",
+    "errorReason": "觀念不懂",
+    "question": "「麻 ㄅㄧˋ」的正確國字為何？\n\n○ (A) 避\n○ (B) 弊\n○ (C) 痺\n○ (D) 脾",
+    "answer": "(C) 痺",
+    "explanation": "「麻 ㄅㄧˋ」寫作「麻痺」（疒部），指身體失去知覺或警覺性喪失。選 (C)。",
+    "mistakeNote": "「麻痺」是疾病與生理狀態，部首必須用「疒」（病部），裡面是「卑」（非「比」）；切勿誤用「避／弊」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_character_xuijiu_830",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／國字正體／生活常用字詞字形（酗酒）",
+    "errorReason": "觀念不懂",
+    "question": "「ㄒㄩˋ 酒」的正確國字為何？\n\n○ (A) 酗\n○ (B) 敘\n○ (C) 蓄\n○ (D) 緒",
+    "answer": "(A) 酗",
+    "explanation": "「ㄒㄩˋ 酒」寫作「酗」（酉部＋凶），指無節制地飲酒或酒後撒野。選 (A)。",
+    "mistakeNote": "「酗」由「酉」（酒壇）與「凶」組成，意思是喝酒行凶、飲酒過量；字形左「酉」右「凶」，不要少寫酉字中間的一橫。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_character_hangxie_831",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／國字正體／高頻成語字形（沆瀣一氣）",
+    "errorReason": "觀念不懂",
+    "question": "「ㄏㄤˋ ㄒㄧㄝˋ 一氣」的正確國字為何？\n\n○ (A) 航蟹\n○ (B) 抗謝\n○ (C) 沆瀣\n○ (D) 杭瀉",
+    "answer": "(C) 沆瀣",
+    "explanation": "「ㄏㄤˋ ㄒㄧㄝˋ 一氣」寫作「沆瀣」（皆水部），原指夜間水氣，後比喻氣味相投或勾結。選 (C)。",
+    "mistakeNote": "「沆瀣」兩字皆為「水」部！注意寫法：沆＝氵＋亢（ㄏㄤˋ）；瀣＝氵＋薤（ㄒㄧㄝˋ，草字頭下「韰」）。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
