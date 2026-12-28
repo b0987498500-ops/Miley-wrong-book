@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v768';
+const STORAGE_KEY = 'miley_wrong_questions_v769';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -27948,6 +27948,72 @@ const INITIAL_SEED_DATA = [
     "diagramUrl": "assets/questions/q_math_parallelogram_triangle_area_ratio_818.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-21",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_linear_system_substitution_819",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "數學／代數／二元一次聯立方程式（整體代入消去法）",
+    "errorReason": "觀念不懂",
+    "question": "若 { 7(x－2)＝3(y＋7)，3(x－2)＝y＋7 }，則 x－y＝？\n\n○ (A) 4\n○ (B) 5\n○ (C) 8\n○ (D) 9",
+    "answer": "(D) 9",
+    "explanation": "將第 2 式 y＋7＝3(x－2) 代入第 1 式：7(x－2)＝9(x－2)，得 x－2＝0 ⇒ x＝2，且 y＋7＝0 ⇒ y＝－7。故 x－y＝2－(－7)＝9，選 (D)。",
+    "mistakeNote": "易錯盲點：切勿急著展開括號硬算！把 (x－2) 與 (y＋7) 當成整體代入消去，一眼看出兩者皆為 0；另外計算 x－y＝2－(－7) 時注意負負得正，別錯算成 2－7＝－5！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_exponent_law_prime_factorization_820",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "數學／數與量／指數律與標準分解式",
+    "errorReason": "觀念不懂",
+    "question": "若 80²＝2ᵐ×5ⁿ，則 m＋n＝？\n\n○ (A) 10\n○ (B) 12\n○ (C) 14\n○ (D) 16",
+    "answer": "(A) 10",
+    "explanation": "將 80 質因數分解：80＝2⁴×5，故 80²＝(2⁴×5)²＝2⁸×5²，得 m＝8、n＝2。因此 m＋n＝8＋2＝10，選 (A)。",
+    "mistakeNote": "易錯盲點：指數律 (aᵐ×bⁿ)ᵏ＝aᵐᵏ×bⁿᵏ，括號外面的平方要分配給裡面的「每一個底數」！常忘記 5 的次方也要乘以 2 而錯算成 8＋1＝9。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_eleven_multiple_prime_factorization_821",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "數學／數與量／11 的倍數判別法與標準分解式",
+    "errorReason": "觀念不懂",
+    "question": "六位數 3433□2＝2ᵃ×3ᵇ×11×17ᶜ（其中 a、b、c 均為正整數），則 a－b＋c＝？\n\n○ (A) 3\n○ (B) 1\n○ (C) －1\n○ (D) －2",
+    "answer": "(B) 1",
+    "explanation": "由 11 的倍數判別法：(3＋3＋□)－(4＋3＋2)＝□－3 為 11 的倍數，故 □＝3。將 343332 質因數分解得 2²×3³×11×17²，即 a＝2、b＝3、c＝2，故 a－b＋c＝2－3＋2＝1，選 (B)。",
+    "mistakeNote": "易錯盲點：先用「11 的倍數判別法（奇數位和與偶數位和之差為 11 的倍數）」秒求 □＝3，再進行短除法質因數分解；注意最後求 a－b＋c 的正負號運算（2－3＋2＝1），切勿粗心加錯。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
     "isMastered": false,
     "reviewedMondays": []
   }

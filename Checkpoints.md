@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.81] - 2026-12-28
+- **新增 3 道錯題收錄（數學／會考複習：聯立方程式整體代入、指數律與標準分解式、11 倍數判別法）**：
+  - 收錄 `q_math_linear_system_substitution_819`（正解 `(D) 9`）、`q_math_exponent_law_prime_factorization_820`（正解 `(A) 10`）與 `q_math_eleven_multiple_prime_factorization_821`（正解 `(B) 1`），均為純文字題（`diagramUrl: ""`）並歸入本週 `2026-12-28` 複習清單（複習 `review`），解析皆精簡於 100 字內。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v769`，`index.html` 同步更新 `sw.js?v=563` 與 `js/data.js?v=771`，`sw.js` 升級為 `miley-pwa-cache-v7.52`。
+
 ## [v7.80] - 2026-12-27
 - **新增錯題收錄（數學／會考複習：平行四邊形與同高三角形面積比）**：
   - 收錄 `q_math_parallelogram_triangle_area_ratio_818`（附純淨幾何圖）至本週 `2026-12-21` 複習清單（複習 `review`），正解為 `(D) 9：4`，解析精簡於 100 字內。
