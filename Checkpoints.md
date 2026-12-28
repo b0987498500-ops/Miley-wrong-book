@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.83] - 2026-12-28
+- **新增 4 道錯題收錄（國文／會考複習：形近字讀音、同音字形、一字多義與成語填空）**：
+  - 收錄 `q_chinese_similar_char_pronunciation_xiao_832`（正解 `(B)`）、`q_chinese_homophone_char_shape_nian_833`（正解 `(C)`）、`q_chinese_polysemy_char_meaning_jian_834`（正解 `(D)`）與 `q_chinese_idiom_cloze_night_market_835`（正解 `(B)`），皆為純文字題（`diagramUrl: ""`），歸入本週 `2026-12-28` 複習清單（複習 `review`）。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v771`，`index.html` 同步更新 `sw.js?v=565` 與 `js/data.js?v=773`，`sw.js` 升級為 `miley-pwa-cache-v7.54`。
+
 ## [v7.82] - 2026-12-28
 - **新增 10 道錯題收錄（國文／會考複習：高頻字音與國字正體）**：
   - 第三大題字音 4 題：`q_chinese_pronunciation_taotie_822`（饕餮 ㄊㄠ ㄊㄧㄝˋ）、`q_chinese_pronunciation_tanqiuwuyan_823`（貪求無饜 ㄧㄢˋ）、`q_chinese_pronunciation_lejia_824`（勒戒 ㄌㄜˋ）、`q_chinese_pronunciation_chenghuqihou_825`（瞠乎其後 ㄔㄥ）。

@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v770';
+const STORAGE_KEY = 'miley_wrong_questions_v771';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28231,6 +28231,94 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 沆瀣",
     "explanation": "「ㄏㄤˋ ㄒㄧㄝˋ 一氣」寫作「沆瀣」（皆水部），原指夜間水氣，後比喻氣味相投或勾結。選 (C)。",
     "mistakeNote": "「沆瀣」兩字皆為「水」部！注意寫法：沆＝氵＋亢（ㄏㄤˋ）；瀣＝氵＋薤（ㄒㄧㄝˋ，草字頭下「韰」）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_similar_char_pronunciation_xiao_832",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／字音／形近字讀音辨析（霄與宵 ㄒㄧㄠ）",
+    "errorReason": "觀念不懂",
+    "question": "下列「 」中的形近字，何組讀音相同？\n\n○ (A) 抵「禦」外敵／「卸」下職務\n○ (B) 響徹雲「霄」／深「宵」未眠\n○ (C) 零食「饞」嘴／「攙」扶老人\n○ (D) 面有「愧」色／指桑罵「槐」",
+    "answer": "(B) 響徹雲「霄」／深「宵」未眠",
+    "explanation": "(A) ㄩˋ／ㄒㄧㄝˋ；(B) 皆讀 ㄒㄧㄠ；(C) ㄔㄢˊ／ㄔㄢ；(D) ㄎㄨㄟˋ／ㄏㄨㄞˊ。故選 (B)。",
+    "mistakeNote": "「攙扶」的「攙」讀作 ㄔㄢ（一聲），而「饞嘴」的「饞」讀作 ㄔㄢˊ（二聲），聲調不同最容易混淆！",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_homophone_char_shape_nian_833",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／字形／同音異字辨析（碾穀與碾壓）",
+    "errorReason": "觀念不懂",
+    "question": "下列「 」中的注音寫成國字後，何組字形相同？\n\n○ (A) 嘴「ㄔㄢˊ」偷吃／聽信「ㄔㄢˊ」言\n○ (B) 卜「ㄕˋ」算命／無情吞「ㄕˋ」\n○ (C) 「ㄋㄧㄢˇ」穀作業／車輪「ㄋㄧㄢˇ」壓\n○ (D) 反唇相「ㄐㄧ」／「ㄐㄧ」不擇食",
+    "answer": "(C) 「ㄋㄧㄢˇ」穀作業／車輪「ㄋㄧㄢˇ」壓",
+    "explanation": "(A) 饞／讒；(B) 筮／噬；(C) 皆為「碾」；(D) 稽／飢。故選 (C)。",
+    "mistakeNote": "「碾」讀作 ㄋㄧㄢˇ，從石、展聲，無論「碾穀」或「車輪碾壓」皆用「碾」字；注意「反唇相稽」不可誤寫為「飢」或「譏」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_polysemy_char_meaning_jian_834",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／字義／一字多義比較（挑三揀四與披沙揀金）",
+    "errorReason": "觀念不懂",
+    "question": "下列「 」中的字，何組意思相同？\n\n○ (A) 勒「戒」治療／「戒」慎恐懼\n○ (B) 損失「慘」重／「慘」澹經營\n○ (C) 池水「混」濁／魚目「混」珠\n○ (D) 挑三「揀」四／披沙「揀」金",
+    "answer": "(D) 挑三「揀」四／披沙「揀」金",
+    "explanation": "(A) 戒除／謹慎；(B) 嚴重／辛苦；(C) 不清澈／冒充；(D) 皆為「挑選」之意。故選 (D)。",
+    "mistakeNote": "「披沙揀金」指撥開沙子挑選黃金，與「挑三揀四」的「揀」都是「挑選」的意思；「慘澹經營」的「慘」指費盡心思、辛苦，並非悲慘。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_idiom_cloze_night_market_835",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／成語運用／文句克漏字與轉折語氣（應有盡有、五花八門、童叟無欺、討價還價）",
+    "errorReason": "觀念不懂",
+    "question": "「逛夜市是一種樂趣，那兒賣的東西，雖不是□□□□，卻也算得上□□□□，從日常生活用品到流行服飾、食物，都可以買得到。然而，這裡的買賣並非□□□□，主顧之間還需要□□□□呢！」這段文句中的缺空處，依序填入何者最恰當？\n\n○ (A) 五花八門／應有盡有／物美價廉／童叟無欺\n○ (B) 應有盡有／五花八門／童叟無欺／討價還價\n○ (C) 物美價廉／貨真價實／應有盡有／討價還價\n○ (D) 五花八門／應有盡有／討價還價／童叟無欺",
+    "answer": "(B) 應有盡有／五花八門／童叟無欺／討價還價",
+    "explanation": "前句「雖不是……卻也……」表轉折，應填「應有盡有／五花八門」；後句「並非……還需要……」對應「童叟無欺／討價還價」。故選 (B)。",
+    "mistakeNote": "成語填空先看轉折詞：「雖不是應有盡有（樣樣全齊），卻也算得上五花八門（種類繁多）」；「並非童叟無欺（不二價），還需要討價還價」。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
