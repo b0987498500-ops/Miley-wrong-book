@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v772';
+const STORAGE_KEY = 'miley_wrong_questions_v773';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28386,6 +28386,50 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A)「衣架子」形容身材好穿衣好看。(B)「殺手鐧」指關鍵絕招。(C)「打秋風」指藉故向人索財。(D)「放鴿子」指爽約，非事後道歉。選 (A)。",
     "mistakeNote": "高頻慣用語辨析：衣架子（身材勻稱穿衣好看）；殺手鐧（制勝絕招）；打秋風（藉故斂財）；放鴿子（失約／爽約）；馬後炮（事後才做）。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_square_congruent_area_839",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-29",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "數學／幾何／正方形內垂直線段全等（AAS）與對角線垂直四邊形面積",
+    "errorReason": "觀念不懂",
+    "question": "如右圖，正方形 ABCD 的邊長為 4，E、F、G 三點分別在 CD、BC、AD 上，DE：CE＝3：1，若 FG⊥AE，則四邊形 AGEF 的面積為何？\n\n○ (A) 12\n○ (B) 25/2\n○ (C) 27/2\n○ (D) 15",
+    "answer": "(B) 25/2",
+    "explanation": "作 FH⊥AD，因 FG⊥AE 得 ∠HGF＝∠DAE，故 △ADE ≅ △FHG（AAS），得 FG＝AE。由 DE＝4×(3/4)＝3，得 AE＝√(3²＋4²)＝5＝FG。對角線垂直，面積＝(1/2)×5×5＝25/2，選 (B)。",
+    "mistakeNote": "遇到「正方形內兩線段垂直」，立刻作垂線構造 AAS 全等證明兩線段等長（FG＝AE＝5）；而「對角線互相垂直」的四邊形面積直接用 (1/2)×兩對角線乘積，切勿拆開硬算！",
+    "diagramUrl": "assets/questions/q_math_square_congruent_area_839.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_circle_chord_30deg_840",
+    "subject": "數學",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-29",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "數學／九上／圓的弦心距、垂徑定理與 30°-60°-90° 直角三角形求弦長",
+    "errorReason": "觀念不懂",
+    "question": "如右圖，圓 O 的直徑 AB＝16，M 為 OB 的中點，過 M 作弦 CD 和 AB 形成夾角 30°，則 CD＝？\n\n○ (A) 4√15\n○ (B) 4√10\n○ (C) 4√5\n○ (D) 4√3",
+    "answer": "(A) 4√15",
+    "explanation": "半徑 OC＝8，OM＝OB÷2＝4。作弦心距 ON⊥CD，在 30°-60°-90° △OMN 中得 ON＝OM÷2＝2。在直角 △OCN 中，CN＝√(8²－2²)＝√60＝2√15，故 CD＝2×CN＝4√15，選 (A)。",
+    "mistakeNote": "考「圓內弦長」第一時間立刻畫「弦心距 ON⊥CD」並連半徑 OC！利用 30° 直角三角形求出 ON＝2，再用畢氏定理求出半弦長 CN，最後切記要「×2」才是整條弦 CD 的長度。",
+    "diagramUrl": "assets/questions/q_math_circle_chord_30deg_840.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
     "isMastered": false,
