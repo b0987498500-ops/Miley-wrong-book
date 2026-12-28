@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v771';
+const STORAGE_KEY = 'miley_wrong_questions_v772';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28319,6 +28319,72 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 應有盡有／五花八門／童叟無欺／討價還價",
     "explanation": "前句「雖不是……卻也……」表轉折，應填「應有盡有／五花八門」；後句「並非……還需要……」對應「童叟無欺／討價還價」。故選 (B)。",
     "mistakeNote": "成語填空先看轉折詞：「雖不是應有盡有（樣樣全齊），卻也算得上五花八門（種類繁多）」；「並非童叟無欺（不二價），還需要討價還價」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_reading_taotie_snack_title_836",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／閱讀理解／標題用意與主旨分析（我們的饕餮時代）",
+    "errorReason": "觀念不懂",
+    "question": "《我們的饕餮時代》一文以「零食」作為探討的主軸，卻以「饕餮」作為文章標題，其用意為下列何者？\n\n○ (A) 古書上記載饕餮很愛吃零食\n○ (B) 人們受到心理因素等影響，容易陷入貪食難以自制的情況\n○ (C) 暗示作者貪吃的程度就好像饕餮一樣\n○ (D) 指現代人的物欲深不見底猶如饕餮",
+    "answer": "(B) 人們受到心理因素等影響，容易陷入貪食難以自制的情況",
+    "explanation": "本文旨在分析現代人吃零食常受壓力、情緒等心理因素驅使，陷入像「饕餮」般貪食難自制的狀態，故選 (B)。",
+    "mistakeNote": "「饕餮」在古籍中為貪食惡獸，本文並非真的討論古書或物質欲望（物欲），而是比喻現代人受心理因素影響而對零食「貪食難以自制」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_cloze_cai_zhuer_thai_food_837",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／文意選填／詞語搭配與上下文呼應（辛香失樂園）",
+    "errorReason": "觀念不懂",
+    "question": "蔡珠兒〈辛香失樂園〉：「今夏溼溽多雨，令人有氣無力，吃泰國菜已不僅是解癮，更為了喚醒□□的舌頭，刺激呆滯的大腦。這場洗禮從廚房開始，拍南薑、切香茅、剁辣椒、磨芫荽籽、擠青檸檬汁、摘九層塔，每個動作都激發大量的氣味分子，它們愉悅地在空氣中縱橫飛舞，穿透我的身體，□□我的心裡，在食物與靈魂之間，我於是擁有一片肥沃的樂土。」根據文意，缺空處依序最適合填入下列何者？（註：芫荽：音 ㄩㄢˊ ㄙㄨㄟ，一種香草植物。）\n\n○ (A) 平凡／滴入\n○ (B) 遲鈍／滲進\n○ (C) 慵懶／感化\n○ (D) 無知／游離",
+    "answer": "(B) 遲鈍／滲進",
+    "explanation": "前句「刺激呆滯的大腦」對應「遲鈍」的舌頭；後句「氣味分子穿透身體」屬於無形氣味滲透，對應「滲進」心裡，選 (B)。",
+    "mistakeNote": "文意填空必看「前後平行對照」：「呆滯的大腦」對應「遲鈍的舌頭」；「氣味分子穿透身體」搭配「滲進心裡」最自然貼切（非液體的「滴入」）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chinese_idiomatic_usage_clothes_hanger_838",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-28",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／慣用語／常見三字慣用語辨析（衣架子、殺手鐧、打秋風、放鴿子）",
+    "errorReason": "觀念不懂",
+    "question": "下列「 」中的慣用語，何者使用最恰當？〔仿103.會考〕\n\n○ (A) 滿月是個標準的「衣架子」，穿什麼衣服都好看\n○ (B) 他做事總是投機取巧，又不會讓人抓到把柄，真是「殺手鐧」\n○ (C) 這些廣告文案都只是在「打秋風」，怎能激起顧客的購買欲\n○ (D) 弟弟總是要在事後才「放鴿子」，請求別人原諒",
+    "answer": "(A) 滿月是個標準的「衣架子」，穿什麼衣服都好看",
+    "explanation": "(A)「衣架子」形容身材好穿衣好看。(B)「殺手鐧」指關鍵絕招。(C)「打秋風」指藉故向人索財。(D)「放鴿子」指爽約，非事後道歉。選 (A)。",
+    "mistakeNote": "高頻慣用語辨析：衣架子（身材勻稱穿衣好看）；殺手鐧（制勝絕招）；打秋風（藉故斂財）；放鴿子（失約／爽約）；馬後炮（事後才做）。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",

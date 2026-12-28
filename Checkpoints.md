@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.84] - 2026-12-28
+- **新增 3 道錯題收錄（國文／會考複習：文意理解、詞語選填與慣用語辨析）**：
+  - 收錄 `q_chinese_reading_taotie_snack_title_836`（正解 `(B)`）、`q_chinese_cloze_cai_zhuer_thai_food_837`（正解 `(B) 遲鈍／滲進`）與 `q_chinese_idiomatic_usage_clothes_hanger_838`（仿 103 會考，正解 `(A) 衣架子`），皆為純文字題（`diagramUrl: ""`），歸入本週 `2026-12-28` 複習清單（複習 `review`）。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v772`，`index.html` 同步更新 `sw.js?v=566` 與 `js/data.js?v=774`，`sw.js` 升級為 `miley-pwa-cache-v7.55`。
+
 ## [v7.83] - 2026-12-28
 - **新增 4 道錯題收錄（國文／會考複習：形近字讀音、同音字形、一字多義與成語填空）**：
   - 收錄 `q_chinese_similar_char_pronunciation_xiao_832`（正解 `(B)`）、`q_chinese_homophone_char_shape_nian_833`（正解 `(C)`）、`q_chinese_polysemy_char_meaning_jian_834`（正解 `(D)`）與 `q_chinese_idiom_cloze_night_market_835`（正解 `(B)`），皆為純文字題（`diagramUrl: ""`），歸入本週 `2026-12-28` 複習清單（複習 `review`）。
