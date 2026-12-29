@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v774';
+const STORAGE_KEY = 'miley_wrong_questions_v775';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28452,6 +28452,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "正五邊形內角108°，與△ABF(36°-72°-72°)全等有ABF、AFG、AGE、DCF、CDG、BCH、EDH共7個；與△BCF(36°-36°-108°)全等有BCF、FDG、DEG、CGF、CDH共5個。a＋b＝7＋5＝12，選(A)。",
     "mistakeNote": "關鍵在「系統性列舉、不要漏數」！正五邊形對角線切割出的圖形中，注意中間新連的 FG 會多造出 1 個 36°-72°-72° 的 △AFG 與 1 個 36°-36°-108° 的 △CGF、△FDG！建議依照「鈍角 108°」與「銳角 72°」兩種等腰三角形分類依序點數。",
     "diagramUrl": "assets/questions/q_math_pentagon_congruent_triangles_count_841.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_quantifier_a_little_money_842",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-29",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "英文／文法／數量形容詞辨析（a little／little／a few／few）",
+    "errorReason": "觀念不懂",
+    "question": "I have _______ money, so I can still buy a drink.\n\n○ (A) a little\n○ (B) little\n○ (C) a few\n○ (D) few",
+    "answer": "(A) a little",
+    "explanation": "money 不可數，且語氣肯定「還有一點夠買」，用 a little。故選 (A)。",
+    "mistakeNote": "數量詞兩步判斷：1. 先看名詞可不可數：money 不可數用 little／a little；可數複數名詞用 few／a few。2. 再看語氣：有「a」表肯定（還有一點）；沒「a」表否定（幾乎沒有）。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
     "isMastered": false,

@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.87] - 2026-12-29
+- **新增錯題收錄（英文／會考複習：數量詞 a little 與 little / a few 辨析）**：
+  - 收錄 `q_eng_quantifier_a_little_money_842`（純文字題，正解 `(A) a little`）至本週 `2026-12-28` 複習清單（複習 `review`），依原截圖解析一句話精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v775`，`sw.js` 升級為 `miley-pwa-cache-v7.58`。
+
 ## [v7.86] - 2026-12-29
 - **新增錯題收錄（數學／幾何：正五邊形對角線與全等三角形個數計數）**：
   - 確認題庫未重複後收錄 `q_math_pentagon_congruent_triangles_count_841`（附純淨正五邊形幾何圖，正解 `(A) 12`）至本週 `2026-12-28` 複習清單（複習 `review`）。
