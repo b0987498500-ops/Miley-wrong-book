@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.86] - 2026-12-29
+- **新增錯題收錄（數學／幾何：正五邊形對角線與全等三角形個數計數）**：
+  - 確認題庫未重複後收錄 `q_math_pentagon_congruent_triangles_count_841`（附純淨正五邊形幾何圖，正解 `(A) 12`）至本週 `2026-12-28` 複習清單（複習 `review`）。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v774`，`sw.js` 升級為 `miley-pwa-cache-v7.57`。
+
 ## [v7.85] - 2026-12-29
 - **新增 2 道錯題收錄（數學／幾何：正方形內垂直線段全等面積、圓的弦心距求弦長）**：
   - 收錄 `q_math_square_congruent_area_839`（複習 `review`，正解 `(B) 25/2`）與 `q_math_circle_chord_30deg_840`（九上 `9a`，正解 `(A) 4√15`）至本週 `2026-12-28` 複習清單，均已清理原圖輔助線與塗色並精簡解析於 100 字內。

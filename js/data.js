@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v773';
+const STORAGE_KEY = 'miley_wrong_questions_v774';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28430,6 +28430,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "半徑 OC＝8，OM＝OB÷2＝4。作弦心距 ON⊥CD，在 30°-60°-90° △OMN 中得 ON＝OM÷2＝2。在直角 △OCN 中，CN＝√(8²－2²)＝√60＝2√15，故 CD＝2×CN＝4√15，選 (A)。",
     "mistakeNote": "考「圓內弦長」第一時間立刻畫「弦心距 ON⊥CD」並連半徑 OC！利用 30° 直角三角形求出 ON＝2，再用畢氏定理求出半弦長 CN，最後切記要「×2」才是整條弦 CD 的長度。",
     "diagramUrl": "assets/questions/q_math_circle_chord_30deg_840.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_math_pentagon_congruent_triangles_count_841",
+    "subject": "數學",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-29",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "數學／幾何／正五邊形角度與全等三角形個數計數（AAS／ASA）",
+    "errorReason": "觀念不懂",
+    "question": "如右圖，在正五邊形 ABCDE 中，AC 和 BD 相交於 F 點，AD 和 CE 相交於 G 點，BD 和 CE 相交於 H 點，連接 FG，觀察其中和 △ABF 全等的三角形有 a 個，和 △BCF 全等的三角形有 b 個（以上皆含 △ABF、△BCF），則 a＋b＝？\n\n○ (A) 12\n○ (B) 10\n○ (C) 9\n○ (D) 8",
+    "answer": "(A) 12",
+    "explanation": "正五邊形內角108°，與△ABF(36°-72°-72°)全等有ABF、AFG、AGE、DCF、CDG、BCH、EDH共7個；與△BCF(36°-36°-108°)全等有BCF、FDG、DEG、CGF、CDH共5個。a＋b＝7＋5＝12，選(A)。",
+    "mistakeNote": "關鍵在「系統性列舉、不要漏數」！正五邊形對角線切割出的圖形中，注意中間新連的 FG 會多造出 1 個 36°-72°-72° 的 △AFG 與 1 個 36°-36°-108° 的 △CGF、△FDG！建議依照「鈍角 108°」與「銳角 72°」兩種等腰三角形分類依序點數。",
+    "diagramUrl": "assets/questions/q_math_pentagon_congruent_triangles_count_841.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
     "isMastered": false,
