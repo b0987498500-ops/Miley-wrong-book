@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v775';
+const STORAGE_KEY = 'miley_wrong_questions_v776';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28473,6 +28473,72 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) a little",
     "explanation": "money 不可數，且語氣肯定「還有一點夠買」，用 a little。故選 (A)。",
     "mistakeNote": "數量詞兩步判斷：1. 先看名詞可不可數：money 不可數用 little／a little；可數複數名詞用 few／a few。2. 再看語氣：有「a」表肯定（還有一點）；沒「a」表否定（幾乎沒有）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_present_perfect_five_times_has_read_843",
+    "subject": "英文",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-29",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "英文／九上／現在完成式經驗用法（five times 與 has read）",
+    "errorReason": "觀念不懂",
+    "question": "Vicky likes this book very much. She _______ it five times.\n\n○ (A) reads\n○ (B) read\n○ (C) had read\n○ (D) has read",
+    "answer": "(D) has read",
+    "explanation": "「five times（五次）」表示從過去累積到現在的經驗，且前句 likes 為現在時態，故用現在完成式 has read。選 (D)。",
+    "mistakeNote": "看到次數（once／twice／five times）且未給過去時間點，表累積至今的經驗，鎖定現在完成式（have/has + p.p.）；前句為現在式 likes，不可選過去完成式 had read。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_present_continuous_look_relative_clause_844",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-29",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "英文／文法／現在進行式（Look!）與形容詞子句主詞辨識",
+    "errorReason": "觀念不懂",
+    "question": "Look! The pet dog Jenny bought for me _______ up and down over there.\n\n○ (A) jump\n○ (B) jumps\n○ (C) jumped\n○ (D) is jumping",
+    "answer": "(D) is jumping",
+    "explanation": "句首「Look!」提示動作正在發生，須用現在進行式（is + V-ing）；真正主詞為單數 The pet dog，故選 (D) is jumping。",
+    "mistakeNote": "1.「Jenny bought for me」是省略關代的形容詞子句，修飾單數主詞「The pet dog」，別被 me 干擾；2.「Look! / Listen!」提示當下正在發生的動作，必用現在進行式。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_eng_one_of_plural_noun_children_845",
+    "subject": "英文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-29",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "英文／文法／不定代名詞（One of ＋ 複數名詞 ＋ 單數動詞）",
+    "errorReason": "觀念不懂",
+    "question": "One of _______ likes to go swimming on holidays. But the others don't.\n\n○ (A) the woman\n○ (B) my friend\n○ (C) my children\n○ (D) child",
+    "answer": "(C) my children",
+    "explanation": "「One of ＋ 複數名詞」表示「……之一」，後方必須接複數名詞，唯一複數選項為 my children。故選 (C)。",
+    "mistakeNote": "「One of ＋ 複數名詞 ＋ 單數動詞」黃金公式！of 後面一定要接「複數名詞」（my children），而整個主詞核心是 One（其中之一），故動詞用單數 likes。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
