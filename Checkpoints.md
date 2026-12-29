@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.89] - 2026-12-29
+- **新增錯題收錄（自然／理化／九上：伏特計並聯、安培計串聯與正負極接法）**：
+  - 收錄 `q_sci_phys_voltmeter_ammeter_resistance_setup_846`（附四選項電路接線圖，正解 `(A)`）至本週 `2026-12-28` 複習清單（九上 `9a`）。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v777`，`sw.js` 升級為 `miley-pwa-cache-v7.60`。
+
 ## [v7.88] - 2026-12-29
 - **新增 3 道錯題收錄（英文／文法：現在完成式經驗、現在進行式與關係子句主詞、One of ＋ 複數名詞）**：
   - 收錄 `q_eng_present_perfect_five_times_has_read_843`（九上 `9a`，正解 `(D) has read`）、`q_eng_present_continuous_look_relative_clause_844`（複習 `review`，正解 `(D) is jumping`）與 `q_eng_one_of_plural_noun_children_845`（複習 `review`，正解 `(C) my children`），均為純文字題（`diagramUrl: ""`）並歸入本週 `2026-12-28` 複習清單。

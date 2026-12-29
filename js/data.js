@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v776';
+const STORAGE_KEY = 'miley_wrong_questions_v777';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28540,6 +28540,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "「One of ＋ 複數名詞」表示「……之一」，後方必須接複數名詞，唯一複數選項為 my children。故選 (C)。",
     "mistakeNote": "「One of ＋ 複數名詞 ＋ 單數動詞」黃金公式！of 後面一定要接「複數名詞」（my children），而整個主詞核心是 One（其中之一），故動詞用單數 likes。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_phys_voltmeter_ammeter_resistance_setup_846",
+    "subject": "自然/理化",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-29",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "自然／理化／九上／伏特計並聯、安培計串聯與正負極接法",
+    "errorReason": "觀念不懂",
+    "question": "小佳用伏特計及安培計測量一鎳鉻絲的電阻，下列各圖中，哪一種接法是正確的？\n（請對照附圖中由左至右 (A)、(B)、(C)、(D) 四個電路接線圖）\n\n○ (A) 如附圖 (A) 所示接法\n○ (B) 如附圖 (B) 所示接法\n○ (C) 如附圖 (C) 所示接法\n○ (D) 如附圖 (D) 所示接法",
+    "answer": "(A) 如附圖 (A) 所示接法",
+    "explanation": "伏特計須與電阻並聯、安培計須與電阻串聯，且兩者「＋」極皆應接向電池正極、「－」極皆應接向電池負極。(B)兩電表互換；(C)安培計正負反接；(D)兩表接線與正負極有誤。故選 (A)。",
+    "mistakeNote": "電表接法兩大口訣：1.「伏特並聯、安培串聯」：測鎳鉻絲 BC 的電壓要並聯（V 跨接於 B、C 兩端），測電流要串聯（A 串入主電路）。2.「正進負出」：電表「＋」接電池正極、「－」接電池負極，絕不能反接！",
+    "diagramUrl": "assets/questions/q_sci_phys_voltmeter_ammeter_resistance_setup_846.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
     "isMastered": false,
