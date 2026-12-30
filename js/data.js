@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v777';
+const STORAGE_KEY = 'miley_wrong_questions_v778';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28562,6 +28562,28 @@ const INITIAL_SEED_DATA = [
     "explanation": "伏特計須與電阻並聯、安培計須與電阻串聯，且兩者「＋」極皆應接向電池正極、「－」極皆應接向電池負極。(B)兩電表互換；(C)安培計正負反接；(D)兩表接線與正負極有誤。故選 (A)。",
     "mistakeNote": "電表接法兩大口訣：1.「伏特並聯、安培串聯」：測鎳鉻絲 BC 的電壓要並聯（V 跨接於 B、C 兩端），測電流要串聯（A 串入主電路）。2.「正進負出」：電表「＋」接電池正極、「－」接電池負極，絕不能反接！",
     "diagramUrl": "assets/questions/q_sci_phys_voltmeter_ammeter_resistance_setup_846.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_bio_digestive_system_pork_knuckle_847",
+    "subject": "自然/生物",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-30",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "自然／生物／消化系統（食道、胃、小腸與三大養分分解吸收）",
+    "errorReason": "觀念不懂",
+    "question": "小真為外婆慶生時，吃了一碗豬腳麵線。如圖為消化系統示意圖，則下列關於食物消化過程的敘述何者正確？【95 年第 1 次基測】\n\n○ (A) 若食物不乾淨，會使得甲處水分吸收減少，導致拉肚子\n○ (B) 麵線到達乙處，才開始消化分解\n○ (C) 食物中的脂肪主要在乙處進行消化吸收\n○ (D) 豬腳的養分到達丙處才被消化為小分子後加以吸收",
+    "answer": "(D) 豬腳的養分到達丙處才被消化為小分子後加以吸收",
+    "explanation": "圖中甲為食道、乙為胃、丙為小腸。\n(A) 錯誤：大腸吸收剩餘水分，甲為食道不吸收水分。\n(B) 錯誤：麵線（澱粉）在口腔即開始初步分解。\n(C) 錯誤：脂肪主要在丙（小腸）消化吸收。\n(D) 正確：豬腳含蛋白質與脂質，在丙（小腸）完全分解為小分子並吸收。",
+    "mistakeNote": "澱粉在「口腔」開始分解；蛋白質在「胃」開始分解；脂質只在「小腸」分解。所有養分最終都在「小腸」完全分解並被絨毛吸收。",
+    "diagramUrl": "assets/questions/q_sci_bio_digestive_system_pork_knuckle_847.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
     "isMastered": false,

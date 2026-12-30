@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.90] - 2026-12-30
+- **新增錯題收錄（自然／生物／複習：消化系統與三大養分分解吸收）**：
+  - 收錄 `q_sci_bio_digestive_system_pork_knuckle_847`（附消化系統示意圖，正解 `(D)`）至本週 `2026-12-28` 複習清單（複習 `review`）。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v778`，`index.html` 同步更新 `sw.js?v=567` 與 `js/data.js?v=775`，`sw.js` 升級為 `miley-pwa-cache-v7.61`。
+
 ## [v7.89] - 2026-12-29
 - **新增錯題收錄（自然／理化／九上：伏特計並聯、安培計串聯與正負極接法）**：
   - 收錄 `q_sci_phys_voltmeter_ammeter_resistance_setup_846`（附四選項電路接線圖，正解 `(A)`）至本週 `2026-12-28` 複習清單（九上 `9a`）。
