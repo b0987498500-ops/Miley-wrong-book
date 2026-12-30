@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v780';
+const STORAGE_KEY = 'miley_wrong_questions_v781';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28693,6 +28693,72 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) 動心忍性，曾益其所不能",
     "explanation": "意指這些挫折能震撼他的心靈，堅忍他的性情，增加他所欠缺的能力，最符合「逆境激發潛能」之意，故選 (A)。",
     "mistakeNote": "「曾益其所不能」的「曾」通「增」；(B) 指犯錯後改過，(C) 指他人臉色與聲音提醒後才明白，(D) 指國家缺乏憂患易滅亡。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chi_mencius_writing_technique_853",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-30",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／寫作手法／孟子《生於憂患死於安樂》",
+    "errorReason": "觀念不懂",
+    "question": "有關《生於憂患死於安樂》一文的寫作手法，下列何者有誤？\n\n○ (A) 開頭連用六個排比句，列舉歷代名臣發跡的史實\n○ (B) 先舉例論證，再從個人到國家，層層推衍出結論\n○ (C) 以「順敘法」完整描述六位歷史人物的生平事蹟\n○ (D) 用正反對比，點出「生於憂患，死於安樂」之理。",
+    "answer": "(C) 以「順敘法」完整描述六位歷史人物的生平事蹟",
+    "explanation": "(C) 本文並非以順敘法描述人物生平，僅擷取他們在微賤時備受考驗、最終被提拔的「客觀結果」作為例證。(D) 由第二段可知。故選 (C)。",
+    "mistakeNote": "本文為「論說文」（先例證後議論），並非記敘文「順敘法」，六位名臣僅擷取「出身微賤而後大任」的事例。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chi_typo_correct_usage_854",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-30",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／字形辨析／汲取・遺憾・另闢蹊徑・招致",
+    "errorReason": "審題不清",
+    "question": "下列文句，何者用字完全正確？\n\n○ (A) 遭遇挫折時，我們應動心忍性，從中及取經驗\n○ (B) 這個計畫的失敗讓他深感遺撼，至今仍難以釋懷\n○ (C) 這個方法並不能根本解決問題，我們最好另闢蹊徑\n○ (D) 國家若無敵國外患，便容易流於安逸，最後招至滅亡。",
+    "answer": "(C) 這個方法並不能根本解決問題，我們最好另闢蹊徑",
+    "explanation": "(A)「及」取→汲。(B) 遺「撼」→憾。(D) 招「至」→致。故選 (C)。",
+    "mistakeNote": "注意「汲取」（從井裡取水→吸取經驗）、「遺憾」（心部）、「招致」（導致、引來）、「另闢蹊徑」（小路）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chi_pronunciation_fu_four_times_855",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-30",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／一字多音／「拂」字讀音辨析（ㄈㄨˊ vs ㄅㄧˋ）",
+    "errorReason": "觀念不懂",
+    "question": "「『拂』曉時分，微風輕『拂』，這位法家『拂』士，不畏行『拂』亂其所為，仍堅定自己的信念。」句中四個「拂」字讀音，依序應為下列何者？\n\n○ (A) ㄈㄨˊ／ㄈㄨˊ／ㄅㄧˋ／ㄈㄨˊ\n○ (B) ㄈㄨˊ／ㄈㄨˊ／ㄅㄧˋ／ㄅㄧˋ\n○ (C) ㄅㄧˋ／ㄈㄨˊ／ㄅㄧˋ／ㄈㄨˊ\n○ (D) ㄈㄨˊ／ㄅㄧˋ／ㄅㄧˋ／ㄈㄨˊ。",
+    "answer": "(A) ㄈㄨˊ／ㄈㄨˊ／ㄅㄧˋ／ㄈㄨˊ",
+    "explanation": "「拂曉」天微明、「輕拂」輕掠、「行拂亂其所為」違背阻撓，皆讀 ㄈㄨˊ；「法家拂士」之「拂」通「弼」（輔佐），讀 ㄅㄧˋ。故選 (A)。",
+    "mistakeNote": "只有「法家拂（ㄅㄧˋ）士」讀 ㄅㄧˋ（通「弼」，輔佐賢臣）；其餘「拂曉」、「輕拂」、「行拂亂其所為（違背）」皆讀 ㄈㄨˊ。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
