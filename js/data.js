@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v779';
+const STORAGE_KEY = 'miley_wrong_questions_v780';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28671,6 +28671,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) (甲)(乙)(丙)",
     "explanation": "滲透作用專指「水分子」通過細胞膜的擴散現象：(甲)(乙)(丙) 皆為水分進出細胞所致；(丁) 鉀離子屬於溶質，須經細胞膜上運輸蛋白進出，故選 (A)。",
     "mistakeNote": "「滲透作用」只限定「水分子」通過細胞膜！離子、葡萄糖或氣體進出細胞屬於擴散作用或運輸蛋白協助，不算滲透作用。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chi_mencius_born_in_sorrow_852",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-30",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／文言文閱讀／孟子《生於憂患死於安樂》（逆境激發潛能）",
+    "errorReason": "觀念不懂",
+    "question": "《生於憂患死於安樂》一文中，哪句話最能呼應「逆境能激發潛能，使人成長」的觀點？\n\n○ (A) 動心忍性，曾益其所不能\n○ (B) 人恆過，然後能改\n○ (C) 徵於色，發於聲，而後喻\n○ (D) 入則無法家拂士，出則無敵國外患者，國恆亡。",
+    "answer": "(A) 動心忍性，曾益其所不能",
+    "explanation": "意指這些挫折能震撼他的心靈，堅忍他的性情，增加他所欠缺的能力，最符合「逆境激發潛能」之意，故選 (A)。",
+    "mistakeNote": "「曾益其所不能」的「曾」通「增」；(B) 指犯錯後改過，(C) 指他人臉色與聲音提醒後才明白，(D) 指國家缺乏憂患易滅亡。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
