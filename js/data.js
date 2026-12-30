@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v778';
+const STORAGE_KEY = 'miley_wrong_questions_v779';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28584,6 +28584,94 @@ const INITIAL_SEED_DATA = [
     "explanation": "圖中甲為食道、乙為胃、丙為小腸。\n(A) 錯誤：大腸吸收剩餘水分，甲為食道不吸收水分。\n(B) 錯誤：麵線（澱粉）在口腔即開始初步分解。\n(C) 錯誤：脂肪主要在丙（小腸）消化吸收。\n(D) 正確：豬腳含蛋白質與脂質，在丙（小腸）完全分解為小分子並吸收。",
     "mistakeNote": "澱粉在「口腔」開始分解；蛋白質在「胃」開始分解；脂質只在「小腸」分解。所有養分最終都在「小腸」完全分解並被絨毛吸收。",
     "diagramUrl": "assets/questions/q_sci_bio_digestive_system_pork_knuckle_847.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_bio_leaf_epidermis_stoma_848",
+    "subject": "自然/生物",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-30",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "自然／生物／植物葉的表皮細胞、保衛細胞與氣孔構造",
+    "errorReason": "觀念不懂",
+    "question": "如圖是植物葉的表皮構造，請依圖選出下列敘述何者正確？\n\n○ (A) 丙多分布於葉的上表皮\n○ (B) 甲、乙細胞均含有細胞核及細胞壁\n○ (C) 乙細胞為保衛細胞具保護作用\n○ (D) 甲細胞含葉綠體，可行光合作用",
+    "answer": "(B) 甲、乙細胞均含有細胞核及細胞壁",
+    "explanation": "圖中甲為表皮細胞、乙為保衛細胞、丙為氣孔。\n(A) 錯誤：陸生植物氣孔多分布於下表皮。\n(B) 正確：甲、乙皆為植物細胞，均有細胞核與細胞壁。\n(C) 錯誤：具保護作用的是甲（表皮細胞）。\n(D) 錯誤：甲不含葉綠體，乙才含葉綠體。",
+    "mistakeNote": "「表皮細胞（甲）」無葉綠體、主要負責保護；「保衛細胞（乙）」呈半月形、含葉綠體，負責控制氣孔（丙）開閉。",
+    "diagramUrl": "assets/questions/q_sci_bio_leaf_epidermis_stoma_848.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_bio_endocrine_parathyroid_calcium_849",
+    "subject": "自然/生物",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-30",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "自然／生物／內分泌系統（副甲狀腺調節血鈣與血磷）",
+    "errorReason": "觀念不懂",
+    "question": "阿森最近肌肉常常有抽搐的現象，可能是血液內鈣和磷濃度調節失常所造成，請問這是如圖哪一個內分泌腺體所控制？（註：戊包埋於甲中）\n\n○ (A) 甲\n○ (B) 戊\n○ (C) 丙\n○ (D) 丁",
+    "answer": "(B) 戊",
+    "explanation": "圖中戊為包埋於甲（甲狀腺）中的「副甲狀腺」，分泌副甲狀腺素調節血液中鈣、磷濃度，失常易導致肌肉抽搐；甲為甲狀腺、丙為腦垂腺、丁為腎上腺，故選 (B)。",
+    "mistakeNote": "調節血鈣與血磷濃度的是「副甲狀腺（戊）」，不是「甲狀腺（甲）」！副甲狀腺素不足易引起肌肉抽搐。",
+    "diagramUrl": "assets/questions/q_sci_bio_endocrine_parathyroid_calcium_849.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_bio_transpiration_vaseline_table_850",
+    "subject": "自然/生物",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-30",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "自然／生物／植物蒸散作用與葉片上下表皮氣孔分布實驗",
+    "errorReason": "審題不清",
+    "question": "取帶有等數量葉片的鴨跖草條，做不同的處理如表，而後放入盛有等量水的 100 mL 量筒中，置於陽光充足的室外 4 小時。試判斷下列分析何者錯誤？\n\n○ (A) 比較甲、丁量筒可判斷出莖表皮與蒸散作用的關聯\n○ (B) 比較乙、丙量筒可判斷出葉的上下表皮其氣孔分布的多寡\n○ (C) 比較乙、丁量筒可判斷出葉對蒸散作用的影響\n○ (D) 4 小時後以甲量筒的水位最高",
+    "answer": "(D) 4 小時後以甲量筒的水位最高",
+    "explanation": "(A)(B)(C) 正確：甲丁對照莖表皮、乙丙對照上下表皮氣孔數、乙丁對照葉片下表皮對蒸散作用之影響。\n(D) 錯誤：氣孔主要在葉的下表皮，乙（下表皮塗凡士林）蒸散最少、水位最高。",
+    "mistakeNote": "陸生植物氣孔主要分布在葉的「下表皮」，將下表皮塗凡士林堵住氣孔（乙組）蒸散最慢，剩餘水量最多（水位最高），而非塗莖的甲組。",
+    "diagramUrl": "assets/questions/q_sci_bio_transpiration_vaseline_table_850.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_bio_osmosis_examples_851",
+    "subject": "自然/生物",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2026-12-30",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "自然／生物／滲透作用定義（水分子通過細胞膜）",
+    "errorReason": "觀念不懂",
+    "question": "下列與滲透作用相關的敘述有哪些？(甲) 水分穿透紅血球細胞膜的現象；(乙) 醃製泡菜的製作過程；(丙) 植物細胞置於鹽水中，細胞膜與細胞壁明顯分離開來；(丁) 鉀離子能進入細胞中。\n\n○ (A) (甲)(乙)(丙)\n○ (B) (甲)(乙)(丁)\n○ (C) (甲)(丙)(丁)\n○ (D) (甲)(乙)(丙)(丁)",
+    "answer": "(A) (甲)(乙)(丙)",
+    "explanation": "滲透作用專指「水分子」通過細胞膜的擴散現象：(甲)(乙)(丙) 皆為水分進出細胞所致；(丁) 鉀離子屬於溶質，須經細胞膜上運輸蛋白進出，故選 (A)。",
+    "mistakeNote": "「滲透作用」只限定「水分子」通過細胞膜！離子、葡萄糖或氣體進出細胞屬於擴散作用或運輸蛋白協助，不算滲透作用。",
+    "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
     "isMastered": false,
