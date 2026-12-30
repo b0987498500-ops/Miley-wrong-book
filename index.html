@@ -56,7 +56,7 @@
       // Register Service Worker
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js?v=565').then(function (reg) {
+          navigator.serviceWorker.register('sw.js?v=566').then(function (reg) {
             if (typeof reg.update === 'function') {
               reg.update();
             }
@@ -270,6 +270,13 @@
               class="sync-nav-btn notes-cross-link-btn" title="開啟麥麥筆記手帳（支援雙向傳送門聯動）">
               <i class="fa-solid fa-book-bookmark" style="color: #f59e0b;"></i>
               <span>麥麥筆記</span>
+            </a>
+
+            <!-- 前往麥麥三模複習跨站捷徑按鈕 -->
+            <a href="https://b0987498500-ops.github.io/maimai-review/" target="_blank" rel="noopener"
+              class="sync-nav-btn notes-cross-link-btn" title="前往麥麥三模複習進度總控台">
+              <i class="fa-solid fa-graduation-cap" style="color: #60a5fa;"></i>
+              <span>三模複習</span>
             </a>
 
             <!-- 跨裝置進度同步 Popover 按鈕與浮動選單 (靠右功能區) -->
@@ -713,15 +720,16 @@
                 <div class="review-header">
                   <div class="review-mode-info">
                     <h3><i class="fa-solid fa-calendar-check" style="color: #6366f1;"></i> 每週錯題複習</h3>
-                    <div class="review-scope-filter-group" id="review-scope-filter-group" role="group" aria-label="學期進度與模擬考複習範圍篩選">
+                    <div class="review-scope-filter-group" id="review-scope-filter-group" role="group"
+                      aria-label="學期進度與模擬考複習範圍篩選">
                       <button type="button" id="btn-scope-9a" class="btn-scope-filter scope-9a" data-scope="9a"
                         title="僅顯示「九上進度（段考範圍）」題目；再次點擊恢復顯示全部">
                         <i class="fa-solid fa-book-open"></i>
                         <span>九上</span>
                         <span class="scope-count-pill" id="scope-count-9a">0</span>
                       </button>
-                      <button type="button" id="btn-scope-review" class="btn-scope-filter scope-review" data-scope="review"
-                        title="僅顯示「七上～八下（模擬考複習範圍）」題目；再次點擊恢復顯示全部">
+                      <button type="button" id="btn-scope-review" class="btn-scope-filter scope-review"
+                        data-scope="review" title="僅顯示「七上～八下（模擬考複習範圍）」題目；再次點擊恢復顯示全部">
                         <i class="fa-solid fa-layer-group"></i>
                         <span>複習</span>
                         <span class="scope-count-pill" id="scope-count-review">0</span>
@@ -875,8 +883,7 @@
                         </div>
                       </div>
                       <div class="card-top-actions">
-                        <span id="btn-card-scope-toggle" class="btn-card-scope-badge scope-9a"
-                          title="此題考試範圍歸類">
+                        <span id="btn-card-scope-toggle" class="btn-card-scope-badge scope-9a" title="此題考試範圍歸類">
                           <i class="fa-solid fa-book-open" id="fc-scope-icon"></i>
                           <span id="fc-scope-label">九上</span>
                         </span>
@@ -898,7 +905,8 @@
                     <div class="card-grid-split">
                       <!-- Clean Stem & Diagram -->
                       <div class="card-body-stem">
-                        <button type="button" id="fc-page-memo-banner" class="page-memo-banner hidden" title="點擊編輯這題註記"></button>
+                        <button type="button" id="fc-page-memo-banner" class="page-memo-banner hidden"
+                          title="點擊編輯這題註記"></button>
                         <div id="fc-stem-text" class="stem-katex-text"></div>
                         <div id="fc-diagram-container" class="fc-diagram-container hidden">
                           <img id="fc-diagram-img" src="" alt="題目圖形">
@@ -1127,7 +1135,8 @@
   <div id="scratchpad-overlay" class="scratchpad-overlay hidden">
     <!-- Floating Controls Toolbar -->
     <div id="scratchpad-floating-toolbar" class="scratchpad-floating-toolbar">
-      <div class="toolbar-title" title="按住拖曳移動草稿工具列位置"><i class="fa-solid fa-grip-vertical" style="opacity: 0.65;"></i> <i class="fa-solid fa-pen-ruler" style="color: var(--accent-primary);"></i> 草稿
+      <div class="toolbar-title" title="按住拖曳移動草稿工具列位置"><i class="fa-solid fa-grip-vertical" style="opacity: 0.65;"></i>
+        <i class="fa-solid fa-pen-ruler" style="color: var(--accent-primary);"></i> 草稿
       </div>
       <div class="toolbar-divider"></div>
 
@@ -1160,9 +1169,12 @@
             class="fa-solid fa-arrow-pointer"></i> 滑鼠</button>
         <button id="scratch-eraser-btn" class="scratch-btn scratch-tool-btn" title="切換橡皮擦（擦除局部筆劃）"><i
             class="fa-solid fa-eraser"></i> 擦除</button>
-        <button id="scratch-undo-btn" class="scratch-btn" title="上一筆畫（復原）"><i class="fa-solid fa-arrow-left"></i> 上一筆</button>
-        <button id="scratch-redo-btn" class="scratch-btn" title="下一筆畫（重做）"><i class="fa-solid fa-arrow-right"></i> 下一筆</button>
-        <button id="scratch-clear-btn" class="scratch-btn" title="清除所有筆劃"><i class="fa-solid fa-trash-can"></i> 清空</button>
+        <button id="scratch-undo-btn" class="scratch-btn" title="上一筆畫（復原）"><i class="fa-solid fa-arrow-left"></i>
+          上一筆</button>
+        <button id="scratch-redo-btn" class="scratch-btn" title="下一筆畫（重做）"><i class="fa-solid fa-arrow-right"></i>
+          下一筆</button>
+        <button id="scratch-clear-btn" class="scratch-btn" title="清除所有筆劃"><i class="fa-solid fa-trash-can"></i>
+          清空</button>
         <button id="scratch-close-btn" class="scratch-btn btn-close-scratch" title="關閉草稿區並清除所有筆劃（還原乾淨畫面）"><i
             class="fa-solid fa-xmark"></i> 關閉</button>
       </div>
@@ -1441,7 +1453,7 @@
 
 
   <!-- Main JavaScript App Modules -->
-  <script src="js/data.js?v=773"></script>
+  <script src="js/data.js?v=774"></script>
   <script src="js/utils/katex_render.js?v=216"></script>
   <script src="js/utils/pdf_export.js?v=216"></script>
   <script src="js/modules/upload.js?v=216"></script>
