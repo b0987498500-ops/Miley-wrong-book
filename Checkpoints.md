@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.97] - 2027-01-01
+- **新增錯題收錄（國文／複習：雙聲複詞與疊韻複詞辨析）**：
+  - 收錄 `q_chi_alliteration_double_consonant_861`（純文字題，不放截圖）至本週 `2026-12-28` 複習清單（複習 `review`），正解為 `(B) 彷彿／吩咐／嵌崎`。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v785`，`index.html` 同步更新 `sw.js?v=574` 與 `js/data.js?v=782`，`sw.js` 升級為 `miley-pwa-cache-v7.68`。
+
 ## [v7.96] - 2027-01-01
 - **新增 2 道錯題收錄（國文／複習：詞性辨析、〈木蘭詩〉實數與虛數）**：
   - 收錄 `q_chi_pos_noun_verb_yi_859`（正解 `(A)`）與 `q_chi_mulan_virtual_number_nine_860`（正解 `(D)`），均為純文字題（`diagramUrl: ""`）並歸入本週 `2026-12-28` 複習清單（複習 `review`）。

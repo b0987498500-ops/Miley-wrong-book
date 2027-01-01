@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v784';
+const STORAGE_KEY = 'miley_wrong_questions_v785';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28869,6 +28869,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(D) 「九」死一生",
     "explanation": "(A) 實數：禮義廉恥四維、忠孝仁愛信義和平八德。\n(B) 實數：古人拜八次結為異姓兄弟。\n(C) 實數：指《易經》乾卦第九五爻（帝王之位）。\n(D) 虛數：「九」形容極多、極危險，故選 (D)。",
     "mistakeNote": "「九死一生」的「九」為虛數（極多）；「四維八德」、「八拜之交」、「九五之尊」皆為確切實數。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chi_alliteration_double_consonant_861",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2027-01-01",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／語詞結構／雙聲複詞與疊韻複詞辨析",
+    "errorReason": "觀念不懂",
+    "question": "下列哪一個選項的詞，都是雙聲複詞？\n\n○ (A) 徘徊／坎坷／窈窕\n○ (B) 彷彿／吩咐／嵌崎\n○ (C) 參差／蹉跎／躊躇\n○ (D) 嬋娟／慷慨／駱駝",
+    "answer": "(B) 彷彿／吩咐／嵌崎",
+    "explanation": "(A) 錯誤：徘徊（疊韻）、坎坷（雙聲）、窈窕（疊韻）。\n(B) 正確：彷彿（ㄈ）、吩咐（ㄈ）、嵌崎（ㄑ）皆為雙聲複詞。\n(C) 錯誤：蹉跎（疊韻）。\n(D) 錯誤：嬋娟（疊韻）、駱駝（疊韻）。",
+    "mistakeNote": "「雙聲」指兩個字的聲母相同（如 ㄈ、ㄑ）；「疊韻」指兩個字的韻母相同（如 徘徊 ㄞ、窈窕 ㄧㄠ、蹉跎 ㄨㄛ、駱駝 ㄨㄛ）。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
