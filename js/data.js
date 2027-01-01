@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v782';
+const STORAGE_KEY = 'miley_wrong_questions_v783';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28781,6 +28781,50 @@ const INITIAL_SEED_DATA = [
     "answer": "(B) 甲午戰爭",
     "explanation": "1894–1895 甲午戰爭北洋艦隊全滅，證明只改器物不改制度行不通，故選 (B)。",
     "mistakeNote": "清末改革三階段：器物（自強運動）→ 甲午戰敗破產；制度（戊戌變法、立憲運動）→ 失敗引發辛亥革命；思想（新文化運動）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_liugongjun_taipei_857",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2027-01-01",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "社會／歷史／臺灣史／清代水利工程（瑠公圳與臺北）",
+    "errorReason": "觀念不懂",
+    "question": "如圖為瑠公圳原址紀念碑，若要和此碑拍照留念，應該前往以下哪一地區？\n\n○ (A) 臺北\n○ (B) 彰化\n○ (C) 基隆\n○ (D) 鳳山。",
+    "answer": "(A) 臺北",
+    "explanation": "清代郭錫瑠父子興建「瑠公圳」灌溉大臺北盆地，故原址紀念碑位於臺北，選 (A)。",
+    "mistakeNote": "清代三大水圳必背：臺北「瑠公圳」、彰化「八堡圳」、高雄鳳山「曹公圳」。",
+    "diagramUrl": "assets/questions/q_soc_hist_liugongjun_taipei_857.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_babaojun_lugang_858",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2027-01-01",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "社會／歷史／臺灣史／清代水利工程（八堡圳與彰化鹿港）",
+    "errorReason": "觀念不懂",
+    "question": "若到鹿港地區遊玩時，可順道參觀當地哪一水利工程遺址？\n\n○ (A) 嘉南大圳\n○ (B) 瑠公圳\n○ (C) 八堡圳\n○ (D) 曹公圳。",
+    "answer": "(C) 八堡圳",
+    "explanation": "彰化地區為八堡圳水利工程，故選 (C)。",
+    "mistakeNote": "鹿港位於彰化，清代施世榜興建「八堡圳」灌溉彰化平原；嘉南大圳為日治時期八田與一興建（雲嘉南）。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
