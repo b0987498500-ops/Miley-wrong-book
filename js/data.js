@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v786';
+const STORAGE_KEY = 'miley_wrong_questions_v787';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28936,6 +28936,50 @@ const INITIAL_SEED_DATA = [
     "explanation": "排除地球後，類地行星（岩石、金屬）只剩水星（＜1 AU）、金星（＜1 AU）、火星（＞1 AU）三顆。\n乙、丁皆為類地行星，當老師翻開「丁」的距離為「大於 1 的數字」，即可確定丁必為火星，進而推得「乙不是水星就是金星」，故選 (D)。",
     "mistakeNote": "排除地球後類地行星只剩水、金、火三顆，僅火星距太陽＞1 AU；由「丁＞1 AU」確定丁＝火星，即可排除法推得乙＝水星或金星。",
     "diagramUrl": "assets/questions/q_sci_earth_solar_system_planets_au_863.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_earth_terrestrial_planets_orbit_864",
+    "subject": "自然",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2027-01-01",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "自然／地科／九上／太陽系類地行星軌道順序",
+    "errorReason": "觀念不懂",
+    "question": "附圖為類地行星示意圖，關於各行星名稱的配對，下列何者錯誤？\n\n○ (A) A 為水星\n○ (B) B 為金星\n○ (C) C 是地球\n○ (D) D 為木星",
+    "answer": "(D) D 為木星",
+    "explanation": "類地行星由內而外依序為水星（A）、金星（B）、地球（C）、火星（D）。木星屬於類木行星，故 (D) 錯誤。",
+    "mistakeNote": "八大行星順序：水、金、地、火（類地行星，岩石金屬）；木、土、天、海（類木行星，氣體冰塊）。",
+    "diagramUrl": "assets/questions/q_sci_earth_terrestrial_planets_orbit_864.png",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_earth_milky_way_solar_position_865",
+    "subject": "自然",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2027-01-01",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "自然／地科／九上／銀河系側面構造與太陽系位置",
+    "errorReason": "觀念不懂",
+    "question": "附圖為銀河系的側面圖，而太陽系應位居圖中何處？\n\n○ (A) 甲\n○ (B) 乙\n○ (C) 丙\n○ (D) 丁",
+    "answer": "(C) 丙",
+    "explanation": "銀河系直徑約 10 萬光年，太陽系距離銀河系中心約 3 萬光年，位居盤面上的丙處，故選 (C)。",
+    "mistakeNote": "太陽系不在銀河系中心（乙），也不在邊緣（丁）或上方（甲），而是位於距離中心約 3 萬光年的旋臂盤面上（丙）。",
+    "diagramUrl": "assets/questions/q_sci_earth_milky_way_solar_position_865.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
     "isMastered": false,

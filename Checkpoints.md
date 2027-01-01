@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.99] - 2027-01-01
+- **新增 2 道錯題收錄（自然／地科／九上：類地行星順序、銀河系與太陽系位置）**：
+  - 收錄 `q_sci_earth_terrestrial_planets_orbit_864`（附類地行星軌道圖，正解 `(D) D 為木星`）與 `q_sci_earth_milky_way_solar_position_865`（附銀河系側面圖，正解 `(C) 丙`）至本週 `2026-12-28` 複習清單（九上 `9a`）。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v787`，`index.html` 同步更新 `sw.js?v=576` 與 `js/data.js?v=784`，`sw.js` 升級為 `miley-pwa-cache-v7.70`。
+
 ## [v7.98] - 2027-01-01
 - **新增 2 道錯題收錄（自然／地科／九上：天文單位 AU 與光年、類地與類木行星推論）**：
   - 收錄 `q_sci_earth_astronomy_units_au_ly_862`（純文字，正解 `(B)`）與 `q_sci_earth_solar_system_planets_au_863`（附海報行星資料表，正解 `(D)`）至本週 `2026-12-28` 複習清單（九上 `9a`）。
