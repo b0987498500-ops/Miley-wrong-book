@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v781';
+const STORAGE_KEY = 'miley_wrong_questions_v782';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28759,6 +28759,28 @@ const INITIAL_SEED_DATA = [
     "answer": "(A) ㄈㄨˊ／ㄈㄨˊ／ㄅㄧˋ／ㄈㄨˊ",
     "explanation": "「拂曉」天微明、「輕拂」輕掠、「行拂亂其所為」違背阻撓，皆讀 ㄈㄨˊ；「法家拂士」之「拂」通「弼」（輔佐），讀 ㄅㄧˋ。故選 (A)。",
     "mistakeNote": "只有「法家拂（ㄅㄧˋ）士」讀 ㄅㄧˋ（通「弼」，輔佐賢臣）；其餘「拂曉」、「輕拂」、「行拂亂其所為（違背）」皆讀 ㄈㄨˊ。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_soc_hist_self_strengthening_jiawu_856",
+    "subject": "社會",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2027-01-01",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "社會／歷史／清末自強運動與甲午戰爭（器物改革破產）",
+    "errorReason": "觀念不懂",
+    "question": "哪一場戰爭的戰敗宣告「只學西方船堅砲利（自強運動）」徹底破產？\n\n○ (A) 鴉片戰爭\n○ (B) 甲午戰爭\n○ (C) 八國聯軍",
+    "answer": "(B) 甲午戰爭",
+    "explanation": "1894–1895 甲午戰爭北洋艦隊全滅，證明只改器物不改制度行不通，故選 (B)。",
+    "mistakeNote": "清末改革三階段：器物（自強運動）→ 甲午戰敗破產；制度（戊戌變法、立憲運動）→ 失敗引發辛亥革命；思想（新文化運動）。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",

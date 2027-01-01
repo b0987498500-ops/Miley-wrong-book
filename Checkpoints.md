@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v7.94] - 2027-01-01
+- **新增錯題收錄（社會／歷史／複習：自強運動與甲午戰爭）**：
+  - 收錄 `q_soc_hist_self_strengthening_jiawu_856`（純文字題，不放截圖）至本週 `2026-12-28` 複習清單（複習 `review`），正解為 `(B) 甲午戰爭`，依原截圖解析一句話精準照錄。
+- **快取與版本升級**：`STORAGE_KEY` 升級為 `miley_wrong_questions_v782`，`index.html` 同步更新 `sw.js?v=571` 與 `js/data.js?v=779`，`sw.js` 升級為 `miley-pwa-cache-v7.65`。
+
 ## [v7.93] - 2026-12-30
 - **新增 3 道錯題收錄（國文／複習：《生於憂患死於安樂》寫作手法、字形辨析、「拂」字讀音）**：
   - 收錄 `q_chi_mencius_writing_technique_853`（正解 `(C)`）、`q_chi_typo_correct_usage_854`（正解 `(C)`）與 `q_chi_pronunciation_fu_four_times_855`（正解 `(A)`）至本週 `2026-12-28` 複習清單（複習 `review`），皆為純文字題（`diagramUrl: ""`）。
