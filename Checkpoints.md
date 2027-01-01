@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v8.00] - 2027-01-01
+- **新增 2 題九上自然／地科題目（2026-12-28 週清單）**：
+  1. `q_sci_earth_rotation_east_rise_west_set_866`：地球自轉與天體東升西落現象，答案 `(D) 以上皆是`（純文字題，`diagramUrl: ""`）。
+  2. `q_sci_earth_polaris_star_trail_30deg_867`：地球自轉速率（每小時 15°）與星跡弧線，答案 `(B) 2 小時`（純文字題，直接沿用原截圖解析，`diagramUrl: ""`）。
+- 同步升級 `STORAGE_KEY` 至 `miley_wrong_questions_v788`、`index.html` (`sw.js?v=577`, `js/data.js?v=785`) 與 `sw.js` (`miley-pwa-cache-v7.71`)。
+
 ## [v7.99] - 2027-01-01
 - **新增 2 道錯題收錄（自然／地科／九上：類地行星順序、銀河系與太陽系位置）**：
   - 收錄 `q_sci_earth_terrestrial_planets_orbit_864`（附類地行星軌道圖，正解 `(D) D 為木星`）與 `q_sci_earth_milky_way_solar_position_865`（附銀河系側面圖，正解 `(C) 丙`）至本週 `2026-12-28` 複習清單（九上 `9a`）。

@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v787';
+const STORAGE_KEY = 'miley_wrong_questions_v788';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28984,7 +28984,37 @@ const INITIAL_SEED_DATA = [
     "nextReviewDate": "2026-12-28",
     "isMastered": false,
     "reviewedMondays": []
-  }
+  },
+{
+  "id": "q_sci_earth_rotation_east_rise_west_set_866",
+  "subject": "自然",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-01",
+  "mondayDate": "2026-12-28",
+  "concept": "自然／地科／九上／地球自轉與天體東升西落現象",
+  "question": "由於地球自轉的緣故，下列哪個星球對地球上的觀察者而言，有東升西落現象？\n\n○ (A) 太陽\n○ (B) 月亮\n○ (C) 天狼星\n○ (D) 以上皆是",
+  "answer": "(D) 以上皆是",
+  "explanation": "地球由西向東自轉，使地球上的觀察者看到太陽、月亮及恆星（如天狼星）皆呈現東升西落現象，故選 (D)。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "地球由西向東自轉造成「視運動」：太陽、月亮、恆星對地球觀察者而言皆為東升西落（注意：北極星位於地軸延伸線上幾乎不動）。",
+  "diagramUrl": ""
+},
+{
+  "id": "q_sci_earth_polaris_star_trail_30deg_867",
+  "subject": "自然",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-01",
+  "mondayDate": "2026-12-28",
+  "concept": "自然／地科／九上／地球自轉速率（每小時 15°）與星跡弧線",
+  "question": "如果對北極星進行夜間長時間拍攝，發現繞著北極星旋轉的星星畫出長 30 度的弧線，則推算拍攝時間為多長？\n\n○ (A) 2 分鐘\n○ (B) 2 小時\n○ (C) 6 小時\n○ (D) 12 小時",
+  "answer": "(B) 2 小時",
+  "explanation": "由於地球自轉 360 度費時 24 小時，故星星畫出長 30 度的弧線代表地球旋轉 30 度，共費時 2 小時，故選 (B)。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "地球自轉速率＝360° ÷ 24 小時＝15°／小時；看到星跡弧線 30° ÷ 15°＝2 小時。",
+  "diagramUrl": ""
+}
 ];
 
 
