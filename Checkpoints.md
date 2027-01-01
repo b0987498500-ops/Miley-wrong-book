@@ -4,6 +4,12 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v8.01] - 2027-01-01
+- **新增 2 題九上自然／地科題目（2026-12-28 週清單）**：
+  1. `q_sci_earth_revolution_summer_solstice_868`：地球公轉與四季（夏至位置判斷），答案 `(C) 丙`（含乾淨裁切示意圖 `assets/questions/q_sci_earth_revolution_summer_solstice_868.png`，直接沿用原截圖解析）。
+  2. `q_sci_polaris_star_rotation_ccw_1day_869`：地球自轉與北極星周日運動，答案 `(C) 一天轉一圈，逆時鐘`（純文字題，直接沿用原截圖解析，`diagramUrl: ""`）。
+- 同步升級 `STORAGE_KEY` 至 `miley_wrong_questions_v789`、`index.html` (`sw.js?v=578`, `js/data.js?v=786`) 與 `sw.js` (`miley-pwa-cache-v7.72`)。
+
 ## [v8.00] - 2027-01-01
 - **新增 2 題九上自然／地科題目（2026-12-28 週清單）**：
   1. `q_sci_earth_rotation_east_rise_west_set_866`：地球自轉與天體東升西落現象，答案 `(D) 以上皆是`（純文字題，`diagramUrl: ""`）。

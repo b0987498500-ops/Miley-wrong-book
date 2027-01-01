@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v788';
+const STORAGE_KEY = 'miley_wrong_questions_v789';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -29013,6 +29013,36 @@ const INITIAL_SEED_DATA = [
   "explanation": "由於地球自轉 360 度費時 24 小時，故星星畫出長 30 度的弧線代表地球旋轉 30 度，共費時 2 小時，故選 (B)。",
   "errorReason": "觀念不懂",
   "mistakeNote": "地球自轉速率＝360° ÷ 24 小時＝15°／小時；看到星跡弧線 30° ÷ 15°＝2 小時。",
+  "diagramUrl": ""
+},
+{
+  "id": "q_sci_earth_revolution_summer_solstice_868",
+  "subject": "自然",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-01",
+  "mondayDate": "2026-12-28",
+  "concept": "自然／地科／九上／地球公轉與四季（夏至位置判斷）",
+  "question": "附圖是地球公轉示意圖，請由圖判斷當地球公轉到甲點、乙點、丙點和丁點時，哪個位置正是夏至？\n\n○ (A) 甲\n○ (B) 乙\n○ (C) 丙\n○ (D) 丁",
+  "answer": "(C) 丙",
+  "explanation": "甲：冬至，乙：春分，丙：夏至，丁：秋分。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "看地軸傾斜方向：北極端朝向太陽時為夏至（丙），背向太陽時為冬至（甲），再依公轉方向依序判斷春分（乙）、秋分（丁）。",
+  "diagramUrl": "assets/questions/q_sci_earth_revolution_summer_solstice_868.png"
+},
+{
+  "id": "q_sci_polaris_star_rotation_ccw_1day_869",
+  "subject": "自然",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-01",
+  "mondayDate": "2026-12-28",
+  "concept": "自然／地科／九上／地球自轉與北極星周日運動",
+  "question": "上課時老師說天上星星會以北極星為圓心轉一圈，但小華因不專心，漏聽了多久轉一圈，以及到底是順時鐘還是逆時鐘。請問你能告訴小華嗎？\n\n○ (A) 一天轉一圈，順時鐘\n○ (B) 一年轉一圈，順時鐘\n○ (C) 一天轉一圈，逆時鐘\n○ (D) 一年轉一圈，逆時鐘",
+  "answer": "(C) 一天轉一圈，逆時鐘",
+  "explanation": "地球每天以北極星為圓心，逆時鐘方向轉一圈。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "地球自轉一圈約 24 小時（一天），面對北方觀察時，星星以北極星為中心呈「逆時鐘」方向繞轉。",
   "diagramUrl": ""
 }
 ];
