@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v783';
+const STORAGE_KEY = 'miley_wrong_questions_v784';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28825,6 +28825,50 @@ const INITIAL_SEED_DATA = [
     "answer": "(C) 八堡圳",
     "explanation": "彰化地區為八堡圳水利工程，故選 (C)。",
     "mistakeNote": "鹿港位於彰化，清代施世榜興建「八堡圳」灌溉彰化平原；嘉南大圳為日治時期八田與一興建（雲嘉南）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chi_pos_noun_verb_yi_859",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2027-01-01",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／詞性辨析／名詞與動詞（眼「翳」／「翳」住）",
+    "errorReason": "觀念不懂",
+    "question": "下列文句「　」中的字詞，何者分別作名詞與動詞使用？【92 年第 1 次基測】\n\n○ (A) 在得眼「翳」病期間，他總用帽子將臉「翳」住，羞於被人看見，直到遇見那一群勇於面對命運挑戰的殘障孩子\n○ (B) 他「尤」注意那名失去雙腿的少女，在她的臉上，總掛著不怨天不「尤」人的微笑\n○ (C) 見到她，就好像徜徉在遼闊的「平」原上，他一顆煩躁的心，終於「平」靜了\n○ (D) 「當」下，他決定將這女孩「當」做自己的榜樣，時時存著感恩的心",
+    "answer": "(A) 在得眼「翳」病期間，他總用帽子將臉「翳」住，羞於被人看見，直到遇見那一群勇於面對命運挑戰的殘障孩子",
+    "explanation": "(A) 正確：眼「翳」（名詞，白內障）／「翳」住（動詞，遮蔽）。\n(B) 錯誤：「尤」注意（副詞，特別）／不「尤」人（動詞，責怪）。\n(C) 錯誤：「平」原（形容詞）／「平」靜（形容詞）。\n(D) 錯誤：「當」下（副詞）／「當」做（動詞）。",
+    "mistakeNote": "「翳」作名詞指眼球遮蔽物（眼疾）；作動詞指「遮蔽、掩蓋」。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_chi_mulan_virtual_number_nine_860",
+    "subject": "國文",
+    "curriculumScope": "review",
+    "examPeriod": "一段",
+    "uploadDate": "2027-01-01",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "國文／修辭與詞義／〈木蘭詩〉實數與虛數辨析",
+    "errorReason": "觀念不懂",
+    "question": "〈木蘭詩〉中有句「策勳十二轉」，其中的「十二」是虛數，表示多的意思。下列「　」中的數字，何者也是「虛數」？\n\n○ (A) 「四」維「八」德\n○ (B) 「八」拜之交\n○ (C) 「九五」之尊\n○ (D) 「九」死一生",
+    "answer": "(D) 「九」死一生",
+    "explanation": "(A) 實數：禮義廉恥四維、忠孝仁愛信義和平八德。\n(B) 實數：古人拜八次結為異姓兄弟。\n(C) 實數：指《易經》乾卦第九五爻（帝王之位）。\n(D) 虛數：「九」形容極多、極危險，故選 (D)。",
+    "mistakeNote": "「九死一生」的「九」為虛數（極多）；「四維八德」、「八拜之交」、「九五之尊」皆為確切實數。",
     "diagramUrl": "",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
