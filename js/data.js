@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v785';
+const STORAGE_KEY = 'miley_wrong_questions_v786';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -28892,6 +28892,50 @@ const INITIAL_SEED_DATA = [
     "explanation": "(A) 錯誤：徘徊（疊韻）、坎坷（雙聲）、窈窕（疊韻）。\n(B) 正確：彷彿（ㄈ）、吩咐（ㄈ）、嵌崎（ㄑ）皆為雙聲複詞。\n(C) 錯誤：蹉跎（疊韻）。\n(D) 錯誤：嬋娟（疊韻）、駱駝（疊韻）。",
     "mistakeNote": "「雙聲」指兩個字的聲母相同（如 ㄈ、ㄑ）；「疊韻」指兩個字的韻母相同（如 徘徊 ㄞ、窈窕 ㄧㄠ、蹉跎 ㄨㄛ、駱駝 ㄨㄛ）。",
     "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_earth_astronomy_units_au_ly_862",
+    "subject": "自然",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2027-01-01",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "自然／地科／九上／天文距離單位（天文單位 AU 與光年）",
+    "errorReason": "觀念不懂",
+    "question": "下列有關天文常用的單位敘述，何者正確？\n\n○ (A) 「一光年」為光從太陽傳至地球的時間\n○ (B) 「一天文單位」為太陽到地球的距離\n○ (C) 太陽系適合以光年來表示其直徑的大小\n○ (D) 銀河系的直徑約為 10 萬天文單位",
+    "answer": "(B) 「一天文單位」為太陽到地球的距離",
+    "explanation": "(A) 錯誤：光年是「距離」單位，指光走 1 年的距離。\n(B) 正確：1 天文單位（AU）為太陽到地球的平均距離。\n(C) 錯誤：太陽系直徑約數十 AU，適合用天文單位。\n(D) 錯誤：銀河系直徑約為 10 萬「光年」。",
+    "mistakeNote": "「光年」是距離單位（不是時間）！太陽系尺度用「天文單位（AU）」；恆星與星系尺度用「光年」（銀河系直徑約 10 萬光年）。",
+    "diagramUrl": "",
+    "consecutiveCorrect": 0,
+    "nextReviewDate": "2026-12-28",
+    "isMastered": false,
+    "reviewedMondays": []
+  },
+  {
+    "id": "q_sci_earth_solar_system_planets_au_863",
+    "subject": "自然",
+    "curriculumScope": "9a",
+    "examPeriod": "一段",
+    "uploadDate": "2027-01-01",
+    "mondayDate": "2026-12-28",
+    "mondayDates": [
+      "2026-12-28"
+    ],
+    "concept": "自然／地科／九上／類地與類木行星分類及天文單位 AU 推論",
+    "errorReason": "觀念不懂",
+    "question": "下圖是老師進行教學活動所使用的海報。甲、乙、丙、丁是太陽系裡排除地球以外的四個不同行星，海報上記錄四者的相關資料，但部分的內容被有顏色的便條紙遮住，其中距離是用 AU 作單位，1 AU = 地球到太陽的平均距離，並將地球的體積訂為 1。\n部分活動流程依序如下：\n1. 小茵將乙主要組成物質的便條紙翻開，得知被遮住的內容是「岩石、金屬」。小茵根據此時海報上已揭露的資訊，推得海報中行星分類及其個數的正確結論。\n2. 老師翻開某一行星與太陽的平均距離之便條紙後，阿哲即根據此時海報上提供的資訊推測行星名稱，阿哲得出「乙不是水星就是金星」的正確推論。\n有關文中老師翻開的那張便條紙，其所屬行星與遮住的內容應為下列何者？\n\n○ (A) 甲，小於 1 的數字\n○ (B) 乙，大於 1 的數字\n○ (C) 丙，小於 1 的數字\n○ (D) 丁，大於 1 的數字",
+    "answer": "(D) 丁，大於 1 的數字",
+    "explanation": "排除地球後，類地行星（岩石、金屬）只剩水星（＜1 AU）、金星（＜1 AU）、火星（＞1 AU）三顆。\n乙、丁皆為類地行星，當老師翻開「丁」的距離為「大於 1 的數字」，即可確定丁必為火星，進而推得「乙不是水星就是金星」，故選 (D)。",
+    "mistakeNote": "排除地球後類地行星只剩水、金、火三顆，僅火星距太陽＞1 AU；由「丁＞1 AU」確定丁＝火星，即可排除法推得乙＝水星或金星。",
+    "diagramUrl": "assets/questions/q_sci_earth_solar_system_planets_au_863.png",
     "consecutiveCorrect": 0,
     "nextReviewDate": "2026-12-28",
     "isMastered": false,
