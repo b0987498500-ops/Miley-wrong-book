@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v8.03] - 2027-01-02
+- **新增 1 題九上數學題目（2026-12-28 週清單）**：
+  - `q_math_equilateral_circumcenter_area_perimeter_874`：正三角形外心與面積、周長計算，答案 `面積 3√3，周長 6√3`（原圖僅為解析粉紅輔助線示意圖，依規範設 `diagramUrl: ""` 避免劇透）。
+- 同步升級 `STORAGE_KEY` 至 `miley_wrong_questions_v791`、`index.html` (`sw.js?v=580`, `js/data.js?v=788`) 與 `sw.js` (`miley-pwa-cache-v7.74`)。
+
 ## [v8.02] - 2027-01-02
 - **新增 4 題九上自然／地科（月食與月相變化）題目（2026-12-28 週清單）**：
   1. `q_sci_lunar_eclipse_totality_stage_870`：月食階段與成因，答案 `(C) 丙`（含附圖 `assets/questions/q_sci_lunar_eclipse_totality_stage_870.png`）。

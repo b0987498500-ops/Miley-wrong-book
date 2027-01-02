@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v790';
+const STORAGE_KEY = 'miley_wrong_questions_v791';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -29104,6 +29104,21 @@ const INITIAL_SEED_DATA = [
   "errorReason": "觀念不懂",
   "mistakeNote": "滿月（農曆十五、十六）與太陽位置相反：滿月約 18 時東升、0 時在天頂、6 時西落（凌晨 4:30 即將西落）。",
   "diagramUrl": "assets/questions/q_sci_full_moon_430am_west_horizon_873.png"
+},
+{
+  "id": "q_math_equilateral_circumcenter_area_perimeter_874",
+  "subject": "數學",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-02",
+  "mondayDate": "2026-12-28",
+  "concept": "數學／九上／三角形的外心與正三角形面積周長",
+  "question": "若 O 為正△ABC 的外心，線段 OA＝2，則 △ABC 的面積及周長為何？",
+  "answer": "面積 3√3，周長 6√3",
+  "explanation": "O 為外心，∠BOC＝2∠A＝120°，作線段 OD⊥線段 BC 得 ∠BOD＝60°。\n線段 OB＝線段 OA＝2，由 2：√3＝2：線段 BD 得線段 BD＝√3，故線段 BC＝2√3。\n面積＝(√3/4)×(2√3)²＝3√3；周長＝3×2√3＝6√3。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "正三角形外心到三頂點等距（線段 OA＝線段 OB＝線段 OC），且圓心角 ∠BOC＝2∠A＝120°；搭配 30°－60°－90° 邊長比 1：√3：2 即可快速求出邊長。",
+  "diagramUrl": ""
 }
 ];
 
