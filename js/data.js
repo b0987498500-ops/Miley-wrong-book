@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v789';
+const STORAGE_KEY = 'miley_wrong_questions_v790';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -29044,6 +29044,66 @@ const INITIAL_SEED_DATA = [
   "errorReason": "觀念不懂",
   "mistakeNote": "地球自轉一圈約 24 小時（一天），面對北方觀察時，星星以北極星為中心呈「逆時鐘」方向繞轉。",
   "diagramUrl": ""
+},
+{
+  "id": "q_sci_lunar_eclipse_totality_stage_870",
+  "subject": "自然",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-02",
+  "mondayDate": "2026-12-28",
+  "concept": "自然／地科／九上／月食階段與成因",
+  "question": "月食是一種天文現象，當月球進入地球的影子範圍時發生。這通常發生在滿月期間，因為只有在地球、月球和太陽幾乎完全成一直線時，地球的影子才能遮住月球。時間順序大約分成：1.開始半影月食。2.開始部分月食。3.全食階段。4.結束全食階段。5.結束部分月食。6.結束半影月食。\n\n對照文中敘述，第 3 個階段進入全食時，對應到圖中的哪個位置？\n\n○ (A) 甲\n○ (B) 乙\n○ (C) 丙\n○ (D) 戊",
+  "answer": "(C) 丙",
+  "explanation": "月食依序為半影月食→部分月食→全食階段→結束全食→結束部分月食，對照圖中甲～戊順序，第 3 階段「全食階段」位於中央丙處，故選 (C)。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "月食發生於農曆十五（滿月），太陽、地球、月球連成一直線，依序經過半影→初虧（部分）→食既（全食）→生光→復圓。",
+  "diagramUrl": "assets/questions/q_sci_lunar_eclipse_totality_stage_870.png"
+},
+{
+  "id": "q_sci_moon_sunlight_area_same_871",
+  "subject": "自然",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-02",
+  "mondayDate": "2026-12-28",
+  "concept": "自然／地科／九上／月球受光面積與月相成因",
+  "question": "在沒有食相時，農曆的一個月中，哪一天陽光照在月表的量最多？\n\n○ (A) 初一\n○ (B) 十五\n○ (C) 二十二\n○ (D) 均相同",
+  "answer": "(D) 均相同",
+  "explanation": "都是有一半面積照光，故選 (D)。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "無論初一、十五或二十二，太陽光永遠照射月球「一半」的球面；月相變化是因為地球上「看到」受光面的比例不同。",
+  "diagramUrl": ""
+},
+{
+  "id": "q_sci_moon_phase_sequence_chopper_872",
+  "subject": "自然",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-02",
+  "mondayDate": "2026-12-28",
+  "concept": "自然／地科／九上／日地月相對位置與月相盈虧變化",
+  "question": "圖(一)是日、地、月的相對位置示意圖，喬巴在某一段日期中面向南方天空連續觀察數日，看到的月相他畫下來如圖(二)，請問圖(二)中的這些月相是在圖(一)中哪一段期間內看到的？\n\n○ (A) 丁→甲→乙\n○ (B) 甲→乙→丙\n○ (C) 丙→丁→甲\n○ (D) 乙→丙→丁",
+  "answer": "(C) 丙→丁→甲",
+  "explanation": "圖(二)月相由滿月（望）漸虧至新月（朔）。圖(一)太陽光由右方射入，丙為望、丁為下弦、甲為朔，依逆時針公轉即為丙→丁→甲，故選 (C)。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "先看太陽光方向找出「朔」（甲，在日地之間）與「望」（丙），再依月球逆時針公轉方向判斷上弦（乙）、下弦（丁）及月相由望變朔（亮左半）的順序。",
+  "diagramUrl": "assets/questions/q_sci_moon_phase_sequence_chopper_872.png"
+},
+{
+  "id": "q_sci_full_moon_430am_west_horizon_873",
+  "subject": "自然",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-02",
+  "mondayDate": "2026-12-28",
+  "concept": "自然／地科／九上／滿月（望）東升西落與觀測時間方位",
+  "question": "孝全在整理家中相簿時發現一張過去拍攝的月亮照片，如圖(一)所示；照片背後有關於拍攝時間地點的紀錄，如圖(二)所示，下列何者最有可能是當時月亮所在的方向？〔107.會考〕\n\n○ (A) 頭頂正上方\n○ (B) 南方地平線附近\n○ (C) 東方地平線附近\n○ (D) 西方地平線附近",
+  "answer": "(D) 西方地平線附近",
+  "explanation": "農曆 16 日接近滿月（望），約傍晚 18:00 東升、午夜 0:00 在天頂附近、清晨 6:00 西落，故凌晨 4:30 位於西方地平線附近，選 (D)。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "滿月（農曆十五、十六）與太陽位置相反：滿月約 18 時東升、0 時在天頂、6 時西落（凌晨 4:30 即將西落）。",
+  "diagramUrl": "assets/questions/q_sci_full_moon_430am_west_horizon_873.png"
 }
 ];
 

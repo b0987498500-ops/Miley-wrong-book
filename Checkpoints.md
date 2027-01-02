@@ -4,6 +4,14 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v8.02] - 2027-01-02
+- **新增 4 題九上自然／地科（月食與月相變化）題目（2026-12-28 週清單）**：
+  1. `q_sci_lunar_eclipse_totality_stage_870`：月食階段與成因，答案 `(C) 丙`（含附圖 `assets/questions/q_sci_lunar_eclipse_totality_stage_870.png`）。
+  2. `q_sci_moon_sunlight_area_same_871`：月球受光面積與月相成因，答案 `(D) 均相同`（純文字題，直接沿用原截圖解析，`diagramUrl: ""`）。
+  3. `q_sci_moon_phase_sequence_chopper_872`：日地月相對位置與月相盈虧變化，答案 `(C) 丙→丁→甲`（含附圖 `assets/questions/q_sci_moon_phase_sequence_chopper_872.png`）。
+  4. `q_sci_full_moon_430am_west_horizon_873`：滿月（望）東升西落與觀測時間方位（107 會考），答案 `(D) 西方地平線附近`（含附圖 `assets/questions/q_sci_full_moon_430am_west_horizon_873.png`）。
+- 同步升級 `STORAGE_KEY` 至 `miley_wrong_questions_v790`、`index.html` (`sw.js?v=579`, `js/data.js?v=787`) 與 `sw.js` (`miley-pwa-cache-v7.73`)。
+
 ## [v8.01] - 2027-01-01
 - **新增 2 題九上自然／地科題目（2026-12-28 週清單）**：
   1. `q_sci_earth_revolution_summer_solstice_868`：地球公轉與四季（夏至位置判斷），答案 `(C) 丙`（含乾淨裁切示意圖 `assets/questions/q_sci_earth_revolution_summer_solstice_868.png`，直接沿用原截圖解析）。
