@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v791';
+const STORAGE_KEY = 'miley_wrong_questions_v792';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -29118,6 +29118,21 @@ const INITIAL_SEED_DATA = [
   "explanation": "O 為外心，∠BOC＝2∠A＝120°，作線段 OD⊥線段 BC 得 ∠BOD＝60°。\n線段 OB＝線段 OA＝2，由 2：√3＝2：線段 BD 得線段 BD＝√3，故線段 BC＝2√3。\n面積＝(√3/4)×(2√3)²＝3√3；周長＝3×2√3＝6√3。",
   "errorReason": "觀念不懂",
   "mistakeNote": "正三角形外心到三頂點等距（線段 OA＝線段 OB＝線段 OC），且圓心角 ∠BOC＝2∠A＝120°；搭配 30°－60°－90° 邊長比 1：√3：2 即可快速求出邊長。",
+  "diagramUrl": ""
+},
+{
+  "id": "q_math_coord_circumcenter_isosceles_875",
+  "subject": "數學",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-02",
+  "mondayDate": "2026-12-28",
+  "concept": "數學／九上／坐標平面上等腰三角形的外心坐標",
+  "question": "坐標平面上有 A(－1, －2)、B(－5, 5)、C(3, 5) 三點，若 O' 為△ABC 的外心，則 O' 點的坐標為何？",
+  "answer": "(－1, 37/14)",
+  "explanation": "B(－5, 5)、C(3, 5) 中點 x＝－1，與 A(－1, －2) 同鉛垂線，設 O'(－1, y)。\n由 O'A²＝O'B² 得 (y＋2)²＝4²＋(y－5)²，14y＝37，y＝37/14，故 O'(－1, 37/14)。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "先觀察 B、C 的 y 坐標相同，中垂線即為 x＝－1（且通過 A），故直接設 O'(－1, y) 利用外心到三頂點距離平方相等列式最快。",
   "diagramUrl": ""
 }
 ];

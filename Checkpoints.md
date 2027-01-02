@@ -4,6 +4,11 @@
 - **GitHub 倉庫**：https://github.com/b0987498500-ops/Miley-wrong-book
 - **線上網站網址 (GitHub Pages)**：https://b0987498500-ops.github.io/Miley-wrong-book/
 
+## [v8.04] - 2027-01-02
+- **新增 1 題九上數學題目（2026-12-28 週清單）**：
+  - `q_math_coord_circumcenter_isosceles_875`：坐標平面上等腰三角形的外心坐標，答案 `(－1, 37/14)`（原圖僅為解析粉紅輔助線示意圖，依規範設 `diagramUrl: ""` 避免劇透）。
+- 同步升級 `STORAGE_KEY` 至 `miley_wrong_questions_v792`、`index.html` (`sw.js?v=581`, `js/data.js?v=789`) 與 `sw.js` (`miley-pwa-cache-v7.75`)。
+
 ## [v8.03] - 2027-01-02
 - **新增 1 題九上數學題目（2026-12-28 週清單）**：
   - `q_math_equilateral_circumcenter_area_perimeter_874`：正三角形外心與面積、周長計算，答案 `面積 3√3，周長 6√3`（原圖僅為解析粉紅輔助線示意圖，依規範設 `diagramUrl: ""` 避免劇透）。
