@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v793';
+const STORAGE_KEY = 'miley_wrong_questions_v794';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -29149,6 +29149,21 @@ const INITIAL_SEED_DATA = [
   "errorReason": "觀念不懂",
   "mistakeNote": "先看坐標有沒有同 x 或同 y：若兩邊分別垂直於兩軸，立刻確定是直角三角形，外心直接用「斜邊中點公式」((x₁＋x₂)/2, (y₁＋y₂)/2) 秒殺。",
   "diagramUrl": ""
+},
+{
+  "id": "q_math_incircle_radius_13_14_15_877",
+  "subject": "數學",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-02",
+  "mondayDate": "2026-12-28",
+  "concept": "數學／九上／三角形內心與內切圓半徑（面積＝r×周長÷2）",
+  "question": "如右圖，在△ABC 中，I 為△ABC 的內心，線段 AB＝13，線段 BC＝14，線段 AC＝15，則內切圓的半徑為何？",
+  "answer": "4",
+  "explanation": "作高線段 AD⊥線段 BC，設線段 BD＝x，由 13²－x²＝15²－(14－x)² 得 x＝5，高線段 AD＝12。\n△ABC 面積＝14×12÷2＝84。\n由面積＝(1/2)×(13＋14＋15)×r＝21r＝84，得 r＝4。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "內切圓半徑公式：△ABC 面積＝(1/2)×周長×r；13、14、15 三角形由「5-12-13」與「9-12-15」兩個直角三角形拼成（高為 12、面積 84）。",
+  "diagramUrl": "assets/questions/q_math_incircle_radius_13_14_15_877.png"
 }
 ];
 
