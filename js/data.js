@@ -3,7 +3,7 @@
  * Manages wrong questions, Ebbinghaus repetition states, tree structure, seed datasets.
  */
 
-const STORAGE_KEY = 'miley_wrong_questions_v792';
+const STORAGE_KEY = 'miley_wrong_questions_v793';
 
 // Initial Seed Data - Multi-Subject Multi-Week Dataset for Miley
 const INITIAL_SEED_DATA = [
@@ -29133,6 +29133,21 @@ const INITIAL_SEED_DATA = [
   "explanation": "B(－5, 5)、C(3, 5) 中點 x＝－1，與 A(－1, －2) 同鉛垂線，設 O'(－1, y)。\n由 O'A²＝O'B² 得 (y＋2)²＝4²＋(y－5)²，14y＝37，y＝37/14，故 O'(－1, 37/14)。",
   "errorReason": "觀念不懂",
   "mistakeNote": "先觀察 B、C 的 y 坐標相同，中垂線即為 x＝－1（且通過 A），故直接設 O'(－1, y) 利用外心到三頂點距離平方相等列式最快。",
+  "diagramUrl": ""
+},
+{
+  "id": "q_math_coord_right_triangle_circumcenter_876",
+  "subject": "數學",
+  "curriculumScope": "9a",
+  "examPeriod": "一段",
+  "uploadDate": "2027-01-02",
+  "mondayDate": "2026-12-28",
+  "concept": "數學／九上／坐標平面上直角三角形的外心（斜邊中點）",
+  "question": "坐標平面上有 A(－3, 3)、B(3, 3)、C(－3, －5) 三點，若 O' 為△ABC 的外心，則 O' 點的坐標為何？",
+  "answer": "(0, －1)",
+  "explanation": "A(－3, 3)、B(3, 3) 同水平線，A(－3, 3)、C(－3, －5) 同鉛垂線，故 ∠A＝90°。\n直角三角形的外心在斜邊線段 BC 中點，O'＝((3－3)/2, (3－5)/2)＝(0, －1)。",
+  "errorReason": "觀念不懂",
+  "mistakeNote": "先看坐標有沒有同 x 或同 y：若兩邊分別垂直於兩軸，立刻確定是直角三角形，外心直接用「斜邊中點公式」((x₁＋x₂)/2, (y₁＋y₂)/2) 秒殺。",
   "diagramUrl": ""
 }
 ];
